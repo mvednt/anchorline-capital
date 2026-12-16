@@ -7,7 +7,7 @@ What the submission form asks for, and where each answer comes from.
 | Email | `vedanth_mudholkar@pg27.mesaschool.co` | known |
 | Your Name | Vedanth Mudholkar | known |
 | **Email address the system sends from and reads** | `anchorline.capital.ai@gmail.com` | ready |
-| Alpaca paper-trading API key ID | `PKIHX5ZUWQ3AW2RM4NBONDOZF6` | ready |
+| Alpaca paper-trading API key ID | _(in `.env` as `ALPACA_API_KEY_ID`; not committed)_ | ready |
 | Alpaca paper-trading API secret key | in `.env`, shown once at generation | ready |
 | **Vercel link of the dashboard (deployed and tested)** | to be deployed | pending build |
 | GitHub repo link | to be created | pending build |

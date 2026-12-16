@@ -28,7 +28,19 @@ class Settings(BaseSettings):
     alpaca_data_base_url: str = "https://data.alpaca.markets"
 
     # --- llm ---
-    anthropic_api_key: str = ""
+    # The pilot runs on OpenRouter. The account behind this key exposes Google's
+    # models only, so the decision engine is written against OpenRouter's
+    # OpenAI-compatible endpoint rather than any one vendor's SDK -- swapping the
+    # model is then a config change, not a code change.
+    openrouter_api_key: str = ""
+    openrouter_base_url: str = "https://openrouter.ai/api/v1"
+    llm_model: str = "google/gemini-4-hydrogen"
+    llm_timeout_seconds: float = 90.0
+    # Direct-to-Google fallback. OpenRouter is a broker: when it is down, out of
+    # credit, or rate limiting us, the pilot still has to decide before the open.
+    gemini_api_key: str = ""
+    gemini_base_url: str = "https://generativelanguage.googleapis.com/v1beta"
+    gemini_model: str = "gemini-flash-latest"
 
     # --- email ---
     gmail_address: str = ""

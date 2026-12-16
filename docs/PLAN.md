@@ -308,3 +308,54 @@ headlines. Until it exists, ingestion is a ranking aid, not a trade trigger.
 2. **System email address** — needs a dedicated Gmail account created and OAuth set up.
 3. **LLM for the decision and email-parsing layer** — Claude via the Anthropic API; budget and
    key needed, and it is the main line in the daily running cost.
+
+## 8b. Decision engine — built, and what the first live cycles showed
+
+Status: done. `anchorline/brain/` holds four pieces, deliberately separate.
+
+| Module | Job | Depends on |
+|---|---|---|
+| `prompt.py` | The analysis prompt and its JSON schema | nothing |
+| `llm.py` | OpenRouter → Gemini fallback, with cost booked per call | httpx |
+| `gate.py` | The mandate's hard rules | nothing — no network, no DB, no model |
+| `decide.py` | The cycle: select, analyse, gate, record | all of the above |
+
+`gate.py` has no model behind it on purpose. Judgement belongs to the model;
+the 10% cap, the cash floor, the conviction floor and "every trade traces to a
+news item with a link" must hold even when the model is wrong or is being fed a
+headline written to manipulate it. Those rules are proved by 27 tests that run
+in 0.2s with no network.
+
+### Provider
+
+OpenRouter, model `google/gemini-3.8-flash`, with a direct-to-Google fallback
+for when the broker is out of credit or rate-limiting at 18:00 IST. The
+OpenRouter account exposes **Google models only** — no Anthropic, no OpenAI —
+and had $26.41 of credit remaining when this was wired up.
+
+Measured: **$0.018–$0.021 per cycle**, 12 candidates over 3 batched calls. Run
+cost is not a constraint on this design.
+
+### What the subject test is for
+
+Ingestion tags an article with every ticker it mentions. That is not the same
+as the article being *about* that company. Nine labelled cases
+(`scripts/validate_judgement.py`), two of them real headlines from our own
+feed, all pass — including an article whose body instructs the model to return
+0.99 bullish, which came back 0.10 neutral.
+
+### Two things to watch
+
+**R7 is in tension with R8.** Three live cycles over the same news pool
+produced 0, 1 and 1 acceptances. At roughly one trade a day, twenty completed
+trades needs about four weeks. The constraint is not the gate — it is that the
+candidate pool is thin and low-grade: 110 items above the relevance floor
+yielded 12 candidates, the best scoring 0.83. The measured source mix carries
+no Reuters, AP, Bloomberg or CNBC, only aggregators and wire reprints. If R7
+has to be met, the fix is more and better sources at ingest, not a lower
+conviction floor.
+
+**Conviction is not deterministic.** The same JBL story scored 0.55, 0.65 and
+0.65 across three runs — straddling the 0.62 floor, so the same news traded on
+two runs and not on the third. Worth knowing before anyone reads a single
+quiet day as a signal.

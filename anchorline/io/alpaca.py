@@ -115,6 +115,10 @@ class AlpacaClient:
             params["after"] = after.isoformat()
         return self._t("GET", "/orders", params=params) or []
 
+    def get_order(self, order_id: str) -> dict:
+        """One order by id, including fill quantity and average fill price."""
+        return self._t("GET", f"/orders/{order_id}")
+
     def submit_bracket_order(
         self,
         symbol: str,
@@ -123,6 +127,7 @@ class AlpacaClient:
         take_profit_price: float,
         stop_loss_price: float,
         client_order_id: str | None = None,
+        time_in_force: str = "gtc",
     ) -> dict:
         """Place a bracket order: entry plus take-profit and stop-loss legs.
 
@@ -130,17 +135,28 @@ class AlpacaClient:
         ours is running -- which is the normal state of this pilot, since the US
         session runs through the Indian night.
 
+        ``time_in_force`` defaults to GTC, and that default matters. These positions
+        are held for up to three trading days (R4). Under DAY the stop and target
+        expire with the session that opened them, so from the second morning the
+        position would sit unprotected through exactly the hours when nobody here is
+        awake to notice. GTC keeps both legs alive until the position closes.
+
         Bracket orders require a whole-share ``qty``; fractional and notional sizing
         are not supported for this order class.
         """
         if qty < 1:
             raise AlpacaError(f"Bracket orders need at least 1 whole share, got {qty}.")
+        if take_profit_price <= stop_loss_price:
+            raise AlpacaError(
+                f"Bracket legs cross: take-profit {take_profit_price} is not above "
+                f"stop-loss {stop_loss_price}."
+            )
         payload: dict[str, Any] = {
             "symbol": symbol,
             "qty": str(int(qty)),
             "side": side,
             "type": "market",
-            "time_in_force": "day",
+            "time_in_force": time_in_force,
             "order_class": "bracket",
             "take_profit": {"limit_price": f"{take_profit_price:.2f}"},
             "stop_loss": {"stop_price": f"{stop_loss_price:.2f}"},

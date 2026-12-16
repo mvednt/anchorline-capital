@@ -15,7 +15,8 @@ psycopg[binary]==3.2.4
 sqlalchemy==2.0.37
 
 # --- llm ---
-anthropic==0.45.2
+# OpenRouter (OpenAI-compatible) with a direct-to-Google fallback; both are
+# reached over plain HTTP via httpx, so no vendor SDK is pinned here.
 
 # --- email ---
 google-api-python-client==2.159.0

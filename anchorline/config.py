@@ -44,9 +44,12 @@ class Settings(BaseSettings):
 
     # --- email ---
     gmail_address: str = ""
-    gmail_client_id: str = ""
-    gmail_client_secret: str = ""
-    gmail_refresh_token: str = ""
+    # SMTP/IMAP with a Gmail app password, not OAuth. The mailbox is a
+    # consumer gmail.com account, and an OAuth client still in "Testing" has its
+    # refresh token expire after seven days -- shorter than the pilot, and it
+    # would die at night with nobody awake. An app password does not expire and
+    # covers both directions.
+    gmail_app_password: str = ""
     counterparty_email: str = "squad_1@pg27.mesaschool.co"
 
     # --- persistence ---

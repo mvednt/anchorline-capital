@@ -359,3 +359,37 @@ conviction floor.
 0.65 across three runs — straddling the 0.62 floor, so the same news traded on
 two runs and not on the third. Worth knowing before anyone reads a single
 quiet day as a signal.
+
+## 8c. Email — SMTP and IMAP with an app password, not OAuth
+
+Changed from the original plan, for one reason. The pilot's mailbox is a
+**consumer** gmail.com address, not Workspace. An OAuth client whose consent
+screen is still in "Testing" has its refresh token expire after **seven days**
+— shorter than the pilot. It would have died mid-window, at night, and the
+symptom would have been "no report arrived", not "your token expired".
+
+An app password does not expire, needs no Google Cloud project, and covers both
+directions with one credential. The trade is that it is a bearer credential
+with full mailbox access, so it lives in `.env` and never in the repository.
+
+| Need | How |
+|---|---|
+| Send the daily report (R14) | SMTP over implicit TLS, `smtp.gmail.com:465` |
+| Read Karthik's changes (R12, R13) | IMAP, `imap.gmail.com:993`, `UNSEEN` |
+
+Unread mail is fetched **oldest first**: if two mandate changes arrive between
+cycles they must apply in the order they were sent, or the earlier one wins and
+nobody can see why. `BODY.PEEK` is used so reading does not mark as read —
+marking happens only once a message has been handled.
+
+The daily report claims its slot in `emails_out` **before** sending, not after.
+The partial unique index on `(report_date) WHERE kind='daily_report'` is what
+stops a double-firing cron sending two reports, and it only works if the row
+goes in first.
+
+### Still needed from the user
+
+`GMAIL_APP_PASSWORD` in `.env`, from
+<https://myaccount.google.com/apppasswords> (two-step verification must be on
+first). Until it is set, the report composes and previews fine; only `--send`
+fails, and it fails with that instruction.

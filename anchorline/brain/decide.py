@@ -24,6 +24,7 @@ from anchorline.brain import gate as gate_mod
 from anchorline.brain.gate import GateOutcome, PortfolioState, Proposal
 from anchorline.brain.llm import LLMClient, LLMError, LLMResponse, record_llm_cost
 from anchorline.brain.prompt import ASSESSMENT_SCHEMA, SYSTEM, render_candidates
+from anchorline.data import classify
 
 log = logging.getLogger(__name__)
 
@@ -65,6 +66,7 @@ class CycleResult:
     providers: list[str] = field(default_factory=list)
     warnings: list[str] = field(default_factory=list)
     errors: list[str] = field(default_factory=list)
+    sectors: dict[str, str] = field(default_factory=dict)
 
     @property
     def accepted(self) -> list[GateOutcome]:
@@ -269,7 +271,15 @@ class Decider:
             mandate_version=int(mandate.get("_version", 0)),
             candidates=0,
             assessed=0,
-            warnings=gate_mod.unenforceable_rules(mandate),
+            # Deliberately empty here. Whether the sector rules are
+            # enforceable is a fact about this cycle, not about the mandate,
+            # so it is not known until the lookup below has run -- and on a
+            # cycle that returns before the gate (paused, or no candidates)
+            # nothing could have been traded, so warning that a cap went
+            # unenforced would be true and useless. The daily report is read
+            # by someone deciding whether to worry; filling it with caveats
+            # about trades that were never possible is how it stops being read.
+            warnings=[],
         )
 
         if mandate.get("trading_paused"):
@@ -309,8 +319,29 @@ class Decider:
                 response=response,
             )
 
+        # Sectors for everything the gate is about to reason over: the symbols
+        # proposed, and the ones already held, because the cap is about the
+        # book as a whole and a position we hold is exposure whether or not it
+        # is in today's news. Resolution is best-effort by design -- see
+        # anchorline.data.classify -- so the cycle proceeds either way and
+        # says, in its warnings, how much of the book it could classify.
+        symbols = {p.symbol.upper() for p in proposals} | {
+            s.upper() for s in portfolio.positions
+        }
+        resolution = classify.resolve(conn, symbols)
+        result.warnings = gate_mod.unenforceable_rules(
+            mandate,
+            sectors_enforced=True,
+            unclassified=sorted(set(resolution.unresolved) | set(resolution.failed)),
+        )
+        result.sectors = dict(resolution.sectors)
+
         outcomes, _ = gate_mod.evaluate_batch(
-            proposals, mandate=mandate, portfolio=portfolio, prices=prices
+            proposals,
+            mandate=mandate,
+            portfolio=portfolio,
+            prices=prices,
+            sectors=resolution.sectors,
         )
         result.outcomes = outcomes
         self._write_decisions(conn, outcomes, result)

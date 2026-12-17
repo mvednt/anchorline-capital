@@ -26,6 +26,7 @@ from typing import Any
 
 from anchorline.brain import gate as gate_mod
 from anchorline.brain.gate import GateOutcome, PortfolioState, Proposal
+from anchorline.data import classify
 from anchorline.io.alpaca import AlpacaError
 
 log = logging.getLogger(__name__)
@@ -183,9 +184,24 @@ class Executor:
         # Re-run the gate against live state, strongest conviction first. The
         # batch form carries cash and slots forward between orders, so four
         # decisions that each fitted at 18:00 cannot together overcommit now.
+        #
+        # Sectors are resolved here too, and not inherited from the decision
+        # cycle. The gap between deciding and executing is where the mandate
+        # can change: an email banning a sector at 19:40 has to stop the order
+        # that was queued at 16:40, and only a check at this end can do that.
+        # The lookups are almost all cache hits by now, since the decision
+        # cycle asked about these same symbols hours earlier.
         proposals = [self._proposal(d) for d in decisions]
+        resolution = classify.resolve(
+            conn,
+            {p.symbol.upper() for p in proposals} | set(positions),
+        )
         outcomes, _ = gate_mod.evaluate_batch(
-            proposals, mandate=mandate, portfolio=portfolio, prices=prices
+            proposals,
+            mandate=mandate,
+            portfolio=portfolio,
+            prices=prices,
+            sectors=resolution.sectors,
         )
         by_symbol = {d["symbol"].upper(): d for d in decisions}
 

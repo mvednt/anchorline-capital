@@ -7,6 +7,7 @@ part of the pilot that must hold even if the model is wrong, confused, or being
 fed a headline written specifically to manipulate it:
 
   R5  no single stock above its cap of the portfolio
+  --  no single sector above its cap either, and no banned sector at all
   R6  never run out of cash
   R4  nothing held beyond the holding limit (enforced at sizing time by
       refusing to open what we cannot close)
@@ -21,7 +22,13 @@ from __future__ import annotations
 
 import math
 from dataclasses import dataclass, field, replace
-from typing import Iterable
+from typing import Iterable, Mapping, Sequence
+
+from anchorline.data.sectors import (
+    UNCLASSIFIED,
+    exposure_by_sector,
+    normalise_sector,
+)
 
 
 @dataclass(frozen=True)
@@ -85,6 +92,8 @@ R_NO_PRICE = "no tradable price available"
 R_CASH_FLOOR = "would breach the cash floor"
 R_TOO_SMALL = "position would be smaller than one share"
 R_POSITION_CAP = "position would exceed the per-stock cap"
+R_BANNED_SECTOR = "sector banned by mandate"
+R_SECTOR_CAP = "sector would exceed the sector cap"
 
 
 def _f(mandate: dict, key: str, default: float) -> float:
@@ -106,6 +115,7 @@ def size_position(
     price: float,
     mandate: dict,
     portfolio: PortfolioState,
+    sector_headroom: float | None = None,
 ) -> tuple[int, str | None]:
     """How many whole shares we may buy, or why we may buy none.
 
@@ -113,9 +123,15 @@ def size_position(
     unattended overnight are not accepted by Alpaca on fractional quantities, so
     a position we cannot bracket is a position we do not open.
 
-    Two independent ceilings, and we take the lower:
+    Three independent ceilings, and we take the lowest:
       * the per-stock cap, as a fraction of total equity (R5)
       * the cash we may actually spend without crossing the floor (R6)
+      * what is left under the sector cap, when sectors are known
+
+    The sector ceiling trims rather than refuses. A mandate that allows 30% in
+    one sector and already holds 27% should still be able to take a 3%
+    position: refusing outright would make the cap behave like a ban the
+    moment the book approached it, which is not what "no more than 30%" means.
     """
     if price <= 0:
         return 0, R_NO_PRICE
@@ -132,12 +148,21 @@ def size_position(
         return 0, R_CASH_FLOOR
 
     target = min(cap_value, spendable)
+    if sector_headroom is not None:
+        target = min(target, max(sector_headroom, 0.0))
+
     qty = math.floor(target / price)
 
     if qty < 1:
-        # Distinguish "we are out of money" from "this share is simply too dear
-        # to hold within the cap" -- they call for different follow-ups.
-        return 0, R_CASH_FLOOR if spendable < price else R_TOO_SMALL
+        # Three ways to be unable to buy one share, and they call for different
+        # follow-ups: out of money, the sector is full, or the share is simply
+        # too dear to hold inside the per-stock cap. Checked in that order
+        # because the cash floor is the one that stops the whole cycle.
+        if spendable < price:
+            return 0, R_CASH_FLOOR
+        if sector_headroom is not None and sector_headroom < price:
+            return 0, R_SECTOR_CAP
+        return 0, R_TOO_SMALL
 
     # Belt and braces: the floor division above cannot exceed the cap, but if a
     # mandate ever arrives with a nonsensical cap we refuse rather than round.
@@ -147,14 +172,37 @@ def size_position(
     return qty, None
 
 
+def sector_headroom(
+    *,
+    sector: str,
+    mandate: dict,
+    portfolio: PortfolioState,
+    sectors: Mapping[str, str],
+) -> float | None:
+    """Money still available to this sector, or None when no cap applies."""
+    cap_pct = _f(mandate, "max_sector_pct", 0.0)
+    if cap_pct <= 0:
+        return None
+    held = exposure_by_sector(portfolio.positions, dict(sectors)).get(sector, 0.0)
+    return cap_pct * max(portfolio.equity, 0.0) - held
+
+
 def evaluate(
     proposal: Proposal,
     *,
     mandate: dict,
     portfolio: PortfolioState,
     price: float,
+    sectors: Mapping[str, str] | None = None,
 ) -> GateOutcome:
-    """Run one proposal through every rule, in order, and stop at the first no."""
+    """Run one proposal through every rule, in order, and stop at the first no.
+
+    ``sectors`` maps upper-case symbol to sector, for the proposal and for
+    everything currently held. Omit it and the sector rules do not apply --
+    this module stays pure and will not go and look the answer up itself. A
+    symbol missing from the mapping counts as ``unclassified``, which is a
+    real bucket with a real cap rather than a free pass.
+    """
 
     def no(reason: str) -> GateOutcome:
         return GateOutcome(proposal=proposal, accepted=False, reason=reason, price=price)
@@ -165,6 +213,15 @@ def evaluate(
     banned = {str(s).upper() for s in (mandate.get("banned_symbols") or [])}
     if proposal.symbol.upper() in banned:
         return no(R_BANNED)
+
+    sector = None
+    if sectors is not None:
+        sector = sectors.get(proposal.symbol.upper()) or UNCLASSIFIED
+        banned_sectors = {
+            normalise_sector(x) for x in (mandate.get("banned_sectors") or [])
+        }
+        if normalise_sector(sector) in banned_sectors:
+            return no(R_BANNED_SECTOR)
 
     # R3/R9: a trade has to be checkable by a human who follows a link.
     if not (proposal.news_url or "").strip():
@@ -192,7 +249,20 @@ def evaluate(
     if portfolio.new_positions_today >= _i(mandate, "max_new_positions_per_day", 4):
         return no(R_MAX_NEW)
 
-    qty, why_not = size_position(price=price, mandate=mandate, portfolio=portfolio)
+    headroom = None
+    if sector is not None:
+        headroom = sector_headroom(
+            sector=sector, mandate=mandate, portfolio=portfolio, sectors=sectors
+        )
+        if headroom is not None and headroom <= 0:
+            return no(R_SECTOR_CAP)
+
+    qty, why_not = size_position(
+        price=price,
+        mandate=mandate,
+        portfolio=portfolio,
+        sector_headroom=headroom,
+    )
     if why_not:
         return no(why_not)
 
@@ -214,6 +284,7 @@ def evaluate_batch(
     mandate: dict,
     portfolio: PortfolioState,
     prices: dict[str, float],
+    sectors: Mapping[str, str] | None = None,
 ) -> tuple[list[GateOutcome], PortfolioState]:
     """Run a whole cycle's proposals, strongest first.
 
@@ -221,6 +292,11 @@ def evaluate_batch(
     carried forward between proposals. Without that, four proposals could each
     pass a 10% cap and together commit 40% of the book -- every one of them
     'within the rules' on its own.
+
+    The same argument is what makes the sector cap worth having: three 9%
+    positions in three different chipmakers break no per-stock rule and are
+    one bet. Because sector exposure is derived from the carried-forward
+    positions, each acceptance narrows the room left for the next.
     """
     ordered = sorted(proposals, key=lambda p: p.conviction, reverse=True)
     state = portfolio
@@ -232,6 +308,7 @@ def evaluate_batch(
             mandate=mandate,
             portfolio=state,
             price=prices.get(proposal.symbol.upper(), 0.0),
+            sectors=sectors,
         )
         outcomes.append(outcome)
 
@@ -246,23 +323,49 @@ def evaluate_batch(
     return outcomes, state
 
 
-def unenforceable_rules(mandate: dict) -> list[str]:
-    """Mandate fields this build cannot actually police, named out loud.
+def unenforceable_rules(
+    mandate: dict,
+    *,
+    sectors_enforced: bool = False,
+    unclassified: Sequence[str] = (),
+) -> list[str]:
+    """Mandate fields this build cannot fully police, named out loud.
 
     A rule that is quietly ignored is worse than a rule that is openly absent:
-    the first lets everyone believe it is being kept. Alpaca's asset listing
-    carries no sector classification and the pilot has no sector data feed, so
-    the sector cap is reported rather than silently dropped.
+    the first lets everyone believe it is being kept. The sector rules are now
+    enforced, via SEC classifications, but "enforced" is not the same as
+    "enforced over everything" -- some tickers have no SEC classification at
+    all. Those are capped as a bucket of their own, and said out loud here,
+    because a cap applied to a book you can only partly classify is worth
+    having and worth being honest about.
+
+    ``sectors_enforced`` is False by default so that any caller which has not
+    resolved sectors keeps getting the old, accurate warning rather than a
+    reassuring silence it did not earn.
     """
     unenforced = []
-    if _f(mandate, "max_sector_pct", 0) > 0:
+    has_cap = _f(mandate, "max_sector_pct", 0) > 0
+    has_bans = bool(mandate.get("banned_sectors"))
+
+    if not sectors_enforced:
+        if has_cap:
+            unenforced.append(
+                "max_sector_pct: sectors were not resolved for this cycle, so the "
+                "sector cap is not enforced by the gate"
+            )
+        if has_bans:
+            unenforced.append(
+                "banned_sectors: sectors were not resolved for this cycle, so sector "
+                "bans are not enforced by the gate"
+            )
+        return unenforced
+
+    if (has_cap or has_bans) and unclassified:
+        shown = ", ".join(sorted(unclassified)[:6])
+        more = len(unclassified) - 6
         unenforced.append(
-            "max_sector_pct: no sector classification feed is wired in, so the "
-            "sector cap is not enforced by the gate"
-        )
-    if mandate.get("banned_sectors"):
-        unenforced.append(
-            "banned_sectors: no sector classification feed is wired in, so sector "
-            "bans are not enforced by the gate"
+            f"{len(unclassified)} symbol(s) have no SEC industry classification "
+            f"({shown}{', and %d more' % more if more > 0 else ''}); they are "
+            f"capped together as '{UNCLASSIFIED}' rather than excluded"
         )
     return unenforced

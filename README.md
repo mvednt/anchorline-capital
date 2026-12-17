@@ -26,6 +26,7 @@ The pilot's conditions are the investment head's, not ours. The ones with teeth:
 | R3 | Every position opens because of a specific news event | [`brain/decide.py`](anchorline/brain/decide.py) |
 | R4 | Every position sold within 3 trading days | [`brain/positions.py`](anchorline/brain/positions.py), hourly monitor |
 | R5 | No single stock above 10% of the portfolio | mandate check, pre-trade |
+| — | No single sector above 30%, and no banned sector | [`data/sectors.py`](anchorline/data/sectors.py), via SEC filings |
 | R6 | Never run out of cash | mandate check, pre-trade |
 | R9 | A written, checkable reason per trade, naming the news | stored with the decision, shown on the dashboard |
 | R11 | Learn after a trade closes — bad sources count for less | `source_weight_history` |

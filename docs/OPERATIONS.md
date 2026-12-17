@@ -188,6 +188,45 @@ with a stack trace.
 switch, not a credential, and anyone auditing the pilot should be able to read
 it. Unset means dry, so a half-configured repository cannot place orders.
 
+## Where sector data comes from
+
+The mandate caps any one sector at 30% and can ban sectors outright, and both
+are things Karthik may change by email. Until recently neither was enforced:
+nothing in the pilot knew what business a company was in, and the gate said so
+every cycle rather than pretending otherwise.
+
+It now asks the SEC. Every filer carries a Standard Industrial Classification
+code, the pilot is already an EDGAR client with an accepted User-Agent, and so
+the classification costs one request per symbol, once, with no new vendor, key
+or dependency. `anchorline/data/sectors.py` folds the four-digit codes into the
+eleven sectors people reason about; `anchorline/data/classify.py` caches the
+answers in `symbol_sectors`.
+
+Three things about it are worth knowing before you debug it.
+
+**SIC is coarse and old.** Palo Alto Networks files as "Computer Peripheral
+Equipment". The mapping does not need to be right so much as stable and
+honest: a cap exists to stop the book quietly becoming one bet, and SIC groups
+correlated businesses closely enough for that. Where it is wrong it is wrong in
+public, in a table with the reasoning next to it.
+
+**Unknown is a real answer.** ADRs, ETFs and new shells often have no SEC
+classification. Those count towards an `unclassified` bucket which is capped
+like any other sector, so an unclassifiable symbol is conservative rather than
+unlimited, and the daily report names them.
+
+**A lookup failure is not cached, a "no such filer" is.** Otherwise one bad
+night would be remembered as a fact about a company, or the pilot would ask
+the SEC about the same untradeable ETF on every cycle forever. The absence of
+a row means "not asked yet"; a row with `unresolved` means "asked, no answer".
+
+The gate itself stays pure — no network, no database, no model. Sectors are
+resolved by the caller and passed in. Pass none and the sector rules simply do
+not apply, which is what stops an SEC outage from becoming a trading outage.
+Both the decision cycle and the executor resolve independently, because the
+mandate can change in the hours between them and only a check at execution
+time can stop an order the new mandate forbids.
+
 ## How the dashboard stays current
 
 The site is built from `web/data/snapshot.json`, a committed file, not from a

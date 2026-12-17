@@ -131,6 +131,9 @@ class _RateLimiter:
 
 class EdgarClient:
     BASE = "https://www.sec.gov"
+    # Company metadata lives on a different host from the filing pages, and it
+    # is the only place the SEC publishes a filer's industry classification.
+    DATA = "https://data.sec.gov"
 
     def __init__(self, timeout: float = 30.0) -> None:
         ua = (get_settings().sec_user_agent or "").strip()
@@ -148,6 +151,7 @@ class EdgarClient:
             follow_redirects=True,
         )
         self._ticker_map: dict[int, str] | None = None
+        self._cik_map: dict[str, int] | None = None
 
     def close(self) -> None:
         self._client.close()
@@ -185,6 +189,41 @@ class EdgarClient:
                 if row.get("cik_str") and row.get("ticker")
             }
         return self._ticker_map.get(cik)
+
+    def cik_for_ticker(self, symbol: str) -> int | None:
+        """The reverse of :meth:`ticker_for_cik`, off the same published file."""
+        if self._cik_map is None:
+            data = self._get(f"{self.BASE}/files/company_tickers.json").json()
+            self._cik_map = {
+                str(row["ticker"]).upper(): int(row["cik_str"])
+                for row in data.values()
+                if row.get("cik_str") and row.get("ticker")
+            }
+        return self._cik_map.get(symbol.strip().upper())
+
+    # -- industry classification -------------------------------------------
+
+    def classification(self, symbol: str) -> tuple[int, str, str] | None:
+        """``(cik, sic, sic_description)`` for a ticker, or None if unlisted.
+
+        The SEC assigns every filer a Standard Industrial Classification code.
+        It is the only sector signal the pilot can reach without taking on a
+        paid data vendor, and it comes from the same source, under the same
+        User-Agent and the same rate limit, as everything else here.
+
+        None is a real and common answer: the ticker file covers US filers, so
+        an ADR, an ETF or a freshly listed shell may simply not be in it. The
+        caller treats that as "unclassified" rather than retrying.
+        """
+        cik = self.cik_for_ticker(symbol)
+        if cik is None:
+            return None
+
+        payload = self._get(f"{self.DATA}/submissions/CIK{cik:010d}.json").json()
+        sic = str(payload.get("sic") or "").strip()
+        if not sic:
+            return None
+        return cik, sic, str(payload.get("sicDescription") or "").strip()
 
     # -- filings -----------------------------------------------------------
 

@@ -23,11 +23,14 @@ fi
 
 DSN="postgresql://postgres@localhost:${PGPORT}/${DB}?host=${PGROOT}"
 
+# One schema path for every database. This used to replay every file with
+# psql, which works exactly once and silently diverges from whatever a managed
+# Postgres has actually had applied. bootstrap_db.py keeps a ledger, so "has
+# 003 been applied here?" has the same answer however the database was made.
 migrate() {
-    for f in "$REPO_ROOT"/db/migrations/*.sql; do
-        psql -h "$PGROOT" -p "$PGPORT" -U postgres -d "$DB" -q -v ON_ERROR_STOP=1 -f "$f"
-        echo "  applied $(basename "$f")"
-    done
+    local py="$REPO_ROOT/.venv/bin/python"
+    [ -x "$py" ] || py=python3
+    "$py" "$REPO_ROOT/scripts/bootstrap_db.py" --dsn "$DSN"
 }
 
 case "${1:-start}" in

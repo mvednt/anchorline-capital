@@ -42,6 +42,30 @@ it.
 over is exactly the day Karthik most needs to hear from it, and a report built
 on a failed cycle is still true: it says nothing was decided.
 
+## The database
+
+Any Postgres 16 or later will do; the schema is vanilla. The one hard
+requirement is that GitHub's runners can reach it, so a database bound to
+localhost cannot serve the scheduled pilot however well it serves development.
+
+```bash
+DATABASE_URL='postgresql://...' ./scripts/bootstrap_db.py
+```
+
+That applies each migration once and records it in a `schema_migrations`
+ledger, so re-running is a no-op and "has 003 been applied to this database?"
+has an answer. Each migration runs in its own transaction: one that fails is
+rolled back and not recorded, and the ones before it stay applied. `--dry-run`
+says what would happen; `--adopt` records the migrations as applied without
+running them, which is right only for a database whose schema already exists
+and predates the ledger.
+
+A free-tier database that pauses when idle is worth a thought. Supabase pauses
+after about a week, which is roughly the length of this pilot -- but the inbox
+workflow runs every fifteen minutes, so in practice the database never goes
+idle long enough. The dashboard does not depend on it either way, since the
+site is built from a committed snapshot rather than a live query.
+
 ## Configuration
 
 Settings → Secrets and variables → Actions.

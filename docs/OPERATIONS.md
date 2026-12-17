@@ -70,7 +70,24 @@ refused; `set_secret.py` strips them.
 
 ## The database
 
-Any Postgres 16 or later will do; the schema is vanilla. The one hard
+The pilot's database is the Supabase project `anchorline-capital`
+(`hiaixnuoijkvdqzdsfpl`), in `us-east-1` — near GitHub's runners and near
+Alpaca, which matters far more than being near Coimbatore, since the pipeline
+is the only heavy user.
+
+**Connect through the session pooler, not the direct endpoint.**
+
+```
+postgresql://postgres.hiaixnuoijkvdqzdsfpl:PASSWORD@aws-2-us-east-1.pooler.supabase.com:5432/postgres
+```
+
+Supabase's direct endpoint (`db.<ref>.supabase.co`) is IPv6-only unless you pay
+for the IPv4 add-on, and GitHub's runners are IPv4. The session pooler is IPv4
+proxied for free. It has to be the *session* pooler rather than the transaction
+pooler on 6543: psycopg3 promotes repeated queries to prepared statements, and
+transaction-mode pooling breaks those.
+
+Any other Postgres 16 or later will do; the schema is vanilla. The one hard
 requirement is that GitHub's runners can reach it, so a database bound to
 localhost cannot serve the scheduled pilot however well it serves development.
 

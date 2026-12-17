@@ -146,8 +146,9 @@ jobs:
       - name: Commit it
         if: ${{ always() && steps.gate.outputs.go == 'true' }}
         run: |
-          if git diff --quiet -- web/data/snapshot.json; then
-            echo "snapshot unchanged"
+          # Not `git diff --quiet`: generatedAt moves on every run, so that
+          # would commit eight times a weekday whatever happened.
+          if ! python scripts/snapshot_changed.py; then
             exit 0
           fi
           git config user.name  'anchorline-pilot'

@@ -1,0 +1,50 @@
+# Before the US open: read the news, decide, and write to Karthik.
+#
+# 11:10 UTC is 16:40 IST, and the earliest the US market ever opens is 13:30
+# UTC (summer; 14:30 in winter). That leaves well over two hours of margin,
+# which the schedule needs: GitHub's cron is best-effort and a busy minute can
+# run late. R14 says the report goes out before the open, so the margin is the
+# feature, not slack.
+
+name: premarket
+
+on:
+  schedule:
+    - cron: '10 11 * * 1-5'
+  workflow_dispatch:
+
+# A called workflow cannot hold more permission than its caller grants,
+# so the snapshot commit needs this here as well as in _pipeline.yml.
+permissions:
+  contents: write
+
+concurrency:
+  group: anchorline-premarket
+  cancel-in-progress: false
+
+jobs:
+  cycle:
+    uses: ./.github/workflows/_pipeline.yml
+    secrets: inherit
+    with:
+      timeout: 30
+      run: |
+        rc=0
+
+        echo "::group::Ingest"
+        python scripts/run_ingest.py || { echo "::warning::ingestion failed"; rc=1; }
+        echo "::endgroup::"
+
+        echo "::group::Decide"
+        python scripts/run_decide.py || { echo "::warning::the decision cycle failed"; rc=1; }
+        echo "::endgroup::"
+
+        # Deliberately not conditional on the two above. R14 asks for a report
+        # every day, quiet ones included, and a day the system fell over is
+        # exactly the day Karthik most needs to hear from it. A report built on
+        # a failed cycle is still true: it says nothing was decided.
+        echo "::group::Report"
+        python scripts/run_report.py --send || { echo "::error::the daily report did not send"; rc=1; }
+        echo "::endgroup::"
+
+        exit $rc

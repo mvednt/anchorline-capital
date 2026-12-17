@@ -1,0 +1,177 @@
+# The machinery every scheduled job shares: check out, install, run, then
+# refresh the dashboard.
+#
+# It lives in one place so the schedule files above it stay readable -- each of
+# those is a cron line and a list of commands, which is the part a person
+# actually needs to check. `secrets: inherit` at the call site means a new
+# credential is added here once rather than in four files, three of which
+# would be forgotten.
+
+name: pipeline
+
+on:
+  workflow_call:
+    inputs:
+      run:
+        description: Commands to run, from the repository root.
+        type: string
+        required: true
+      publish:
+        description: Refresh the dashboard afterwards.
+        type: boolean
+        default: true
+      publish-if:
+        description: >
+          Publish only when the run's output contains this text. Empty means
+          always publish. Used by the inbox, which runs every quarter hour and
+          has nothing new to show unless it actually changed the mandate.
+        type: string
+        default: ''
+      timeout:
+        type: number
+        default: 20
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: ${{ inputs.timeout }}
+    permissions:
+      contents: write          # the snapshot commit, and nothing else
+
+    env:
+      # Paper trading only. The trading URL is not configurable from here on
+      # purpose: config.py refuses to start against any host but the paper
+      # endpoint, and leaving it out of CI means a secret cannot move it.
+      ALPACA_API_KEY_ID: ${{ secrets.ALPACA_API_KEY_ID }}
+      ALPACA_API_SECRET_KEY: ${{ secrets.ALPACA_API_SECRET_KEY }}
+
+      OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
+      GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+
+      GMAIL_ADDRESS: ${{ secrets.GMAIL_ADDRESS }}
+      GMAIL_APP_PASSWORD: ${{ secrets.GMAIL_APP_PASSWORD }}
+      COUNTERPARTY_EMAIL: ${{ vars.COUNTERPARTY_EMAIL }}
+
+      DATABASE_URL: ${{ secrets.DATABASE_URL }}
+      SEC_USER_AGENT: ${{ secrets.SEC_USER_AGENT }}
+
+      # A repository variable, not a secret: it is a switch, not a credential,
+      # and it should be readable by anyone auditing the pilot. Unset means
+      # false, so a half-configured repository cannot place orders.
+      EXECUTION_ENABLED: ${{ vars.EXECUTION_ENABLED }}
+      LOG_LEVEL: INFO
+
+      VERCEL_TOKEN: ${{ secrets.VERCEL_TOKEN }}
+      VERCEL_ORG_ID: ${{ secrets.VERCEL_ORG_ID }}
+      VERCEL_PROJECT_ID: ${{ secrets.VERCEL_PROJECT_ID }}
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+          cache: pip
+          cache-dependency-path: requirements.txt
+
+      - name: Install
+        run: pip install -r requirements.txt
+
+      - name: Check the credentials are present
+        id: creds
+        # Fail here rather than three steps later with a stack trace. An
+        # unattended run that cannot reach its database is the likeliest way
+        # this pilot dies quietly.
+        #
+        # "Not set up yet" and "broken" are different things and get different
+        # answers. A repository with none of these configured is one where
+        # nobody has added the secrets yet: the inbox alone runs ninety-six
+        # times a day, and failing all of them would bury the real failure
+        # when it comes. A repository with *some* of them is misconfigured,
+        # and that is worth a red mark every time.
+        run: |
+          present=; missing=
+          for v in ALPACA_API_KEY_ID ALPACA_API_SECRET_KEY DATABASE_URL; do
+            if [ -n "${!v:-}" ]; then present="$present $v"; else missing="$missing $v"; fi
+          done
+
+          if [ -z "$present" ]; then
+            echo "::notice::The pilot is not configured yet, so there is nothing to run. See docs/OPERATIONS.md."
+            echo "ready=false" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+          if [ -n "$missing" ]; then
+            echo "::error::Partly configured. These secrets are missing:$missing"
+            echo "Settings -> Secrets and variables -> Actions. See docs/OPERATIONS.md."
+            exit 1
+          fi
+          echo "ready=true" >> "$GITHUB_OUTPUT"
+          echo "credentials present"
+
+      - name: Run
+        id: run
+        if: steps.creds.outputs.ready == 'true'
+        env:
+          ANCHORLINE_STEPS: ${{ inputs.run }}
+        run: |
+          # Via the environment, not ${{ }} interpolation: the input becomes
+          # data the shell reads rather than script the shell is built from.
+          printf '%s\n' "$ANCHORLINE_STEPS" > "$RUNNER_TEMP/steps.sh"
+          set -o pipefail
+          bash -euo pipefail "$RUNNER_TEMP/steps.sh" 2>&1 | tee "$RUNNER_TEMP/run.log"
+
+      - name: Decide whether to publish
+        id: gate
+        if: ${{ always() && inputs.publish && steps.creds.outputs.ready == 'true' }}
+        env:
+          MARKER: ${{ inputs.publish-if }}
+        run: |
+          if [ -z "$MARKER" ]; then
+            echo "go=true" >> "$GITHUB_OUTPUT"
+          elif [ -f "$RUNNER_TEMP/run.log" ] && grep -qF -- "$MARKER" "$RUNNER_TEMP/run.log"; then
+            echo "go=true" >> "$GITHUB_OUTPUT"
+            echo "found \"$MARKER\" in the output; refreshing the dashboard"
+          else
+            echo "go=false" >> "$GITHUB_OUTPUT"
+            echo "nothing the dashboard needs to show; leaving it alone"
+          fi
+
+      # always(): a failed run still changed something worth showing, and a
+      # dashboard frozen at yesterday is worse than one that shows the gap.
+      - name: Export the snapshot
+        if: ${{ always() && steps.gate.outputs.go == 'true' }}
+        run: python scripts/export_snapshot.py
+
+      - name: Commit it
+        if: ${{ always() && steps.gate.outputs.go == 'true' }}
+        run: |
+          if git diff --quiet -- web/data/snapshot.json; then
+            echo "snapshot unchanged"
+            exit 0
+          fi
+          git config user.name  'anchorline-pilot'
+          git config user.email 'actions@github.com'
+          git add web/data/snapshot.json
+          # [skip ci] keeps Vercel's git integration from deploying this too --
+          # the next step deploys deliberately, and twice is a waste of the
+          # daily deployment budget.
+          git commit -m "Pilot snapshot $(date -u +'%Y-%m-%d %H:%MZ') [skip ci]"
+          for attempt in 1 2 3; do
+            if git push origin "HEAD:${GITHUB_REF_NAME}"; then exit 0; fi
+            echo "push rejected (attempt $attempt); rebasing on what landed first"
+            git pull --rebase --autostash origin "${GITHUB_REF_NAME}" || true
+            sleep $((attempt * 5))
+          done
+          echo "::warning::could not push the snapshot after three attempts"
+
+      - name: Deploy the dashboard
+        if: ${{ always() && steps.gate.outputs.go == 'true' && env.VERCEL_TOKEN != '' }}
+        working-directory: web
+        run: |
+          npx --yes vercel@latest pull --yes --environment=production --token="$VERCEL_TOKEN"
+          npx --yes vercel@latest build --prod --token="$VERCEL_TOKEN"
+          npx --yes vercel@latest deploy --prebuilt --prod --token="$VERCEL_TOKEN"
+
+      - name: Say so if the dashboard was not deployed
+        if: ${{ always() && steps.gate.outputs.go == 'true' && env.VERCEL_TOKEN == '' }}
+        run: echo "::warning::VERCEL_TOKEN is not set, so the live dashboard still shows the last deployed snapshot."

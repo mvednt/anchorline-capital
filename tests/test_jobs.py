@@ -1,0 +1,92 @@
+"""The run-once guard, against a real Postgres.
+
+These are the only tests here that need a database. The guard's whole substance
+is a partial unique index and an ON CONFLICT clause that has to match it, and
+neither of those can be exercised by a fake -- a stub would just agree with
+whatever the code believed. Skipped when DATABASE_URL is unset so the rest of
+the suite still runs anywhere.
+"""
+
+from __future__ import annotations
+
+import os
+import uuid
+
+import pytest
+
+from anchorline.io.db import Database
+
+pytestmark = pytest.mark.skipif(
+    not os.environ.get("DATABASE_URL"),
+    reason="needs a Postgres with db/migrations applied",
+)
+
+
+@pytest.fixture
+def db():
+    return Database()
+
+
+@pytest.fixture
+def key():
+    return f"test:{uuid.uuid4().hex[:12]}"
+
+
+def test_first_claim_runs(db, key):
+    with db.connect() as conn:
+        with db.job(conn, "test", key) as claimed:
+            assert claimed is not None
+
+
+def test_second_claim_is_refused(db, key):
+    """The double-fire case: cron firing twice must not run the job twice."""
+    with db.connect() as conn:
+        with db.job(conn, "test", key) as first:
+            assert first is not None
+        with db.job(conn, "test", key) as second:
+            assert second is None
+
+
+def test_failed_run_releases_its_key(db, key):
+    """A failure must be retryable.
+
+    The window runs while nobody is awake (R2), so an automatic retry is the
+    only recovery there is. A guard that held the key after a crash would turn
+    one timeout into a lost trading day.
+    """
+    with db.connect() as conn:
+        with pytest.raises(RuntimeError):
+            with db.job(conn, "test", key):
+                raise RuntimeError("simulated timeout")
+
+        with db.job(conn, "test", key) as retry:
+            assert retry is not None, "a failed run is still holding its key"
+
+
+def test_failure_is_still_recorded(db, key):
+    """Retryable is not the same as forgotten."""
+    with db.connect() as conn:
+        with pytest.raises(RuntimeError):
+            with db.job(conn, "test", key):
+                raise RuntimeError("simulated timeout")
+
+        row = conn.execute(
+            "SELECT status, error FROM job_runs "
+            " WHERE idempotency_key = %s AND status = 'failed'",
+            (key,),
+        ).fetchone()
+        assert row is not None
+        assert "simulated timeout" in row["error"]
+
+
+def test_detail_is_stored_on_success(db, key):
+    with db.connect() as conn:
+        with db.job(conn, "test", key) as claimed:
+            claimed.update(candidates=7, accepted=2)
+
+        row = conn.execute(
+            "SELECT status, detail FROM job_runs WHERE idempotency_key = %s",
+            (key,),
+        ).fetchone()
+        assert row["status"] == "succeeded"
+        assert row["detail"] == {"candidates": 7, "accepted": 2}

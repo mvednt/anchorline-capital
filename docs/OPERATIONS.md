@@ -1,0 +1,124 @@
+# Running the pilot unattended
+
+R1 asks for a system that runs with no human intervention for the whole
+window, and R2 explains why that is hard: the US market opens at 20:00 IST and
+closes at 02:30 IST, so the entire trading day happens while everyone in
+Coimbatore is asleep. Nothing here may depend on somebody being awake to start
+it.
+
+GitHub Actions is the scheduler. Vercel was the obvious alternative and cannot
+do it: cron on the Hobby plan fires once a day, and this pilot needs six
+distinct moments.
+
+## The day
+
+All times UTC, because that is what cron speaks. IST is UTC+5:30; the US market
+runs 14:30-21:00 UTC in winter and 13:30-20:00 UTC in summer.
+
+| Workflow | Cron | IST | What it does |
+|---|---|---|---|
+| `premarket` | `10 11 * * 1-5` | 16:40 | Ingest the news, run the decision cycle, email the daily report |
+| `market-open` | `35 13`, `35 14 * * 1-5` | 19:05, 20:05 | Place the orders the cycle decided on |
+| `monitor` | `5 14-21 * * 1-5` | 19:35-02:35 hourly | Reconcile with the broker, close what has hit its deadline |
+| `inbox` | `*/15 * * * *` | every quarter hour | Read Karthik's mail, apply mandate changes, reply |
+| `tests` | on push | — | The suite, against a real Postgres |
+
+Three things about that table are deliberate.
+
+**The report goes out 200 minutes before the open.** R14 wants it before the
+open, and GitHub's cron is best-effort — a busy minute runs late, sometimes by
+half an hour. The margin is the feature.
+
+**`market-open` has two cron lines for one event.** The US open is 13:30 UTC in
+summer and 14:30 in winter. A schedule pinned to either is wrong for half the
+year, and a rule encoding the switchover is a thing that rots silently. So both
+run, and Alpaca's own clock arbitrates: the executor asks whether the market is
+open and sends nothing when it is not. The run that lands in the closed
+half-hour costs a minute and logs `market is closed`. Running twice is safe
+regardless — the executor skips any decision that already has a trade against
+it.
+
+**The report runs even when the steps before it failed.** A day the system fell
+over is exactly the day Karthik most needs to hear from it, and a report built
+on a failed cycle is still true: it says nothing was decided.
+
+## Configuration
+
+Settings → Secrets and variables → Actions.
+
+### Secrets
+
+| Name | Needed for | Without it |
+|---|---|---|
+| `ALPACA_API_KEY_ID` | everything | every job fails at the credential check |
+| `ALPACA_API_SECRET_KEY` | everything | as above |
+| `DATABASE_URL` | everything | as above |
+| `OPENROUTER_API_KEY` | the decision cycle | falls back to Gemini |
+| `GEMINI_API_KEY` | the fallback | no decisions if OpenRouter is also down |
+| `GMAIL_ADDRESS` | mail, both ways | no daily report, no inbound instructions |
+| `GMAIL_APP_PASSWORD` | mail, both ways | as above |
+| `SEC_USER_AGENT` | EDGAR filings | EDGAR refuses the requests; other feeds still work |
+| `VERCEL_TOKEN` | publishing the dashboard | the site keeps showing the last deployed snapshot |
+| `VERCEL_ORG_ID` | publishing | as above |
+| `VERCEL_PROJECT_ID` | publishing | as above |
+
+The first three are checked explicitly at the start of every run, so a missing
+one fails in ten seconds with a readable message rather than three steps later
+with a stack trace.
+
+### Variables
+
+| Name | Value | Meaning |
+|---|---|---|
+| `EXECUTION_ENABLED` | `true` | place orders. Anything else, including unset, means every trading job runs as a dry run and says so |
+| `COUNTERPARTY_EMAIL` | `squad_1@pg27.mesaschool.co` | where reports go and whose instructions are obeyed |
+
+`EXECUTION_ENABLED` is a variable rather than a secret on purpose. It is a
+switch, not a credential, and anyone auditing the pilot should be able to read
+it. Unset means dry, so a half-configured repository cannot place orders.
+
+## How the dashboard stays current
+
+The site is built from `web/data/snapshot.json`, a committed file, not from a
+live query. R16 is blunt — a link that does not open scores zero — and a
+dashboard that queries a database at request time has a dependency that can be
+asleep, rate limited, or rotated out of credentials on the morning somebody
+opens the link. A free-tier Postgres pauses after about a week of inactivity,
+which is roughly the length of this pilot.
+
+So each run exports the snapshot, commits it if it changed, and deploys. The
+commit carries `[skip ci]` so Vercel's git integration does not deploy it a
+second time. If the push loses a race it is retried three times and then gives
+up with a warning rather than failing the run — the deploy uses the working
+tree, so the live site is correct even when the commit did not land.
+
+The inbox is the exception. It runs ninety-six times a day and almost always
+has nothing new to show, so it publishes only on runs where it actually changed
+the mandate. The hourly monitor refreshes the figures regardless.
+
+## Running twice
+
+Scheduled systems get run twice: cron occasionally double-fires, and re-running
+a failed step is the first thing anyone tries. Each job is guarded, and the
+guards are not the same shape because the risks are not:
+
+- **Decide** takes a lock on `decide:<date>` in `job_runs`. Without it a second
+  cycle writes a *second* accepted decision for the same symbol, and since both
+  are unexecuted the executor buys both — two legal 8% positions becoming one
+  16% one, R5 breached by the system agreeing with itself twice.
+- **Execute** needs no lock. It selects decisions that have no trade against
+  them, which is exact, and lets the two market-open runs be a feature.
+- **Report** claims its row in `emails_out` before sending, so a second run
+  finds the slot taken.
+- **Monitor** is reconciliation; running it again converges on the same state.
+
+A *failed* run does not keep its lock (migration 003). The window runs while
+nobody is awake, so an automatic retry is the only recovery available, and a
+guard that blocked the retry along with the double-fire would cost more days
+than it saved. The failed row stays as the record of what happened.
+
+## Running a job by hand
+
+Every workflow has `workflow_dispatch`, so Actions → the workflow → Run
+workflow does what the cron would have done. That is also how to rehearse the
+whole day without waiting for one.

@@ -107,15 +107,45 @@ def main() -> int:
               + (f"; no price for {', '.join(missing)}" if missing else ""))
 
         decider = Decider(db)
-        result = decider.run(
-            conn, cycle_date=cycle_date, portfolio=portfolio,
-            prices=prices, tradable=tradable, now=now,
-            commit=not args.dry_run,
-        )
 
         if args.dry_run:
+            result = decider.run(
+                conn, cycle_date=cycle_date, portfolio=portfolio,
+                prices=prices, tradable=tradable, now=now, commit=False,
+            )
             conn.rollback()
             print("\n(dry run — decisions rolled back, nothing written)")
+        else:
+            # One decision cycle per date, enforced in the database.
+            #
+            # The executor's own guard is per decision row: it skips a decision
+            # that already has a trade against it. That does not help here. A
+            # second cycle run before the open writes a *second* accepted
+            # decision for the same symbol, and both rows are unexecuted, so
+            # the executor buys both. Each was sized against a portfolio that
+            # did not know about the other, which is how two legal 8% positions
+            # become one 16% one -- R5 breached by the system agreeing with
+            # itself twice.
+            #
+            # Scheduling is what makes this reachable: cron can double fire,
+            # and re-running the step is the first thing anyone tries after a
+            # failure.
+            with db.job(conn, "decide", f"decide:{cycle_date}") as claimed:
+                if claimed is None:
+                    print(f"\nA decision cycle for {cycle_date} has already run. "
+                          f"Nothing decided; execution reads what that cycle left.")
+                    return 0
+
+                result = decider.run(
+                    conn, cycle_date=cycle_date, portfolio=portfolio,
+                    prices=prices, tradable=tradable, now=now, commit=True,
+                )
+                claimed.update(
+                    candidates=result.candidates,
+                    assessed=result.assessed,
+                    accepted=len(result.accepted),
+                    cost_usd=round(result.cost_usd, 4),
+                )
 
     print("\n" + "=" * 78)
     print(result.summary())

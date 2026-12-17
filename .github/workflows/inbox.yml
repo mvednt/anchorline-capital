@@ -1,0 +1,40 @@
+# Karthik's mailbox, every quarter hour (R12, R13).
+#
+# Frequent because the requirement is that a change is followed "from then on",
+# and the gap between an instruction arriving and the system obeying it is the
+# thing being measured. A change sent at 19:40 is in force for the 20:00 open.
+#
+# It runs around the clock rather than during the session. Karthik is in
+# Coimbatore and the market is in New York; there is no hour at which mail is
+# not worth reading.
+
+name: inbox
+
+on:
+  schedule:
+    - cron: '*/15 * * * *'
+  workflow_dispatch:
+
+# A called workflow cannot hold more permission than its caller grants,
+# so the snapshot commit needs this here as well as in _pipeline.yml.
+permissions:
+  contents: write
+
+concurrency:
+  group: anchorline-inbox
+  cancel-in-progress: false
+
+jobs:
+  read:
+    uses: ./.github/workflows/_pipeline.yml
+    secrets: inherit
+    with:
+      timeout: 10
+      # Ninety-six runs a day, and on almost all of them the mailbox is empty
+      # and there is nothing new for the dashboard to show. Publishing only
+      # when the mandate actually changed keeps the commit history readable and
+      # stays well inside the day's deployment budget; the hourly monitor
+      # refreshes the figures regardless.
+      publish-if: 'now in force'
+      run: |
+        python scripts/run_inbox.py --live

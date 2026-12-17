@@ -1,0 +1,61 @@
+# The test suite, on every push.
+#
+# Postgres is here for the handful of tests that cannot be written against a
+# fake: the run-once guard is a partial unique index plus an ON CONFLICT clause
+# that has to match it, and a stub would only ever agree with whatever the code
+# believed. Applying the migrations also means the schema itself is tested --
+# a migration that does not apply cleanly fails here rather than at 11:10 UTC
+# with nobody awake.
+
+name: tests
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  pytest:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+
+    services:
+      postgres:
+        image: postgres:17
+        env:
+          POSTGRES_PASSWORD: postgres
+        ports:
+          - 5432:5432
+        options: >-
+          --health-cmd pg_isready
+          --health-interval 10s
+          --health-timeout 5s
+          --health-retries 5
+
+    env:
+      DATABASE_URL: postgresql://postgres:postgres@localhost:5432/anchorline
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+          cache: pip
+          cache-dependency-path: requirements.txt
+
+      - name: Install
+        run: pip install -r requirements.txt
+
+      - name: Create the database and apply the migrations
+        env:
+          PGPASSWORD: postgres
+        run: |
+          psql -h localhost -U postgres -c 'CREATE DATABASE anchorline'
+          for f in db/migrations/*.sql; do
+            echo "applying $(basename "$f")"
+            psql -h localhost -U postgres -d anchorline -q -v ON_ERROR_STOP=1 -f "$f"
+          done
+
+      - name: Test
+        run: python -m pytest tests/ -q

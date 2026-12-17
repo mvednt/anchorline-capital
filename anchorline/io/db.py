@@ -188,12 +188,17 @@ class Database:
         Yields None if this job already ran -- GitHub Actions cron can double
         fire, and a second market-open execution would be a real problem rather
         than a cosmetic one.
+
+        A *failed* run does not hold its key (migration 003). The window runs
+        while nobody is awake, so a retry is the only recovery available, and a
+        guard that blocked the retry along with the double-fire would cost more
+        days than it saved. The failed row stays as the record of what happened.
         """
         row = conn.execute(
             """
             INSERT INTO job_runs (job_name, idempotency_key)
             VALUES (%s, %s)
-            ON CONFLICT (idempotency_key) DO NOTHING
+            ON CONFLICT (idempotency_key) WHERE status <> 'failed' DO NOTHING
             RETURNING id
             """,
             (name, key),

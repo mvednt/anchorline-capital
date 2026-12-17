@@ -1,0 +1,43 @@
+# At the open: place the orders the premarket cycle decided on.
+#
+# Two cron lines for one event. The US open is 13:30 UTC in summer and 14:30 in
+# winter, and a schedule pinned to either is wrong for half the year. Rather
+# than encode a rule that silently rots, both times run and Alpaca's own clock
+# decides: the executor asks whether the market is open and sends nothing if it
+# is not. The run that lands in the closed half-hour costs a minute and says
+# "market is closed".
+#
+# Running twice is safe on purpose. The executor skips any decision that
+# already has a trade against it, so the second run finds nothing to do.
+
+name: market-open
+
+on:
+  schedule:
+    - cron: '35 13 * * 1-5'   # 13:30 UTC open, March-November
+    - cron: '35 14 * * 1-5'   # 14:30 UTC open, November-March
+  workflow_dispatch:
+
+# A called workflow cannot hold more permission than its caller grants,
+# so the snapshot commit needs this here as well as in _pipeline.yml.
+permissions:
+  contents: write
+
+concurrency:
+  # Shared with the monitor: nothing else should be touching positions while
+  # orders are going out.
+  group: anchorline-trading
+  cancel-in-progress: false
+
+jobs:
+  execute:
+    uses: ./.github/workflows/_pipeline.yml
+    secrets: inherit
+    with:
+      run: |
+        if [ "${EXECUTION_ENABLED:-false}" = "true" ]; then
+          python scripts/run_execute.py --live
+        else
+          echo "::warning::EXECUTION_ENABLED is not true, so this is a dry run and no orders will be placed."
+          python scripts/run_execute.py
+        fi

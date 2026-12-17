@@ -1,0 +1,41 @@
+# Through the session: reconcile with the broker and close what must close.
+#
+# This is the job that keeps R4 -- every position sold within three trading
+# days. The broker holds a take-profit and a stop-loss for each position, so
+# most exits happen without us; this is what catches the ones that drift to
+# their deadline, and what notices a mandate change that bans a symbol we hold.
+#
+# Hourly from 14:05 to 21:05 UTC covers the trading session under either
+# daylight-saving regime. Running when the market happens to be shut is
+# harmless: reconciliation is read-mostly, and an exit order placed then simply
+# queues for the open, which is the earliest it could have filled anyway.
+
+name: monitor
+
+on:
+  schedule:
+    - cron: '5 14-21 * * 1-5'
+  workflow_dispatch:
+
+# A called workflow cannot hold more permission than its caller grants,
+# so the snapshot commit needs this here as well as in _pipeline.yml.
+permissions:
+  contents: write
+
+concurrency:
+  group: anchorline-trading
+  cancel-in-progress: false
+
+jobs:
+  positions:
+    uses: ./.github/workflows/_pipeline.yml
+    secrets: inherit
+    with:
+      timeout: 15
+      run: |
+        if [ "${EXECUTION_ENABLED:-false}" = "true" ]; then
+          python scripts/run_monitor.py --live
+        else
+          echo "::warning::EXECUTION_ENABLED is not true, so this is a dry run and nothing will be closed."
+          python scripts/run_monitor.py
+        fi

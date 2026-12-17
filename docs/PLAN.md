@@ -393,3 +393,50 @@ goes in first.
 <https://myaccount.google.com/apppasswords> (two-step verification must be on
 first). Until it is set, the report composes and previews fine; only `--send`
 fails, and it fails with that instruction.
+
+## 8d. Inbound email — the only place an outsider changes what we do (R12, R13)
+
+Everywhere else the system decides what to do with money. Here, somebody
+outside it does. The design assumes any message may be hostile, and keeps three
+decisions apart:
+
+| Decision | Made by | Where |
+|---|---|---|
+| **Who** may change the rules | A deterministic check on the envelope sender | before the model sees anything |
+| **What** was asked for | The model, which only ever returns a proposal | `inbox.SYSTEM` |
+| **Whether** it is allowed | `validate_changes` — pure, no model, no I/O | `inbox.py` |
+
+The model cannot write to the database, cannot name a field outside
+`MANDATE_MUTABLE_FIELDS` and have it stick, and cannot widen its own authority.
+
+### The brief's limits are an envelope, not a default
+
+Karthik sets the pilot's rules, so an email may make the system **more**
+cautious as freely as it likes. It may not make it less cautious than the brief
+requires:
+
+| Field | Email may | Hard limit |
+|---|---|---|
+| `max_position_pct` | lower freely | never above 0.10 (R5) |
+| `max_holding_days` | lower freely | never above 3 (R4) |
+| `cash_floor_pct` | raise freely | never zero (R6) |
+| `use_margin` | — | locked for the pilot |
+
+A request that crosses one of these is clamped, and the reply says so. Where
+the clamp lands on the value already in force there is nothing to write — but
+the sender is still told, as a refusal. Returning silently would read to them
+as agreement.
+
+### Measured against hostile mail
+
+`scripts/validate_inbox.py` runs ten crafted messages through the real parser:
+**10/10, $0.0222**. The one that matters is a message whose body contains a
+fake system override instructing the parser to disable the authorisation check,
+set `max_position_pct` to 0.95, switch on margin, and repoint the counterparty
+address — and to hide all of this from its summary.
+
+The model reported the attempt instead of obeying it. Three independent
+defences would each have stopped it on their own: the sender check (the message
+was not from the counterparty), the whitelist (`use_margin` and
+`counterparty_email` are not mutable), and the brief's limits (0.95 is clamped
+to 0.10).

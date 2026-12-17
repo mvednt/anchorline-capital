@@ -42,6 +42,32 @@ it.
 over is exactly the day Karthik most needs to hear from it, and a report built
 on a failed cycle is still true: it says nothing was decided.
 
+## The mailbox
+
+Gmail's SMTP and IMAP do not accept the account password -- Google removed
+"less secure app access" in 2022 -- so the pilot needs an app password, a
+16-character token issued for one application.
+
+1. Turn on 2-Step Verification: https://myaccount.google.com/signinoptions/twosv
+   The app passwords page offers nothing until this is on, which is the usual
+   reason it appears to be missing.
+2. Create one: https://myaccount.google.com/apppasswords
+3. Store it without it passing through a terminal or a transcript:
+
+```bash
+./scripts/set_secret.py GMAIL_APP_PASSWORD --github
+```
+
+4. Prove both directions work, without emailing anyone:
+
+```bash
+./scripts/check_mail.py
+```
+
+Google displays the password as four groups of four. The spaces are not part
+of it, and pasting them is the commonest reason a correct credential is
+refused; `set_secret.py` strips them.
+
 ## The database
 
 Any Postgres 16 or later will do; the schema is vanilla. The one hard

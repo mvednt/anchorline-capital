@@ -96,6 +96,30 @@ site is built from a committed snapshot rather than a live query.
 
 Settings → Secrets and variables → Actions.
 
+Rather than filling thirteen boxes by hand, fill `.env` and copy it up:
+
+```bash
+./scripts/sync_secrets.py --dry-run     # names and lengths, no values
+./scripts/sync_secrets.py
+```
+
+Values are piped to `gh`, never passed as arguments, so they stay out of the
+process list; nothing is printed but names and lengths. It refuses to sync a
+`DATABASE_URL` that points at localhost -- the one value that looks right and
+cannot work, since the runners have no route to it.
+
+Then confirm the whole thing is ready:
+
+```bash
+./scripts/preflight.py --github
+```
+
+That checks the paper-only guard, the broker, the database and whether its
+migrations are applied, the mailbox in both directions, the model keys and
+their fallback, and the Actions secrets. It places no orders, sends no mail
+and spends nothing. Non-zero exit means the pilot cannot yet run unattended,
+and each line says what to do.
+
 ### Secrets
 
 | Name | Needed for | Without it |

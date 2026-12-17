@@ -1,0 +1,796 @@
+{
+  "generatedAt": "2026-12-17T08:07:22+00:00",
+  "paperOnly": true,
+  "account": {
+    "broker": "Alpaca paper",
+    "equity": 100161.41,
+    "cash": 100161.41,
+    "startingEquity": 100000.0,
+    "pnl": 161.4100000000035,
+    "pnlPct": 0.0016141000000000627,
+    "realised": 161.41,
+    "reachable": true
+  },
+  "counts": {
+    "openPositions": 0,
+    "completedTrades": 1,
+    "targetTrades": 20,
+    "decisions": 12,
+    "cycles": 1,
+    "quietDays": 0,
+    "newsItems": 329,
+    "emailsIn": 0,
+    "reportsSent": 0
+  },
+  "compliance": {
+    "largestPositionPct": 0.0,
+    "positionCapPct": 0.1,
+    "maxHoldingDays": 3,
+    "overdue": [],
+    "cashPct": 1.0,
+    "cashFloorPct": 0.05,
+    "tradingPaused": false
+  },
+  "mandate": {
+    "version": 1,
+    "origin": "default",
+    "policy": {
+      "use_margin": false,
+      "stop_loss_pct": 0.04,
+      "banned_sectors": [],
+      "banned_symbols": [],
+      "cash_floor_pct": 0.05,
+      "max_sector_pct": 0.3,
+      "trading_paused": false,
+      "take_profit_pct": 0.06,
+      "conviction_floor": 0.62,
+      "max_holding_days": 3,
+      "max_position_pct": 0.1,
+      "max_concurrent_positions": 8,
+      "max_new_positions_per_day": 4
+    },
+    "history": [
+      {
+        "version": 1,
+        "origin": "default",
+        "changed": {},
+        "rationale": "Opening conditions as set out in the pilot brief: positions opened only on a specific news event, sold within three trading days, no single stock above 10% of the portfolio, and the account never out of cash.",
+        "at": "2026-12-16T23:33:13.061328+05:30"
+      }
+    ]
+  },
+  "positions": [],
+  "closed": [
+    {
+      "symbol": "JBL",
+      "qty": 36,
+      "entryPrice": 271.79,
+      "exitPrice": 276.2736,
+      "pnl": 161.41,
+      "pnlPct": 0.0165,
+      "reason": "max_holding_days",
+      "entryAt": "2026-12-17T00:13:37.280286+05:30",
+      "exitAt": "2026-12-17T00:18:56.209547+05:30",
+      "headline": "Jabil Reports Fiscal Q1 2027 Financial Results and Raises Full-Year Outlook",
+      "url": "https://www.nasdaq.com/articles/jabil-boosts-fy27-outlook-stock-surges-133-update",
+      "source": "Nasdaq"
+    }
+  ],
+  "decisions": [
+    {
+      "date": "2026-12-16",
+      "symbol": "JBL",
+      "accepted": true,
+      "conviction": 0.62,
+      "rejection": null,
+      "rationale": "A double beat and full-year guidance raise provide strong fundamental momentum for multi-day continuation.\nSubject check: Jabil reported quarterly earnings beating expectations and raised its full-year guidance.\nKey risk: The stock already surged over 13% on the release, risking near-term profit-taking.\nNews: \"Jabil Reports Fiscal Q1 2027 Financial Results and Raises Full-Year Outlook\" \u2014 https://www.nasdaq.com/articles/jabil-boosts-fy27-outlook-stock-surges-133-update\nSized at 36 shares (~$9,773, 9.8% of the book).",
+      "headline": "Jabil Reports Fiscal Q1 2027 Financial Results and Raises Full-Year Outlook",
+      "url": "https://www.nasdaq.com/articles/jabil-boosts-fy27-outlook-stock-surges-133-update",
+      "source": "Nasdaq"
+    },
+    {
+      "date": "2026-12-16",
+      "symbol": "CHRS",
+      "accepted": false,
+      "conviction": 0.75,
+      "rejection": "news is not bullish for this symbol",
+      "rationale": "A delisting or deficiency notice from Nasdaq signals regulatory non-compliance, frequently depressing equity value and institutional interest.\nSubject check: Coherus received a Nasdaq notice of delisting or failure to satisfy continued listing criteria.\nKey risk: The deficiency may be a minor administrative issue that the company quickly resolves.\nNews: \"Coherus Oncology, Inc.: 8-K -- Notice of Delisting or Failure to Satisfy a Continued Listing Rule or Standard; Transfer of Listing\" \u2014 https://www.sec.gov/Archives/edgar/data/1512762/000110465926137651/0001104659-26-137651-index.htm",
+      "headline": "Coherus Oncology, Inc.: 8-K -- Notice of Delisting or Failure to Satisfy a Continued Listing Rule or Standard; Transfer of Listing",
+      "url": "https://www.sec.gov/Archives/edgar/data/1512762/000110465926137651/0001104659-26-137651-index.htm",
+      "source": "SEC EDGAR"
+    },
+    {
+      "date": "2026-12-16",
+      "symbol": "APG",
+      "accepted": false,
+      "conviction": 0.55,
+      "rejection": "conviction below the mandate floor",
+      "rationale": "Setting an ambitious $10 billion revenue target for 2027 alongside a bolt-on expansion into the Middle East provides positive multi-year growth clarity. However, the exact revision details for the 2026 outlook are omitted from the summary.\nSubject check: APi Group announced an updated 2026 outlook, an acquisition, and a $10B 2027 revenue goal.\nKey risk: The 2026 outlook update could be mixed or lower, and long-term targets often face execution skepticism.\nNews: \"APi Group Updates 2026 Outlook and Sets $10 Billion Revenue Target for 2027\" \u2014 https://www.businesswire.com/newsroom/industry/energy",
+      "headline": "APi Group Updates 2026 Outlook and Sets $10 Billion Revenue Target for 2027",
+      "url": "https://www.businesswire.com/newsroom/industry/energy",
+      "source": "Business Wire"
+    },
+    {
+      "date": "2026-12-16",
+      "symbol": "CSAI",
+      "accepted": false,
+      "conviction": 0.45,
+      "rejection": "news is not bullish for this symbol",
+      "rationale": "Unregistered sales of equity securities typically indicate share dilution or private placement financing at a discount.\nSubject check: Cloudastructure filed an 8-K disclosing unregistered equity sales and a material definitive agreement.\nKey risk: The definitive agreement could be a value-accretive strategic partnership once detailed terms are reviewed.\nNews: \"CLOUDASTRUCTURE, INC.: 8-K -- Entry into a Material Definitive Agreement; Unregistered Sales of Equity Securities; Other Events; Financial Statements and Exhibits\" \u2014 https://www.sec.gov/Archives/edgar/data/1709628/000168316826009567/0001683168-26-009567-index.htm",
+      "headline": "CLOUDASTRUCTURE, INC.: 8-K -- Entry into a Material Definitive Agreement; Unregistered Sales of Equity Securities; Other Events; Financial Statements and Exhibits",
+      "url": "https://www.sec.gov/Archives/edgar/data/1709628/000168316826009567/0001683168-26-009567-index.htm",
+      "source": "SEC EDGAR"
+    },
+    {
+      "date": "2026-12-16",
+      "symbol": "HODL",
+      "accepted": false,
+      "conviction": 0.4,
+      "rejection": "news is not bullish for this symbol",
+      "rationale": "Issuing 1.6 million new common shares creates immediate equity dilution for existing shareholders.\nSubject check: SOL Strategies is issuing 1.6 million shares to settle remaining acquisition consideration.\nKey risk: Eliminating contingent or debt liabilities via equity could be perceived positively by the market.\nNews: \"SOL Strategies Announces Agreement for Remaining Orangefin Acquisition Consideration\" \u2014 https://www.newsfilecorp.com/release/328921/SOL-Strategies-Announces-Agreement-for-Remaining-Orangefin-Acquisition-Consideration",
+      "headline": "SOL Strategies Announces Agreement for Remaining Orangefin Acquisition Consideration",
+      "url": "https://www.newsfilecorp.com/release/328921/SOL-Strategies-Announces-Agreement-for-Remaining-Orangefin-Acquisition-Consideration",
+      "source": "Newsfile Corp"
+    },
+    {
+      "date": "2026-12-16",
+      "symbol": "PGR",
+      "accepted": false,
+      "conviction": 0.35,
+      "rejection": "news is not bullish for this symbol",
+      "rationale": "Progressive routinely publishes monthly results, and without historical baseline or consensus expectations provided for net income and premiums written, the directional surprise cannot be established.\nSubject check: Progressive released its scheduled monthly financial report for November 2026.\nKey risk: Underwriting margins or combined ratios in the detailed release could deviate from consensus expectations.\nNews: \"The Progressive Corporation Reports November 2026 Financial Results\" \u2014 https://www.globenewswire.com/news-release/2026/12/16/3422560/0/en/progressive-reports-november-2026-results.html",
+      "headline": "The Progressive Corporation Reports November 2026 Financial Results",
+      "url": "https://www.globenewswire.com/news-release/2026/12/16/3422560/0/en/progressive-reports-november-2026-results.html",
+      "source": "GlobeNewswire"
+    },
+    {
+      "date": "2026-12-16",
+      "symbol": "CLBT",
+      "accepted": false,
+      "conviction": 0.3,
+      "rejection": "news is not bullish for this symbol",
+      "rationale": "The $60 million cash acquisition adds web intelligence capabilities, but without disclosed financial contributions or accretion metrics, it is unlikely to spur a short-term rally.\nSubject check: Cellebrite is the acquiring company purchasing Vetric for $60 million in cash.\nKey risk: Investors may view the cash outlay skeptically if near-term integration costs weigh on margins.\nNews: \"Cellebrite Acquires Web Intelligence Firm Vetric\" \u2014 https://www.prnewswire.com/news-releases/cellebrite-acquires-leading-web-intelligence-firm-vetric-302969082.html",
+      "headline": "Cellebrite Acquires Web Intelligence Firm Vetric",
+      "url": "https://www.prnewswire.com/news-releases/cellebrite-acquires-leading-web-intelligence-firm-vetric-302969082.html",
+      "source": "PR Newswire"
+    },
+    {
+      "date": "2026-12-16",
+      "symbol": "BELFA",
+      "accepted": false,
+      "conviction": 0.25,
+      "rejection": "news is not bullish for this symbol",
+      "rationale": "Buying out the remaining 20% minority interest of an already-controlled subsidiary for $117 million is an operational cleanup that offers no fresh upside catalyst.\nSubject check: Bel Fuse is the buyer acquiring the remaining 20% minority stake in Enercon Technologies.\nKey risk: The significant cash outflow could pressure balance sheet liquidity without immediate revenue upside.\nNews: \"Bel Fuse Completes Acquisition of Remaining 20% Stake in Enercon Technologies\" \u2014 https://www.globenewswire.com/news-release/2026/12/16/3422599/0/en/bel-fuse-completes-acquisition-of-remaining-20-stake-in-enercon.html",
+      "headline": "Bel Fuse Completes Acquisition of Remaining 20% Stake in Enercon Technologies",
+      "url": "https://www.globenewswire.com/news-release/2026/12/16/3422599/0/en/bel-fuse-completes-acquisition-of-remaining-20-stake-in-enercon.html",
+      "source": "GlobeNewswire"
+    },
+    {
+      "date": "2026-12-16",
+      "symbol": "SYY",
+      "accepted": false,
+      "conviction": 0.2,
+      "rejection": "news is not bullish for this symbol",
+      "rationale": "Closing a previously announced acquisition following regulatory approval is an expected milestone that should already be priced into the stock.\nSubject check: Sysco is the acquirer finalizing its purchase of Jetro Restaurant Depot.\nKey risk: Integration risks and debt load taken on to fund the large wholesale acquisition.\nNews: \"Sysco Completes Acquisition of Jetro Restaurant Depot\" \u2014 https://www.globenewswire.com/news-release/2026/12/16/3422574/2867/en/sysco-completes-acquisition-of-jetro-restaurant-depot.html",
+      "headline": "Sysco Completes Acquisition of Jetro Restaurant Depot",
+      "url": "https://www.globenewswire.com/news-release/2026/12/16/3422574/2867/en/sysco-completes-acquisition-of-jetro-restaurant-depot.html",
+      "source": "GlobeNewswire"
+    },
+    {
+      "date": "2026-12-16",
+      "symbol": "PAAS",
+      "accepted": false,
+      "conviction": 0.1,
+      "rejection": "news is not bullish for this symbol",
+      "rationale": "A $1.5 million payment extension granted to a junior explorer is completely immaterial to a multi-billion dollar producer like Pan American Silver.\nSubject check: Pan American Silver is the creditor/seller granting a payment deferral to Xali Gold.\nKey risk: Counterparty credit risk or further delay in receiving the minor receivable.\nNews: \"Pan American Silver Agrees to Extend Payment Due Date for Pico Machay Project\" \u2014 https://www.globenewswire.com/news-release/2026/12/16/3422462/0/en/xali-gold-secures-extension-of-payment-to-pan-american-silver-for-pico-machay.html",
+      "headline": "Pan American Silver Agrees to Extend Payment Due Date for Pico Machay Project",
+      "url": "https://www.globenewswire.com/news-release/2026/12/16/3422462/0/en/xali-gold-secures-extension-of-payment-to-pan-american-silver-for-pico-machay.html",
+      "source": "GlobeNewswire"
+    },
+    {
+      "date": "2026-12-16",
+      "symbol": "TTC",
+      "accepted": false,
+      "conviction": 0.1,
+      "rejection": "news is not bullish for this symbol",
+      "rationale": "The filing placeholder contains no earnings figures, guidance, or operational commentary to evaluate.\nSubject check: Toro filed an 8-K reporting results of operations and financial condition.\nKey risk: The underlying earnings release may contain unexpected negative operational results.\nNews: \"TORO CO: 8-K -- Results of Operations and Financial Condition; Financial Statements and Exhibits\" \u2014 https://www.sec.gov/Archives/edgar/data/737758/000073775826000064/0000737758-26-000064-index.htm",
+      "headline": "TORO CO: 8-K -- Results of Operations and Financial Condition; Financial Statements and Exhibits",
+      "url": "https://www.sec.gov/Archives/edgar/data/737758/000073775826000064/0000737758-26-000064-index.htm",
+      "source": "SEC EDGAR"
+    },
+    {
+      "date": "2026-12-16",
+      "symbol": "ABM",
+      "accepted": false,
+      "conviction": 0.1,
+      "rejection": "news is not bullish for this symbol",
+      "rationale": "The filing header does not disclose actual revenue, earnings figures, or guidance metrics.\nSubject check: ABM Industries filed an 8-K announcing earnings results of operations.\nKey risk: The actual underlying earnings release could contain material surprises in either direction.\nNews: \"ABM INDUSTRIES INC /DE/: 8-K -- Results of Operations and Financial Condition; Other Events; Financial Statements and Exhibits\" \u2014 https://www.sec.gov/Archives/edgar/data/771497/000119312526498453/0001193125-26-498453-index.htm",
+      "headline": "ABM INDUSTRIES INC /DE/: 8-K -- Results of Operations and Financial Condition; Other Events; Financial Statements and Exhibits",
+      "url": "https://www.sec.gov/Archives/edgar/data/771497/000119312526498453/0001193125-26-498453-index.htm",
+      "source": "SEC EDGAR"
+    }
+  ],
+  "sources": [
+    {
+      "name": "Nasdaq",
+      "tier": "B",
+      "baseWeight": 0.7,
+      "learned": 1.167,
+      "effective": 0.8169,
+      "attributed": 1,
+      "won": 1
+    },
+    {
+      "name": "PR Newswire",
+      "tier": "A",
+      "baseWeight": 1.0,
+      "learned": 1.0,
+      "effective": 1.0,
+      "attributed": 0,
+      "won": 0
+    },
+    {
+      "name": "Business Wire",
+      "tier": "A",
+      "baseWeight": 1.0,
+      "learned": 1.0,
+      "effective": 1.0,
+      "attributed": 0,
+      "won": 0
+    },
+    {
+      "name": "SEC EDGAR",
+      "tier": "A",
+      "baseWeight": 1.0,
+      "learned": 1.0,
+      "effective": 1.0,
+      "attributed": 0,
+      "won": 0
+    },
+    {
+      "name": "GlobeNewswire",
+      "tier": "A",
+      "baseWeight": 1.0,
+      "learned": 1.0,
+      "effective": 1.0,
+      "attributed": 0,
+      "won": 0
+    },
+    {
+      "name": "Federal Reserve",
+      "tier": "A",
+      "baseWeight": 1.0,
+      "learned": 1.0,
+      "effective": 1.0,
+      "attributed": 0,
+      "won": 0
+    },
+    {
+      "name": "Bureau of Labor Statistics",
+      "tier": "A",
+      "baseWeight": 1.0,
+      "learned": 1.0,
+      "effective": 1.0,
+      "attributed": 0,
+      "won": 0
+    },
+    {
+      "name": "Bureau of Economic Analysis",
+      "tier": "A",
+      "baseWeight": 1.0,
+      "learned": 1.0,
+      "effective": 1.0,
+      "attributed": 0,
+      "won": 0
+    },
+    {
+      "name": "US Treasury",
+      "tier": "A",
+      "baseWeight": 1.0,
+      "learned": 1.0,
+      "effective": 1.0,
+      "attributed": 0,
+      "won": 0
+    },
+    {
+      "name": "Investegate",
+      "tier": "A",
+      "baseWeight": 0.9,
+      "learned": 1.0,
+      "effective": 0.9,
+      "attributed": 0,
+      "won": 0
+    },
+    {
+      "name": "ACCESS Newswire",
+      "tier": "A",
+      "baseWeight": 0.9,
+      "learned": 1.0,
+      "effective": 0.9,
+      "attributed": 0,
+      "won": 0
+    },
+    {
+      "name": "EQS News",
+      "tier": "A",
+      "baseWeight": 0.9,
+      "learned": 1.0,
+      "effective": 0.9,
+      "attributed": 0,
+      "won": 0
+    },
+    {
+      "name": "Newsfile Corp",
+      "tier": "A",
+      "baseWeight": 0.9,
+      "learned": 1.0,
+      "effective": 0.9,
+      "attributed": 0,
+      "won": 0
+    },
+    {
+      "name": "Notified",
+      "tier": "A",
+      "baseWeight": 0.9,
+      "learned": 1.0,
+      "effective": 0.9,
+      "attributed": 0,
+      "won": 0
+    },
+    {
+      "name": "The Newswire (Canada)",
+      "tier": "A",
+      "baseWeight": 0.85,
+      "learned": 1.0,
+      "effective": 0.85,
+      "attributed": 0,
+      "won": 0
+    },
+    {
+      "name": "Reuters",
+      "tier": "B",
+      "baseWeight": 0.75,
+      "learned": 1.0,
+      "effective": 0.75,
+      "attributed": 0,
+      "won": 0
+    },
+    {
+      "name": "Associated Press",
+      "tier": "B",
+      "baseWeight": 0.75,
+      "learned": 1.0,
+      "effective": 0.75,
+      "attributed": 0,
+      "won": 0
+    },
+    {
+      "name": "Bloomberg",
+      "tier": "B",
+      "baseWeight": 0.75,
+      "learned": 1.0,
+      "effective": 0.75,
+      "attributed": 0,
+      "won": 0
+    },
+    {
+      "name": "Dow Jones Newswires",
+      "tier": "B",
+      "baseWeight": 0.75,
+      "learned": 1.0,
+      "effective": 0.75,
+      "attributed": 0,
+      "won": 0
+    },
+    {
+      "name": "The Wall Street Journal",
+      "tier": "B",
+      "baseWeight": 0.75,
+      "learned": 1.0,
+      "effective": 0.75,
+      "attributed": 0,
+      "won": 0
+    },
+    {
+      "name": "CNBC",
+      "tier": "B",
+      "baseWeight": 0.75,
+      "learned": 1.0,
+      "effective": 0.75,
+      "attributed": 0,
+      "won": 0
+    },
+    {
+      "name": "MarketWatch",
+      "tier": "B",
+      "baseWeight": 0.75,
+      "learned": 1.0,
+      "effective": 0.75,
+      "attributed": 0,
+      "won": 0
+    },
+    {
+      "name": "Barrons",
+      "tier": "B",
+      "baseWeight": 0.75,
+      "learned": 1.0,
+      "effective": 0.75,
+      "attributed": 0,
+      "won": 0
+    },
+    {
+      "name": "Morningstar",
+      "tier": "B",
+      "baseWeight": 0.7,
+      "learned": 1.0,
+      "effective": 0.7,
+      "attributed": 0,
+      "won": 0
+    },
+    {
+      "name": "Benzinga",
+      "tier": "B",
+      "baseWeight": 0.7,
+      "learned": 1.0,
+      "effective": 0.7,
+      "attributed": 0,
+      "won": 0
+    },
+    {
+      "name": "Barchart",
+      "tier": "B",
+      "baseWeight": 0.65,
+      "learned": 1.0,
+      "effective": 0.65,
+      "attributed": 0,
+      "won": 0
+    },
+    {
+      "name": "StreetInsider",
+      "tier": "B",
+      "baseWeight": 0.6,
+      "learned": 1.0,
+      "effective": 0.6,
+      "attributed": 0,
+      "won": 0
+    },
+    {
+      "name": "MarketScreener",
+      "tier": "B",
+      "baseWeight": 0.6,
+      "learned": 1.0,
+      "effective": 0.6,
+      "attributed": 0,
+      "won": 0
+    },
+    {
+      "name": "Stock Analysis",
+      "tier": "B",
+      "baseWeight": 0.55,
+      "learned": 1.0,
+      "effective": 0.55,
+      "attributed": 0,
+      "won": 0
+    },
+    {
+      "name": "Newswire.ca",
+      "tier": "C",
+      "baseWeight": 0.4,
+      "learned": 1.0,
+      "effective": 0.4,
+      "attributed": 0,
+      "won": 0
+    },
+    {
+      "name": "Simply Wall St",
+      "tier": "C",
+      "baseWeight": 0.4,
+      "learned": 1.0,
+      "effective": 0.4,
+      "attributed": 0,
+      "won": 0
+    },
+    {
+      "name": "TipRanks",
+      "tier": "C",
+      "baseWeight": 0.4,
+      "learned": 1.0,
+      "effective": 0.4,
+      "attributed": 0,
+      "won": 0
+    },
+    {
+      "name": "InvestorPlace",
+      "tier": "C",
+      "baseWeight": 0.4,
+      "learned": 1.0,
+      "effective": 0.4,
+      "attributed": 0,
+      "won": 0
+    },
+    {
+      "name": "The Motley Fool",
+      "tier": "C",
+      "baseWeight": 0.4,
+      "learned": 1.0,
+      "effective": 0.4,
+      "attributed": 0,
+      "won": 0
+    },
+    {
+      "name": "Zacks",
+      "tier": "C",
+      "baseWeight": 0.4,
+      "learned": 1.0,
+      "effective": 0.4,
+      "attributed": 0,
+      "won": 0
+    },
+    {
+      "name": "Quantisnow",
+      "tier": "C",
+      "baseWeight": 0.4,
+      "learned": 1.0,
+      "effective": 0.4,
+      "attributed": 0,
+      "won": 0
+    },
+    {
+      "name": "Seeking Alpha",
+      "tier": "C",
+      "baseWeight": 0.4,
+      "learned": 1.0,
+      "effective": 0.4,
+      "attributed": 0,
+      "won": 0
+    },
+    {
+      "name": "moomoo",
+      "tier": "C",
+      "baseWeight": 0.35,
+      "learned": 1.0,
+      "effective": 0.35,
+      "attributed": 0,
+      "won": 0
+    },
+    {
+      "name": "Milano Finanza",
+      "tier": "C",
+      "baseWeight": 0.35,
+      "learned": 1.0,
+      "effective": 0.35,
+      "attributed": 0,
+      "won": 0
+    },
+    {
+      "name": "EIN Presswire",
+      "tier": "C",
+      "baseWeight": 0.3,
+      "learned": 1.0,
+      "effective": 0.3,
+      "attributed": 0,
+      "won": 0
+    },
+    {
+      "name": "Avanza",
+      "tier": "C",
+      "baseWeight": 0.3,
+      "learned": 1.0,
+      "effective": 0.3,
+      "attributed": 0,
+      "won": 0
+    },
+    {
+      "name": "Vox Markets",
+      "tier": "C",
+      "baseWeight": 0.3,
+      "learned": 1.0,
+      "effective": 0.3,
+      "attributed": 0,
+      "won": 0
+    },
+    {
+      "name": "finanznachrichten.de",
+      "tier": "C",
+      "baseWeight": 0.3,
+      "learned": 1.0,
+      "effective": 0.3,
+      "attributed": 0,
+      "won": 0
+    },
+    {
+      "name": "finanzen.net group",
+      "tier": "C",
+      "baseWeight": 0.3,
+      "learned": 1.0,
+      "effective": 0.3,
+      "attributed": 0,
+      "won": 0
+    },
+    {
+      "name": "24-7 Press Release",
+      "tier": "C",
+      "baseWeight": 0.25,
+      "learned": 1.0,
+      "effective": 0.25,
+      "attributed": 0,
+      "won": 0
+    },
+    {
+      "name": "NewMediaWire",
+      "tier": "C",
+      "baseWeight": 0.25,
+      "learned": 1.0,
+      "effective": 0.25,
+      "attributed": 0,
+      "won": 0
+    },
+    {
+      "name": "HT Syndication",
+      "tier": "C",
+      "baseWeight": 0.25,
+      "learned": 1.0,
+      "effective": 0.25,
+      "attributed": 0,
+      "won": 0
+    },
+    {
+      "name": "ShareProphets",
+      "tier": "C",
+      "baseWeight": 0.25,
+      "learned": 1.0,
+      "effective": 0.25,
+      "attributed": 0,
+      "won": 0
+    },
+    {
+      "name": "VARINDIA",
+      "tier": "C",
+      "baseWeight": 0.25,
+      "learned": 1.0,
+      "effective": 0.25,
+      "attributed": 0,
+      "won": 0
+    },
+    {
+      "name": "Stockhouse",
+      "tier": "C",
+      "baseWeight": 0.25,
+      "learned": 1.0,
+      "effective": 0.25,
+      "attributed": 0,
+      "won": 0
+    },
+    {
+      "name": "Unknown",
+      "tier": "C",
+      "baseWeight": 0.25,
+      "learned": 1.0,
+      "effective": 0.25,
+      "attributed": 0,
+      "won": 0
+    },
+    {
+      "name": "Stocktwits",
+      "tier": "C",
+      "baseWeight": 0.15,
+      "learned": 1.0,
+      "effective": 0.15,
+      "attributed": 0,
+      "won": 0
+    },
+    {
+      "name": "CEO.CA",
+      "tier": "C",
+      "baseWeight": 0.15,
+      "learned": 1.0,
+      "effective": 0.15,
+      "attributed": 0,
+      "won": 0
+    }
+  ],
+  "costs": {
+    "today": 0.0046,
+    "total": 0.0613,
+    "byDay": [
+      {
+        "day": "2026-12-16",
+        "amount": 0.0567,
+        "inputTokens": 21789,
+        "outputTokens": 10760
+      },
+      {
+        "day": "2026-12-17",
+        "amount": 0.0046,
+        "inputTokens": 2349,
+        "outputTokens": 752
+      }
+    ]
+  },
+  "families": [
+    {
+      "name": "Family 01",
+      "contact": "Point of contact 01",
+      "sharePct": 0.12,
+      "slug": "fam-01-a7k2m9"
+    },
+    {
+      "name": "Family 02",
+      "contact": "Point of contact 02",
+      "sharePct": 0.105,
+      "slug": "fam-02-c4p8x1"
+    },
+    {
+      "name": "Family 03",
+      "contact": "Point of contact 03",
+      "sharePct": 0.095,
+      "slug": "fam-03-r9t3w6"
+    },
+    {
+      "name": "Family 04",
+      "contact": "Point of contact 04",
+      "sharePct": 0.0875,
+      "slug": "fam-04-j2n7q5"
+    },
+    {
+      "name": "Family 05",
+      "contact": "Point of contact 05",
+      "sharePct": 0.08,
+      "slug": "fam-05-v6b1z8"
+    },
+    {
+      "name": "Family 06",
+      "contact": "Point of contact 06",
+      "sharePct": 0.075,
+      "slug": "fam-06-h3d9k4"
+    },
+    {
+      "name": "Family 07",
+      "contact": "Point of contact 07",
+      "sharePct": 0.07,
+      "slug": "fam-07-m8f2s7"
+    },
+    {
+      "name": "Family 08",
+      "contact": "Point of contact 08",
+      "sharePct": 0.065,
+      "slug": "fam-08-y5g1n3"
+    },
+    {
+      "name": "Family 09",
+      "contact": "Point of contact 09",
+      "sharePct": 0.06,
+      "slug": "fam-09-t7w4c2"
+    },
+    {
+      "name": "Family 10",
+      "contact": "Point of contact 10",
+      "sharePct": 0.055,
+      "slug": "fam-10-q1l6b9"
+    },
+    {
+      "name": "Family 11",
+      "contact": "Point of contact 11",
+      "sharePct": 0.0525,
+      "slug": "fam-11-x4z8d5"
+    },
+    {
+      "name": "Family 12",
+      "contact": "Point of contact 12",
+      "sharePct": 0.05,
+      "slug": "fam-12-k9r3p7"
+    },
+    {
+      "name": "Family 13",
+      "contact": "Point of contact 13",
+      "sharePct": 0.045,
+      "slug": "fam-13-n2v5h8"
+    },
+    {
+      "name": "Family 14",
+      "contact": "Point of contact 14",
+      "sharePct": 0.04,
+      "slug": "fam-14-w6j1t4"
+    }
+  ]
+}

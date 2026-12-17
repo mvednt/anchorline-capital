@@ -40,3 +40,34 @@ th { color: var(--mute); font-weight: 500; font-size: 12px; text-transform: uppe
 .rules li span.k { color: var(--mute); min-width: 34px; font-variant-numeric: tabular-nums; }
 footer { margin-top: 56px; padding-top: 20px; border-top: 1px solid var(--line);
   color: var(--mute); font-size: 13px; }
+
+/* --- added when the dashboard was wired to real data --- */
+.good { color: var(--good); }
+.bad { color: #f85149; }
+.mute { color: var(--mute); }
+.tabular { font-variant-numeric: tabular-nums; }
+.pill { display: inline-block; font-size: 11px; padding: 2px 8px; border-radius: 999px;
+  border: 1px solid var(--line); color: var(--mute); text-transform: uppercase;
+  letter-spacing: .05em; }
+.pill.ok { color: var(--good); border-color: #1d3b24; background: #0e1a11; }
+.pill.no { color: #f85149; border-color: #43201f; background: #1a0e0e; }
+.checks { list-style: none; padding: 0; margin: 0; }
+.checks li { display: flex; gap: 12px; align-items: baseline; padding: 11px 0;
+  border-bottom: 1px solid var(--line); }
+.checks li .claim { flex: 1; }
+.checks li .detail { color: var(--mute); font-size: 13px; }
+.why { color: var(--mute); font-size: 13px; margin-top: 3px; }
+.sym { font-weight: 600; font-variant-numeric: tabular-nums; }
+.quiet { background: var(--panel); border: 1px solid var(--line); border-radius: 10px;
+  padding: 18px 20px; color: var(--mute); }
+.quiet strong { color: var(--ink); display: block; margin-bottom: 6px; font-weight: 600; }
+.sel { background: var(--panel); border: 1px solid var(--line); color: var(--ink);
+  padding: 9px 12px; border-radius: 8px; font-size: 14px; min-width: 260px; }
+.stamp { color: var(--mute); font-size: 12px; margin-top: 28px; }
+.bar { height: 6px; background: var(--line); border-radius: 3px; overflow: hidden;
+  margin-top: 8px; }
+.bar > i { display: block; height: 100%; background: var(--accent); }
+.big { font-size: 40px; font-weight: 600; letter-spacing: -0.02em;
+  font-variant-numeric: tabular-nums; }
+.split { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+@media (max-width: 640px) { .split { grid-template-columns: 1fr; } }

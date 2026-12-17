@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T12:41:24+00:00",
+  "generatedAt": "2026-12-17T16:09:21+00:00",
   "paperOnly": true,
   "account": {
     "broker": "Alpaca paper",
@@ -15,12 +15,12 @@
     "openPositions": 0,
     "completedTrades": 1,
     "targetTrades": 20,
-    "decisions": 12,
-    "cycles": 1,
-    "quietDays": 0,
-    "newsItems": 329,
+    "decisions": 24,
+    "cycles": 2,
+    "quietDays": 1,
+    "newsItems": 681,
     "emailsIn": 0,
-    "reportsSent": 0
+    "reportsSent": 1
   },
   "compliance": {
     "largestPositionPct": 0.0,
@@ -77,6 +77,138 @@
     }
   ],
   "decisions": [
+    {
+      "date": "2026-12-17",
+      "symbol": "OPTU",
+      "accepted": false,
+      "conviction": 0.95,
+      "rejection": "news is not bullish for this symbol",
+      "rationale": "The company disclosed an Item 1.03 bankruptcy or receivership filing alongside debt acceleration, which typically wipes out common equity.\nSubject check: OPTU reported entry into bankruptcy or receivership and acceleration of debt obligations\nKey risk: Short squeeze volatility often seen in distressed penny stocks entering restructuring.\nNews: \"Optimum Communications, Inc.: 8-K -- Entry into a Material Definitive Agreement; Bankruptcy or Receivership; Triggering Events That Accelerate or Increase a Direct Financial Obligation or an Obligation under an Off-Balance Sheet Arrangement; Departure of Directors or Certain Officers; Election of Directors; Appointment of Certain Officers: Compensatory Arrangements of Certain Officers; Regulation FD Disclosure; Other Events; Financial Statements and Exhibits\" \u2014 https://www.sec.gov/Archives/edgar/data/1702780/000121390026130300/0001213900-26-130300-index.htm",
+      "headline": "Optimum Communications, Inc.: 8-K -- Entry into a Material Definitive Agreement; Bankruptcy or Receivership; Triggering Events That Accelerate or Increase a Direct Financial Obligation or an Obligation under an Off-Balance Sheet Arrangement; Departure of Directors or Certain Officers; Election of Directors; Appointment of Certain Officers: Compensatory Arrangements of Certain Officers; Regulation FD Disclosure; Other Events; Financial Statements and Exhibits",
+      "url": "https://www.sec.gov/Archives/edgar/data/1702780/000121390026130300/0001213900-26-130300-index.htm",
+      "source": "SEC EDGAR"
+    },
+    {
+      "date": "2026-12-17",
+      "symbol": "BRTX",
+      "accepted": false,
+      "conviction": 0.85,
+      "rejection": "news is not bullish for this symbol",
+      "rationale": "An Item 4.02 filing indicates material accounting errors requiring financial restatements, which typically triggers substantial selling pressure.\nSubject check: BRTX reported non-reliance on previously issued financial statements in an Item 4.02 filing\nKey risk: The restatement may turn out to be purely technical and non-cash, limiting downside.\nNews: \"BioRestorative Therapies, Inc.: 8-K/A -- Non-Reliance on Previously Issued Financial Statements or a Related Audit Report or Completed Interim Review; Financial Statements and Exhibits\" \u2014 https://www.sec.gov/Archives/edgar/data/1505497/000121390026130310/0001213900-26-130310-index.htm",
+      "headline": "BioRestorative Therapies, Inc.: 8-K/A -- Non-Reliance on Previously Issued Financial Statements or a Related Audit Report or Completed Interim Review; Financial Statements and Exhibits",
+      "url": "https://www.sec.gov/Archives/edgar/data/1505497/000121390026130310/0001213900-26-130310-index.htm",
+      "source": "SEC EDGAR"
+    },
+    {
+      "date": "2026-12-17",
+      "symbol": "FVNNR",
+      "accepted": false,
+      "conviction": 0.75,
+      "rejection": "news is not bullish for this symbol",
+      "rationale": "An exchange deficiency or delisting notice severely damages liquidity and institutional investor interest for a SPAC.\nSubject check: Future Vision II received a notice of delisting or failure to satisfy continued listing standards from the exchange.\nKey risk: SPAC rights can be relatively illiquid and may experience erratic pricing or minimal immediate trading volume.\nNews: \"Future Vision II Acquisition Corp.: 8-K -- Notice of Delisting or Failure to Satisfy a Continued Listing Rule or Standard; Transfer of Listing; Financial Statements and Exhibits\" \u2014 https://www.sec.gov/Archives/edgar/data/2010653/000182912626013531/0001829126-26-013531-index.htm",
+      "headline": "Future Vision II Acquisition Corp.: 8-K -- Notice of Delisting or Failure to Satisfy a Continued Listing Rule or Standard; Transfer of Listing; Financial Statements and Exhibits",
+      "url": "https://www.sec.gov/Archives/edgar/data/2010653/000182912626013531/0001829126-26-013531-index.htm",
+      "source": "SEC EDGAR"
+    },
+    {
+      "date": "2026-12-17",
+      "symbol": "AUUD",
+      "accepted": false,
+      "conviction": 0.75,
+      "rejection": "news is not bullish for this symbol",
+      "rationale": "The company priced a dilutive public offering of common stock at one dollar per share, directly exerting downward pressure on market price.\nSubject check: Auddia announced the pricing of a dilutive $1.7 million public offering of common stock.\nKey risk: A short-lived microcap bounce could occur if speculative retail buyers bid the unrelated partnership headline.\nNews: \"Auddia Inc. Prices $1.7 Million Public Offering\" \u2014 https://www.globenewswire.com/news-release/2026/12/16/3422546/0/en/auddia-announces-pricing-of-1-7-million-public-offering.html",
+      "headline": "Auddia Inc. Prices $1.7 Million Public Offering",
+      "url": "https://www.globenewswire.com/news-release/2026/12/16/3422546/0/en/auddia-announces-pricing-of-1-7-million-public-offering.html",
+      "source": "GlobeNewswire"
+    },
+    {
+      "date": "2026-12-17",
+      "symbol": "DRTS",
+      "accepted": false,
+      "conviction": 0.45,
+      "rejection": "conviction below the mandate floor",
+      "rationale": "FDA IDE clearance allows the company to expand its Alpha DaRT platform into recurrent brain metastases, opening a new clinical pipeline indication. However, as an early-stage pilot study initiation rather than efficacy data or commercial approval, near-term price impact will be modest.\nSubject check: Alpha Tau Medical received FDA IDE approval to start a pilot clinical trial for its Alpha DaRT device.\nKey risk: Early-stage pilot study initiations often generate brief spikes that fade quickly without immediate revenue impact.\nNews: \"Alpha Tau Medical Receives FDA Approval for OUTSMART Clinical Trial\" \u2014 https://www.globenewswire.com/news-release/2026/12/17/3423509/0/en/alpha-tau-receives-fda-approval-to-initiate-first-alpha-dart-clinical-trial-for-recurrent-brain-metastases.html",
+      "headline": "Alpha Tau Medical Receives FDA Approval for OUTSMART Clinical Trial",
+      "url": "https://www.globenewswire.com/news-release/2026/12/17/3423509/0/en/alpha-tau-receives-fda-approval-to-initiate-first-alpha-dart-clinical-trial-for-recurrent-brain-metastases.html",
+      "source": "GlobeNewswire"
+    },
+    {
+      "date": "2026-12-17",
+      "symbol": "CLBT",
+      "accepted": false,
+      "conviction": 0.35,
+      "rejection": "news is not bullish for this symbol",
+      "rationale": "A $60 million bolt-on acquisition broadens Cellebrite's product suite but represents a cash outflow without disclosed revenue or accretion metrics to drive immediate multiple expansion.\nSubject check: Cellebrite acquired web intelligence firm Vetric for $60 million in cash.\nKey risk: The market may view the cash outlay as dilutive to near-term profitability or integration risks could emerge.\nNews: \"Cellebrite Acquires Web Intelligence Firm Vetric\" \u2014 https://www.prnewswire.com/news-releases/cellebrite-acquires-leading-web-intelligence-firm-vetric-302969082.html",
+      "headline": "Cellebrite Acquires Web Intelligence Firm Vetric",
+      "url": "https://www.prnewswire.com/news-releases/cellebrite-acquires-leading-web-intelligence-firm-vetric-302969082.html",
+      "source": "PR Newswire"
+    },
+    {
+      "date": "2026-12-17",
+      "symbol": "THO",
+      "accepted": false,
+      "conviction": 0.3,
+      "rejection": "news is not bullish for this symbol",
+      "rationale": "The transaction is merely a non-binding letter of intent with no financial terms or purchase price disclosed, offering no immediate catalyst.\nSubject check: THO is the prospective buyer entering a non-binding acquisition LOI\nKey risk: Acquisitions often require cash or share dilution from the acquirer and carry integration risks.\nNews: \"THOR Industries Signs Letter of Intent to Acquire Carthago Reisemobilbau GmbH\" \u2014 https://www.prnewswire.com/news-releases/thor-industries-signs-letter-of-intent-to-acquire-european-rv-manufacturer-carthago-reisemobilbau-gmbh-expanding-its-product-portfolio-and-manufacturing-footprint-in-europe-302969528.html",
+      "headline": "THOR Industries Signs Letter of Intent to Acquire Carthago Reisemobilbau GmbH",
+      "url": "https://www.prnewswire.com/news-releases/thor-industries-signs-letter-of-intent-to-acquire-european-rv-manufacturer-carthago-reisemobilbau-gmbh-expanding-its-product-portfolio-and-manufacturing-footprint-in-europe-302969528.html",
+      "source": "PR Newswire"
+    },
+    {
+      "date": "2026-12-17",
+      "symbol": "CSAI",
+      "accepted": false,
+      "conviction": 0.25,
+      "rejection": "news is not bullish for this symbol",
+      "rationale": "A cloud security provider abruptly pivoting into helium exploration carries extreme promotional risk and heavy unregistered share dilution.\nSubject check: Cloudastructure agreed to acquire Paramount Helium via unregistered equity issuances.\nKey risk: Microcap speculative retail momentum could briefly push shares higher on promotional marketing.\nNews: \"Cloudastructure, Inc. Announces Agreement to Acquire Paramount Helium, LLC\" \u2014 https://www.globenewswire.com/news-release/2026/12/16/3422826/0/en/cloudastructure-to-acquire-independently-evaluated-helium-portfolio-to-supply-critical-technology-end-markets-including-semiconductor-manufacturing-ai-space-and-medical-technologie.html",
+      "headline": "Cloudastructure, Inc. Announces Agreement to Acquire Paramount Helium, LLC",
+      "url": "https://www.globenewswire.com/news-release/2026/12/16/3422826/0/en/cloudastructure-to-acquire-independently-evaluated-helium-portfolio-to-supply-critical-technology-end-markets-including-semiconductor-manufacturing-ai-space-and-medical-technologie.html",
+      "source": "GlobeNewswire"
+    },
+    {
+      "date": "2026-12-17",
+      "symbol": "PANW",
+      "accepted": false,
+      "conviction": 0.25,
+      "rejection": "news is not bullish for this symbol",
+      "rationale": "This appears to be a small bolt-on acquisition with no disclosed financial terms, which is routine and immaterial for a company of PANW's scale.\nSubject check: PANW is acquiring Clutch Security\nKey risk: Tuck-in acquisitions consume capital with uncertain synergy and no near-term revenue impact.\nNews: \"Palo Alto Networks Announces Intent to Acquire Clutch Security\" \u2014 https://www.prnewswire.com/news-releases/palo-alto-networks-to-acquire-clutch-security-to-discover-and-secure-all-ai-agent-identities-across-the-enterprise-302970246.html",
+      "headline": "Palo Alto Networks Announces Intent to Acquire Clutch Security",
+      "url": "https://www.prnewswire.com/news-releases/palo-alto-networks-to-acquire-clutch-security-to-discover-and-secure-all-ai-agent-identities-across-the-enterprise-302970246.html",
+      "source": "PR Newswire"
+    },
+    {
+      "date": "2026-12-17",
+      "symbol": "JTAI",
+      "accepted": false,
+      "conviction": 0.2,
+      "rejection": "news is not bullish for this symbol",
+      "rationale": "An AI aviation penny stock pivoting into mining claims via a 500 million dollar LOI indicates severe potential dilution and high execution risk.\nSubject check: Jet.AI signed a binding letter of intent to acquire mineral properties for approximately 500 million dollars.\nKey risk: Penny stock day traders may aggressively pump the large headline transaction number.\nNews: \"Jet.AI Announces Binding Letter of Intent to Acquire Green Bridge Metals' Mineral Properties\" \u2014 https://www.globenewswire.com/news-release/2026/12/16/3422572/0/en/jet-ai-announces-520-million-critical-mineral-deal-and-proposed-spin-off-of-data-center-assets-to-unlock-520mm-combined-company.html",
+      "headline": "Jet.AI Announces Binding Letter of Intent to Acquire Green Bridge Metals' Mineral Properties",
+      "url": "https://www.globenewswire.com/news-release/2026/12/16/3422572/0/en/jet-ai-announces-520-million-critical-mineral-deal-and-proposed-spin-off-of-data-center-assets-to-unlock-520mm-combined-company.html",
+      "source": "GlobeNewswire"
+    },
+    {
+      "date": "2026-12-17",
+      "symbol": "IA",
+      "accepted": false,
+      "conviction": 0.1,
+      "rejection": "news is not bullish for this symbol",
+      "rationale": "The filing is a bare Item 2.02 notification with no operational figures, revenue, or earnings data provided to assess direction.\nSubject check: Innovative Solutions & Support filed an 8-K reporting operational results.\nKey risk: Financial results contained in the underlying exhibit could be sharply negative or positive.\nNews: \"INNOVATIVE SOLUTIONS & SUPPORT INC: 8-K -- Results of Operations and Financial Condition; Financial Statements and Exhibits\" \u2014 https://www.sec.gov/Archives/edgar/data/836690/000110465926138117/0001104659-26-138117-index.htm",
+      "headline": "INNOVATIVE SOLUTIONS & SUPPORT INC: 8-K -- Results of Operations and Financial Condition; Financial Statements and Exhibits",
+      "url": "https://www.sec.gov/Archives/edgar/data/836690/000110465926138117/0001104659-26-138117-index.htm",
+      "source": "SEC EDGAR"
+    },
+    {
+      "date": "2026-12-17",
+      "symbol": "IRDM",
+      "accepted": false,
+      "conviction": 0.1,
+      "rejection": "news is not bullish for this symbol",
+      "rationale": "The acquisition of Iridium by Rocket Lab has closed and the company is being delisted, eliminating public upside for common shares.\nSubject check: Iridium Communications has been acquired by Rocket Lab and its common stock is being delisted.\nKey risk: Trading has ceased or shares will convert into cash or acquirer equity under fixed merger terms.\nNews: \"Iridium Communications Inc.: 8-K -- Completion of Acquisition or Disposition of Assets; Notice of Delisting or Failure to Satisfy a Continued Listing Rule or Standard; Transfer of Listing; Material Modifications to Rights of Security Holders; Changes in Control of Registrant; Departure of Directors or Certain Officers; Election of Directors; Appointment of Certain Officers: Compensatory Arrangements of Certain Officers; Amendments to Articles of Incorporation or Bylaws; Change in Fiscal Year; Other Events; Financial Statements and Exhibits\" \u2014 https://www.sec.gov/Archives/edgar/data/1418819/000095010326019386/0000950103-26-019386-index.htm",
+      "headline": "Iridium Communications Inc.: 8-K -- Completion of Acquisition or Disposition of Assets; Notice of Delisting or Failure to Satisfy a Continued Listing Rule or Standard; Transfer of Listing; Material Modifications to Rights of Security Holders; Changes in Control of Registrant; Departure of Directors or Certain Officers; Election of Directors; Appointment of Certain Officers: Compensatory Arrangements of Certain Officers; Amendments to Articles of Incorporation or Bylaws; Change in Fiscal Year; Other Events; Financial Statements and Exhibits",
+      "url": "https://www.sec.gov/Archives/edgar/data/1418819/000095010326019386/0000950103-26-019386-index.htm",
+      "source": "SEC EDGAR"
+    },
     {
       "date": "2026-12-16",
       "symbol": "JBL",
@@ -178,6 +310,17 @@
     },
     {
       "date": "2026-12-16",
+      "symbol": "ABM",
+      "accepted": false,
+      "conviction": 0.1,
+      "rejection": "news is not bullish for this symbol",
+      "rationale": "The filing header does not disclose actual revenue, earnings figures, or guidance metrics.\nSubject check: ABM Industries filed an 8-K announcing earnings results of operations.\nKey risk: The actual underlying earnings release could contain material surprises in either direction.\nNews: \"ABM INDUSTRIES INC /DE/: 8-K -- Results of Operations and Financial Condition; Other Events; Financial Statements and Exhibits\" \u2014 https://www.sec.gov/Archives/edgar/data/771497/000119312526498453/0001193125-26-498453-index.htm",
+      "headline": "ABM INDUSTRIES INC /DE/: 8-K -- Results of Operations and Financial Condition; Other Events; Financial Statements and Exhibits",
+      "url": "https://www.sec.gov/Archives/edgar/data/771497/000119312526498453/0001193125-26-498453-index.htm",
+      "source": "SEC EDGAR"
+    },
+    {
+      "date": "2026-12-16",
       "symbol": "PAAS",
       "accepted": false,
       "conviction": 0.1,
@@ -196,17 +339,6 @@
       "rationale": "The filing placeholder contains no earnings figures, guidance, or operational commentary to evaluate.\nSubject check: Toro filed an 8-K reporting results of operations and financial condition.\nKey risk: The underlying earnings release may contain unexpected negative operational results.\nNews: \"TORO CO: 8-K -- Results of Operations and Financial Condition; Financial Statements and Exhibits\" \u2014 https://www.sec.gov/Archives/edgar/data/737758/000073775826000064/0000737758-26-000064-index.htm",
       "headline": "TORO CO: 8-K -- Results of Operations and Financial Condition; Financial Statements and Exhibits",
       "url": "https://www.sec.gov/Archives/edgar/data/737758/000073775826000064/0000737758-26-000064-index.htm",
-      "source": "SEC EDGAR"
-    },
-    {
-      "date": "2026-12-16",
-      "symbol": "ABM",
-      "accepted": false,
-      "conviction": 0.1,
-      "rejection": "news is not bullish for this symbol",
-      "rationale": "The filing header does not disclose actual revenue, earnings figures, or guidance metrics.\nSubject check: ABM Industries filed an 8-K announcing earnings results of operations.\nKey risk: The actual underlying earnings release could contain material surprises in either direction.\nNews: \"ABM INDUSTRIES INC /DE/: 8-K -- Results of Operations and Financial Condition; Other Events; Financial Statements and Exhibits\" \u2014 https://www.sec.gov/Archives/edgar/data/771497/000119312526498453/0001193125-26-498453-index.htm",
-      "headline": "ABM INDUSTRIES INC /DE/: 8-K -- Results of Operations and Financial Condition; Other Events; Financial Statements and Exhibits",
-      "url": "https://www.sec.gov/Archives/edgar/data/771497/000119312526498453/0001193125-26-498453-index.htm",
       "source": "SEC EDGAR"
     }
   ],
@@ -690,8 +822,8 @@
     }
   ],
   "costs": {
-    "today": 0.0046,
-    "total": 0.0613,
+    "today": 0.0216,
+    "total": 0.07830000000000001,
     "byDay": [
       {
         "day": "2026-12-16",
@@ -701,9 +833,9 @@
       },
       {
         "day": "2026-12-17",
-        "amount": 0.0046,
-        "inputTokens": 2349,
-        "outputTokens": 752
+        "amount": 0.0216,
+        "inputTokens": 10463,
+        "outputTokens": 3678
       }
     ]
   },

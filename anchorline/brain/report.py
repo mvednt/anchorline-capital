@@ -186,8 +186,21 @@ def render_text(d: ReportData) -> str:
         add("")
         add("  This is a normal outcome, not a fault. The pilot buys only when a")
         add("  specific piece of news gives it a reason to, and today nothing")
-        add("  cleared that bar. Every candidate considered is listed below with")
-        add("  the reason it was passed over.")
+        add("  cleared that bar.")
+        # Only promise the list when there is one. A cycle that fell over
+        # before it wrote any decision still produces a report -- deliberately,
+        # since R14 wants one every day and a broken day is the day it matters
+        # most -- and on that day the reassuring "every candidate is listed
+        # below" would be followed by nothing at all. Saying plainly that the
+        # cycle recorded nothing is the more useful sentence, and the only
+        # honest one.
+        if d.rejected:
+            add("  Every candidate considered is listed below with the reason")
+            add("  it was passed over.")
+        else:
+            add("  No candidate was recorded for today, so there is nothing to")
+            add("  list. Either no news cleared the relevance filter, or the")
+            add("  decision cycle did not complete -- the run log says which.")
     else:
         for a in d.accepted:
             add(f"  BUY {a['symbol']}  (conviction {float(a['conviction']):.2f})")
@@ -263,8 +276,13 @@ def render_html(d: ReportData) -> str:
             '<p style="margin:0 0 10px"><strong>Nothing was bought today.</strong></p>'
             '<p style="margin:0;color:#555">This is a normal outcome, not a fault. '
             'The pilot buys only when a specific piece of news gives it a reason to, '
-            'and today nothing cleared that bar. Every candidate considered is '
-            'listed below with the reason it was passed over.</p>'
+            'and today nothing cleared that bar. '
+            + ('Every candidate considered is listed below with the reason it '
+               'was passed over.' if d.rejected else
+               'No candidate was recorded for today, so there is nothing to list. '
+               'Either no news cleared the relevance filter, or the decision cycle '
+               'did not complete \u2014 the run log says which.')
+            + '</p>'
         )
     else:
         decisions = rows(d.accepted, lambda a: (

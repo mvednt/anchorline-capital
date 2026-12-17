@@ -87,7 +87,24 @@ proxied for free. It has to be the *session* pooler rather than the transaction
 pooler on 6543: psycopg3 promotes repeated queries to prepared statements, and
 transaction-mode pooling breaks those.
 
-Any other Postgres 16 or later will do; the schema is vanilla. The one hard
+Any other Postgres 16 or later will do; the schema is vanilla.
+
+`.env` points at that database, so local runs and the scheduled runs see the
+same state -- which is right, since the pilot has one database and one set of
+books. It does mean the tests would write to it, so the database-backed tests
+take `TEST_DATABASE_URL` and prefer it:
+
+```sh
+TEST_DATABASE_URL="$(./scripts/devdb.sh dsn)" pytest
+```
+
+That is worth the habit for a second reason: against us-east-1 the suite takes
+about 30 seconds, against the local socket about a fifth of one. CI sets
+`DATABASE_URL` to its own disposable Postgres and is unaffected either way.
+
+Note that `devdb.sh` serves over a Unix socket rather than TCP, so
+`postgresql://localhost:54410/...` will be refused -- take the DSN from
+`./scripts/devdb.sh dsn` rather than writing one out. The one hard
 requirement is that GitHub's runners can reach it, so a database bound to
 localhost cannot serve the scheduled pilot however well it serves development.
 

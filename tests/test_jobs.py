@@ -28,7 +28,7 @@ def _database_configured() -> bool:
     first already bought, so skipping them locally is exactly the wrong
     failure to hide.
     """
-    if os.environ.get("DATABASE_URL"):
+    if os.environ.get("TEST_DATABASE_URL") or os.environ.get("DATABASE_URL"):
         return True
     try:
         from anchorline.config import get_settings
@@ -46,12 +46,32 @@ pytestmark = pytest.mark.skipif(
 
 @pytest.fixture
 def db():
-    return Database()
+    """Prefer a throwaway database; fall back to the configured one.
+
+    DATABASE_URL now points at the hosted pilot database, so without this the
+    suite both writes to production and pays a round trip to us-east-1 for
+    every statement -- 30 seconds instead of a fifth of one, which is the
+    difference between running these tests and not bothering. CI sets
+    DATABASE_URL to its own disposable Postgres, so it is unaffected.
+
+        TEST_DATABASE_URL=postgresql://localhost:54410/anchorline pytest
+    """
+    return Database(os.environ.get("TEST_DATABASE_URL") or None)
 
 
 @pytest.fixture
-def key():
-    return f"test:{uuid.uuid4().hex[:12]}"
+def key(db):
+    """A unique idempotency key, removed again when the test finishes.
+
+    These tests write to whatever DATABASE_URL names, and for this pilot that
+    is the production database -- there is only one. job_runs is part of the
+    audit record a human reads to see what the system did overnight, so test
+    rows must not survive the test that made them.
+    """
+    k = f"test:{uuid.uuid4().hex[:12]}"
+    yield k
+    with db.connect() as conn:
+        conn.execute("DELETE FROM job_runs WHERE idempotency_key = %s", (k,))
 
 
 def test_first_claim_runs(db, key):

@@ -3,6 +3,7 @@
 
     ./scripts/set_secret.py GMAIL_APP_PASSWORD
     ./scripts/set_secret.py GMAIL_APP_PASSWORD --github
+    pbpaste | ./scripts/set_secret.py DATABASE_URL --stdin
 
 Typed at a prompt that does not echo, so it stays out of the terminal, out of
 shell history, and out of any transcript. --github also sets it as a repository
@@ -32,10 +33,20 @@ def main() -> int:
     ap.add_argument("name", help="e.g. GMAIL_APP_PASSWORD")
     ap.add_argument("--github", action="store_true",
                     help="also set it as a GitHub Actions secret")
+    ap.add_argument("--stdin", action="store_true",
+                    help="read the value from stdin, e.g. pbpaste | %(prog)s NAME --stdin")
     args = ap.parse_args()
     name = args.name.upper()
 
-    value = getpass.getpass(f"{name} (not echoed): ")
+    if args.stdin:
+        # getpass() reads from the terminal, and some terminals will not paste
+        # into it -- Cmd+V silently does nothing, which is indistinguishable
+        # from a successful paste because nothing echoes either way. Piping
+        # avoids the whole problem and still keeps the value off the command
+        # line, out of shell history and out of the process list.
+        value = sys.stdin.read()
+    else:
+        value = getpass.getpass(f"{name} (not echoed): ")
     value = "".join(value.split())
     if not value:
         print("nothing entered; .env unchanged")

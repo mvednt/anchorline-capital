@@ -14,12 +14,21 @@ What the submission form asks for, and where each answer comes from.
 
 The dashboard link was checked unauthenticated, from outside any Vercel
 session: `/`, `/karthik`, `/family` and `/anand` all return 200 and render the
-pilot's real figures. That check matters more than it sounds. Vercel protects
-some of a project's aliases behind a Vercel login by default — the
-`anchorline-capital-vedanth3.vercel.app` alias for this same project redirects
-to a sign-in page — and a grader meeting that screen sees exactly what R16
-calls a link that does not open. The address above is the production domain,
-which is public; prefer it to any other alias Vercel shows in its dashboard.
+pilot's real figures.
+
+That check matters more than it sounds. Vercel Authentication is on by default
+and exempts only the production domain, so two of this project's three
+addresses — `anchorline-capital-vedanth3.vercel.app` and
+`anchorline-capital-git-main-vedanth3.vercel.app` — were redirecting to a
+Vercel sign-in page. R16 scores a link that does not open at zero, and which
+alias someone happens to copy is not a thing worth leaving to chance, so the
+protection is now off for the whole project: all three addresses serve the
+dashboard to anyone. Nothing is exposed by that which is not already public —
+the repository is public and the dashboard is built from a snapshot committed
+to it.
+
+Submit the address above regardless; it is the production domain and the one
+Vercel treats as canonical.
 
 ---
 

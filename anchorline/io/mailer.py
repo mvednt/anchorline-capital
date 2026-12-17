@@ -45,6 +45,26 @@ IMAP_HOST = "imap.gmail.com"
 IMAP_PORT = 993
 
 
+def tls_context() -> ssl.SSLContext:
+    """A verifying TLS context that does not depend on how Python was built.
+
+    ssl.create_default_context() loads whatever CA store the interpreter was
+    compiled to look at. On a python.org macOS build that store is empty until
+    somebody runs Install Certificates.command, so every stdlib TLS connection
+    fails with CERTIFICATE_VERIFY_FAILED -- while requests and httpx keep
+    working, because they carry certifi. The result is a mail path that breaks
+    on one machine and not another, for a reason that looks nothing like its
+    cause: the error names a certificate, so it reads as a rejected credential.
+
+    Verification stays on. We only make the trust store explicit.
+    """
+    try:
+        import certifi
+    except ImportError:
+        return ssl.create_default_context()
+    return ssl.create_default_context(cafile=certifi.where())
+
+
 class MailError(RuntimeError):
     pass
 
@@ -144,7 +164,7 @@ class Mailer:
             message.add_alternative(html, subtype="html")
 
         try:
-            context = ssl.create_default_context()
+            context = tls_context()
             with smtplib.SMTP_SSL(
                 SMTP_HOST, SMTP_PORT, timeout=self.timeout, context=context
             ) as server:
@@ -171,7 +191,8 @@ class Mailer:
         wins and nobody can see why.
         """
         try:
-            with imaplib.IMAP4_SSL(IMAP_HOST, IMAP_PORT, timeout=self.timeout) as imap:
+            with imaplib.IMAP4_SSL(IMAP_HOST, IMAP_PORT, timeout=self.timeout,
+                          ssl_context=tls_context()) as imap:
                 imap.login(self.address, self.app_password)
                 imap.select("INBOX")
 
@@ -205,7 +226,8 @@ class Mailer:
         uids = list(uids)
         if not uids:
             return
-        with imaplib.IMAP4_SSL(IMAP_HOST, IMAP_PORT, timeout=self.timeout) as imap:
+        with imaplib.IMAP4_SSL(IMAP_HOST, IMAP_PORT, timeout=self.timeout,
+                          ssl_context=tls_context()) as imap:
             imap.login(self.address, self.app_password)
             imap.select("INBOX")
             imap.store(",".join(uids).encode(), "+FLAGS", "\\Seen")
@@ -238,10 +260,11 @@ class Mailer:
 
     def check(self) -> str:
         """Prove both directions work, without sending anything to anyone."""
-        context = ssl.create_default_context()
+        context = tls_context()
         with smtplib.SMTP_SSL(SMTP_HOST, SMTP_PORT, timeout=self.timeout, context=context) as s:
             s.login(self.address, self.app_password)
-        with imaplib.IMAP4_SSL(IMAP_HOST, IMAP_PORT, timeout=self.timeout) as i:
+        with imaplib.IMAP4_SSL(IMAP_HOST, IMAP_PORT, timeout=self.timeout,
+                          ssl_context=tls_context()) as i:
             i.login(self.address, self.app_password)
             i.select("INBOX")
             status, data = i.search(None, "ALL")

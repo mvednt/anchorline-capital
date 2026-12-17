@@ -16,9 +16,31 @@ import pytest
 
 from anchorline.io.db import Database
 
+def _database_configured() -> bool:
+    """Is a database actually reachable-in-principle, by any route the app uses?
+
+    Checking os.environ alone was wrong. The app reads its DSN through
+    pydantic-settings, which loads .env; .env does not export to the
+    environment. CI sets a real environment variable, so these passed there
+    and skipped on every developer machine -- quietly, and with a reason
+    ("needs a Postgres") that was false whenever .env had one. These five
+    cover the guard that stops a second decision cycle re-buying a symbol the
+    first already bought, so skipping them locally is exactly the wrong
+    failure to hide.
+    """
+    if os.environ.get("DATABASE_URL"):
+        return True
+    try:
+        from anchorline.config import get_settings
+
+        return bool(get_settings().database_url)
+    except Exception:
+        return False
+
+
 pytestmark = pytest.mark.skipif(
-    not os.environ.get("DATABASE_URL"),
-    reason="needs a Postgres with db/migrations applied",
+    not _database_configured(),
+    reason="no DATABASE_URL in the environment or .env",
 )
 
 

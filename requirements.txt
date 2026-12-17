@@ -19,9 +19,11 @@ sqlalchemy==2.0.37
 # reached over plain HTTP via httpx, so no vendor SDK is pinned here.
 
 # --- email ---
-google-api-python-client==2.159.0
-google-auth==2.38.0
-google-auth-oauthlib==1.2.1
+# SMTP and IMAP come from the standard library; the only thing needed from
+# outside it is a CA bundle, because ssl.create_default_context() trusts
+# whatever store the interpreter was built against -- empty on a python.org
+# macOS build. See tls_context() in anchorline/io/mailer.py.
+certifi==2026.11.20
 
 # --- dev ---
 pytest==8.3.4

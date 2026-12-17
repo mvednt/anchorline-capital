@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T16:09:21+00:00",
+  "generatedAt": "2026-12-17T17:12:58+00:00",
   "paperOnly": true,
   "account": {
     "broker": "Alpaca paper",
@@ -18,8 +18,8 @@
     "decisions": 24,
     "cycles": 2,
     "quietDays": 1,
-    "newsItems": 681,
-    "emailsIn": 0,
+    "newsItems": 741,
+    "emailsIn": 2,
     "reportsSent": 1
   },
   "compliance": {
@@ -822,8 +822,8 @@
     }
   ],
   "costs": {
-    "today": 0.0216,
-    "total": 0.07830000000000001,
+    "today": 0.0297,
+    "total": 0.0864,
     "byDay": [
       {
         "day": "2026-12-16",
@@ -833,9 +833,9 @@
       },
       {
         "day": "2026-12-17",
-        "amount": 0.0216,
-        "inputTokens": 10463,
-        "outputTokens": 3678
+        "amount": 0.0297,
+        "inputTokens": 13527,
+        "outputTokens": 4148
       }
     ]
   },

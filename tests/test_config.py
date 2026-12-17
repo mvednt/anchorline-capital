@@ -69,3 +69,50 @@ def test_the_workflows_set_every_secret_the_settings_need():
         "alpaca_trading_base_url", "alpaca_data_base_url",
     }
     assert not expected - passed, f"the pipeline never sets: {sorted(expected - passed)}"
+
+
+# ---------------------------------------------------------------------------
+# Workflow files
+# ---------------------------------------------------------------------------
+
+def _workflows() -> list[pathlib.Path]:
+    return sorted((ROOT / ".github/workflows").glob("*.yml"))
+
+
+def test_no_empty_expressions_in_the_workflows():
+    """GitHub reads ${{ }} inside a `run:` block even in a shell comment.
+
+    This is not hypothetical. A comment in _pipeline.yml explaining that the
+    step avoided interpolation contained a literal empty pair, and GitHub
+    rejected the whole file with "An expression was expected" -- the comment
+    about the technique broke the thing it described. Neither YAML parsing nor
+    the official workflow schema catches it, because both see a valid string.
+    """
+    problems = []
+    for f in _workflows():
+        for n, line in enumerate(f.read_text(encoding="utf-8").splitlines(), 1):
+            for m in re.finditer(r"\$\{\{(.*?)\}\}", line):
+                if not m.group(1).strip():
+                    problems.append(f"{f.name}:{n}")
+            if line.count("${{") != line.count("}}"):
+                problems.append(f"{f.name}:{n} (unbalanced)")
+    assert not problems, f"empty or unbalanced expressions at: {problems}"
+
+
+def test_every_workflow_is_parseable_yaml():
+    import yaml
+
+    for f in _workflows():
+        assert yaml.safe_load(f.read_text(encoding="utf-8")), f"{f.name} is empty"
+
+
+def test_the_scheduled_workflows_can_be_run_by_hand():
+    """R1 says unattended, but a pilot nobody can rehearse is a pilot nobody
+    can fix at 19:00 on the evening it matters."""
+    import yaml
+
+    for f in _workflows():
+        d = yaml.safe_load(f.read_text(encoding="utf-8"))
+        triggers = d.get("on", d.get(True)) or {}
+        if "schedule" in triggers:
+            assert "workflow_dispatch" in triggers, f"{f.name} cannot be run by hand"

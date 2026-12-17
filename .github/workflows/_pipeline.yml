@@ -114,8 +114,9 @@ jobs:
         env:
           ANCHORLINE_STEPS: ${{ inputs.run }}
         run: |
-          # Via the environment, not ${{ }} interpolation: the input becomes
-          # data the shell reads rather than script the shell is built from.
+          # Passed through the environment rather than interpolated into this
+          # script: the input becomes data the shell reads, not script the
+          # shell is built from.
           printf '%s\n' "$ANCHORLINE_STEPS" > "$RUNNER_TEMP/steps.sh"
           set -o pipefail
           bash -euo pipefail "$RUNNER_TEMP/steps.sh" 2>&1 | tee "$RUNNER_TEMP/run.log"

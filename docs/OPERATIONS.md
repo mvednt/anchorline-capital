@@ -166,9 +166,12 @@ and each line says what to do.
 | `GMAIL_ADDRESS` | mail, both ways | no daily report, no inbound instructions |
 | `GMAIL_APP_PASSWORD` | mail, both ways | as above |
 | `SEC_USER_AGENT` | EDGAR filings | EDGAR refuses the requests; other feeds still work |
-| `VERCEL_TOKEN` | publishing the dashboard | the site keeps showing the last deployed snapshot |
-| `VERCEL_ORG_ID` | publishing | as above |
-| `VERCEL_PROJECT_ID` | publishing | as above |
+
+There is deliberately no deployment credential in that list. Publishing the
+dashboard used to need a Vercel token, an org id and a project id; it now needs
+nothing, because Vercel builds the site from this repository itself. That is
+one fewer secret to hold, rotate and leak, and one fewer way for the pilot to
+be "working" while the published link quietly rots.
 
 The first three are checked explicitly at the start of every run, so a missing
 one fails in ten seconds with a readable message rather than three steps later
@@ -194,11 +197,28 @@ asleep, rate limited, or rotated out of credentials on the morning somebody
 opens the link. A free-tier Postgres pauses after about a week of inactivity,
 which is roughly the length of this pilot.
 
-So each run exports the snapshot, commits it if it changed, and deploys. The
-commit carries `[skip ci]` so Vercel's git integration does not deploy it a
-second time. If the push loses a race it is retried three times and then gives
-up with a warning rather than failing the run — the deploy uses the working
-tree, so the live site is correct even when the commit did not land.
+So each run exports the snapshot and commits it if the data moved. That commit
+is the deploy: the Vercel project is linked to this repository, watches `main`,
+and builds whenever something lands. Nothing in the workflow calls Vercel.
+
+Two consequences worth stating plainly.
+
+The commit must **not** carry `[skip ci]`. Vercel honours that marker as well
+as GitHub does, so adding it would freeze the published site on whichever
+snapshot was current at the time while every run went on reporting success —
+the worst kind of failure, because it is invisible. Nothing re-runs without it:
+GitHub does not start a workflow from a push made with `GITHUB_TOKEN`.
+
+And the push is now load-bearing. It is retried three times, rebasing on
+whatever landed first, and then gives up with a warning rather than failing the
+run. Under the old token-based deploy a lost push still left the live site
+correct, because the deploy uploaded the working tree; it no longer does. A
+run that warns `could not push the snapshot` has left the dashboard one cycle
+behind, and the next successful run will carry it forward.
+
+Only the data moving triggers a build — `scripts/snapshot_changed.py` ignores
+the `generatedAt` timestamp — so the free plan's daily deployment allowance is
+spent on real changes rather than on the clock.
 
 The inbox is the exception. It runs ninety-six times a day and almost always
 has nothing new to show, so it publishes only on runs where it actually changed

@@ -61,10 +61,6 @@ jobs:
       EXECUTION_ENABLED: ${{ vars.EXECUTION_ENABLED }}
       LOG_LEVEL: INFO
 
-      VERCEL_TOKEN: ${{ secrets.VERCEL_TOKEN }}
-      VERCEL_ORG_ID: ${{ secrets.VERCEL_ORG_ID }}
-      VERCEL_PROJECT_ID: ${{ secrets.VERCEL_PROJECT_ID }}
-
     steps:
       - uses: actions/checkout@v4
 
@@ -154,10 +150,15 @@ jobs:
           git config user.name  'anchorline-pilot'
           git config user.email 'actions@github.com'
           git add web/data/snapshot.json
-          # [skip ci] keeps Vercel's git integration from deploying this too --
-          # the next step deploys deliberately, and twice is a waste of the
-          # daily deployment budget.
-          git commit -m "Pilot snapshot $(date -u +'%Y-%m-%d %H:%MZ') [skip ci]"
+          # Deliberately no [skip ci]: this push is what publishes the
+          # dashboard. Vercel's git integration builds the commit, and Vercel
+          # honours [skip ci] as well, so the marker would freeze the site on
+          # whatever snapshot was current when it was added. Nothing re-runs
+          # here either way -- GitHub does not start a workflow from a push
+          # made with GITHUB_TOKEN. And snapshot_changed.py above means only a
+          # commit whose data actually moved gets this far, so the deployment
+          # budget is spent on changes rather than on timestamps.
+          git commit -m "Pilot snapshot $(date -u +'%Y-%m-%d %H:%MZ')"
           for attempt in 1 2 3; do
             if git push origin "HEAD:${GITHUB_REF_NAME}"; then exit 0; fi
             echo "push rejected (attempt $attempt); rebasing on what landed first"
@@ -165,15 +166,3 @@ jobs:
             sleep $((attempt * 5))
           done
           echo "::warning::could not push the snapshot after three attempts"
-
-      - name: Deploy the dashboard
-        if: ${{ always() && steps.gate.outputs.go == 'true' && env.VERCEL_TOKEN != '' }}
-        working-directory: web
-        run: |
-          npx --yes vercel@latest pull --yes --environment=production --token="$VERCEL_TOKEN"
-          npx --yes vercel@latest build --prod --token="$VERCEL_TOKEN"
-          npx --yes vercel@latest deploy --prebuilt --prod --token="$VERCEL_TOKEN"
-
-      - name: Say so if the dashboard was not deployed
-        if: ${{ always() && steps.gate.outputs.go == 'true' && env.VERCEL_TOKEN == '' }}
-        run: echo "::warning::VERCEL_TOKEN is not set, so the live dashboard still shows the last deployed snapshot."

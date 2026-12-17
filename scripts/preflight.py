@@ -146,24 +146,16 @@ def check_runtime(r: Report, s) -> None:
 
 
 def check_github(r: Report) -> None:
-    # Without one of these the scheduled run cannot do its job at all.
-    required = [
+    # Every one of these is load-bearing: without it the scheduled run cannot
+    # do its job. There is deliberately no deployment credential in the list.
+    # Vercel builds the dashboard from the repository itself, so publishing
+    # happens when the snapshot commit lands and there is no token to leak,
+    # rotate or forget.
+    needed = [
         "ALPACA_API_KEY_ID", "ALPACA_API_SECRET_KEY", "DATABASE_URL",
         "OPENROUTER_API_KEY", "GEMINI_API_KEY", "GMAIL_ADDRESS",
         "GMAIL_APP_PASSWORD", "SEC_USER_AGENT",
-        "VERCEL_ORG_ID", "VERCEL_PROJECT_ID",
     ]
-    # The deploy step in _pipeline.yml is guarded on VERCEL_TOKEN being
-    # non-empty, so without it the run still ingests, decides, trades, emails
-    # and commits its snapshot. Only the redeploy is skipped, which leaves the
-    # published dashboard showing yesterday. That is a real problem -- the
-    # dashboard is a deliverable -- but it is not the pilot being unable to
-    # run, and reporting it as such would be the kind of inaccuracy that makes
-    # people stop reading the check.
-    optional = {
-        "VERCEL_TOKEN": "the dashboard will not redeploy, so it will go stale",
-    }
-    needed = required + list(optional)
     try:
         out = subprocess.run(["gh", "secret", "list"], capture_output=True,
                              text=True, check=True, cwd=ROOT).stdout
@@ -175,17 +167,13 @@ def check_github(r: Report) -> None:
         return
 
     have = {line.split()[0] for line in out.splitlines() if line.strip()}
-    missing_required = [n for n in required if n not in have]
-    missing_optional = [n for n in optional if n not in have]
-    present = len([n for n in needed if n in have])
+    missing = [n for n in needed if n not in have]
+    present = len(needed) - len(missing)
     if not have:
         r.add("Actions secrets", FAIL, "none set -- the scheduled pilot will skip every run")
-    elif missing_required:
+    elif missing:
         r.add("Actions secrets", FAIL, f"{present}/{len(needed)} set, missing: "
-                                       f"{', '.join(missing_required)}")
-    elif missing_optional:
-        detail = "; ".join(f"no {n} -- {optional[n]}" for n in missing_optional)
-        r.add("Actions secrets", WARN, f"{present}/{len(needed)} set; {detail}")
+                                       f"{', '.join(missing)}")
     else:
         r.add("Actions secrets", OK, f"all {len(needed)} set")
 

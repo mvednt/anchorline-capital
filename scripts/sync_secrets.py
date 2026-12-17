@@ -21,7 +21,6 @@ the project was linked.
 from __future__ import annotations
 
 import argparse
-import json
 import pathlib
 import re
 import subprocess
@@ -34,8 +33,9 @@ SECRETS = [
     "OPENROUTER_API_KEY", "GEMINI_API_KEY",
     "GMAIL_ADDRESS", "GMAIL_APP_PASSWORD",
     "DATABASE_URL", "SEC_USER_AGENT",
-    "VERCEL_TOKEN",
 ]
+# Nothing for Vercel: the dashboard is built from the repository by
+# Vercel's git integration, so publishing needs no credential here.
 
 # Switches and addresses, not credentials. Kept as variables so anyone
 # auditing the pilot can read them without being able to read the secrets.
@@ -53,22 +53,6 @@ def read_env() -> dict[str, str]:
         if m:
             out[m.group(1)] = m.group(2).strip().strip('"').strip("'")
     return out
-
-
-def vercel_ids() -> dict[str, str]:
-    path = ROOT / "web" / ".vercel" / "project.json"
-    if not path.exists():
-        return {}
-    try:
-        d = json.loads(path.read_text(encoding="utf-8"))
-    except json.JSONDecodeError:
-        return {}
-    ids = {}
-    if d.get("orgId"):
-        ids["VERCEL_ORG_ID"] = d["orgId"]
-    if d.get("projectId"):
-        ids["VERCEL_PROJECT_ID"] = d["projectId"]
-    return ids
 
 
 def put(kind: str, name: str, value: str, dry: bool) -> bool:
@@ -95,7 +79,6 @@ def main() -> int:
     args = ap.parse_args()
 
     env = read_env()
-    env.update(vercel_ids())
 
     print("Reading .env" + (" (dry run)" if args.dry_run else "") + "\n")
 
@@ -112,7 +95,7 @@ def main() -> int:
         env.pop("DATABASE_URL")
 
     done = skipped = failed = 0
-    for name in SECRETS + ["VERCEL_ORG_ID", "VERCEL_PROJECT_ID"]:
+    for name in SECRETS:
         value = env.get(name, "")
         if not value:
             why = "local, unusable from CI" if name == "DATABASE_URL" else "empty in .env"

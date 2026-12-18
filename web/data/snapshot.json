@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T16:33:47+00:00",
+  "generatedAt": "2026-12-18T16:47:03+00:00",
   "paperOnly": true,
   "account": {
     "broker": "Alpaca paper",
@@ -15,12 +15,12 @@
     "openPositions": 0,
     "completedTrades": 1,
     "targetTrades": 20,
-    "decisions": 24,
-    "cycles": 2,
-    "quietDays": 1,
-    "newsItems": 741,
+    "decisions": 36,
+    "cycles": 3,
+    "quietDays": 2,
+    "newsItems": 1129,
     "emailsIn": 3,
-    "reportsSent": 1
+    "reportsSent": 2
   },
   "compliance": {
     "largestPositionPct": 0.0,
@@ -36,19 +36,27 @@
     "largestSectorPct": 0.0,
     "consideredMix": [
       {
+        "sector": "health care",
+        "count": 3
+      },
+      {
         "sector": "technology",
-        "count": 6
+        "count": 3
+      },
+      {
+        "sector": "financials",
+        "count": 2
       },
       {
         "sector": "communication services",
-        "count": 2
-      },
-      {
-        "sector": "health care",
-        "count": 2
+        "count": 1
       },
       {
         "sector": "consumer discretionary",
+        "count": 1
+      },
+      {
+        "sector": "energy",
         "count": 1
       },
       {
@@ -56,7 +64,7 @@
         "count": 1
       }
     ],
-    "consideredCycle": "2026-12-17"
+    "consideredCycle": "2026-12-18"
   },
   "mandate": {
     "version": 2,
@@ -120,6 +128,150 @@
   ],
   "decisions": [
     {
+      "date": "2026-12-18",
+      "symbol": "BRTX",
+      "sector": "health care",
+      "accepted": false,
+      "conviction": 0.7,
+      "rejection": "news is not bullish for this symbol",
+      "rationale": "An Item 4.02 Form 8-K/A indicates previously issued financial statements or audit reviews cannot be relied upon, signaling accounting errors or a restatement. Such disclosures typically damage investor confidence and pressure the share price downward.\nSubject check: BioRestorative Therapies, Inc. is the filer disclosing non-reliance on its own financial statements.\nKey risk: The amended filing may merely correct a minor technical error already priced in after the initial notice, causing little further downside.\nNews: \"BioRestorative Therapies, Inc.: 8-K/A -- Non-Reliance on Previously Issued Financial Statements or a Related Audit Report or Completed Interim Review; Financial Statements and Exhibits\" \u2014 https://www.sec.gov/Archives/edgar/data/1505497/000121390026130310/0001213900-26-130310-index.htm",
+      "headline": "BioRestorative Therapies, Inc.: 8-K/A -- Non-Reliance on Previously Issued Financial Statements or a Related Audit Report or Completed Interim Review; Financial Statements and Exhibits",
+      "url": "https://www.sec.gov/Archives/edgar/data/1505497/000121390026130310/0001213900-26-130310-index.htm",
+      "source": "SEC EDGAR"
+    },
+    {
+      "date": "2026-12-18",
+      "symbol": "AUUD",
+      "sector": "technology",
+      "accepted": false,
+      "conviction": 0.65,
+      "rejection": "news is not bullish for this symbol",
+      "rationale": "Auddia priced a dilutive best-efforts offering of 1,737,900 shares at $1.00 per share, which typically pressures micro-cap stock prices toward or below the offering price.\nSubject check: Auddia Inc. is the issuer pricing a best-efforts public equity offering.\nKey risk: The stock may already reflect the offering discount given the prior-day filing date or bounce on unrelated strategic partnership headlines.\nNews: \"Auddia Inc. Prices $1.7 Million Public Offering\" \u2014 https://www.globenewswire.com/news-release/2026/12/16/3422546/0/en/auddia-announces-pricing-of-1-7-million-public-offering.html",
+      "headline": "Auddia Inc. Prices $1.7 Million Public Offering",
+      "url": "https://www.globenewswire.com/news-release/2026/12/16/3422546/0/en/auddia-announces-pricing-of-1-7-million-public-offering.html",
+      "source": "GlobeNewswire"
+    },
+    {
+      "date": "2026-12-18",
+      "symbol": "DRTS",
+      "sector": "health care",
+      "accepted": false,
+      "conviction": 0.5,
+      "rejection": "conviction below the mandate floor",
+      "rationale": "Alpha Tau Medical received FDA Investigational Device Exemption approval to launch its OUTSMART pilot trial for recurrent brain metastases, expanding clinical validation of its Alpha DaRT platform.\nSubject check: Alpha Tau Medical is the sponsor receiving FDA IDE approval for its clinical study.\nKey risk: Because this only authorizes an early-stage pilot study rather than reporting efficacy data or commercial approval, any initial rally may fade quickly.\nNews: \"Alpha Tau Medical Receives FDA Approval for OUTSMART Clinical Trial\" \u2014 https://www.globenewswire.com/news-release/2026/12/17/3423509/0/en/alpha-tau-receives-fda-approval-to-initiate-first-alpha-dart-clinical-trial-for-recurrent-brain-metastases.html",
+      "headline": "Alpha Tau Medical Receives FDA Approval for OUTSMART Clinical Trial",
+      "url": "https://www.globenewswire.com/news-release/2026/12/17/3423509/0/en/alpha-tau-receives-fda-approval-to-initiate-first-alpha-dart-clinical-trial-for-recurrent-brain-metastases.html",
+      "source": "GlobeNewswire"
+    },
+    {
+      "date": "2026-12-18",
+      "symbol": "CSAI",
+      "sector": "technology",
+      "accepted": false,
+      "conviction": 0.3,
+      "rejection": "news is not bullish for this symbol",
+      "rationale": "While Cloudastructure agreed to acquire a helium portfolio citing an evaluated NPV10 of $300 million, the absence of a disclosed purchase price, financing terms, or closing timeline makes the net value to shareholders unclear.\nSubject check: Cloudastructure, Inc. is the acquirer entering into an agreement to purchase Paramount Helium, LLC.\nKey risk: Promotional headline figures without acquisition cost details could mask heavy share dilution or deal execution failure.\nNews: \"Cloudastructure, Inc. Announces Agreement to Acquire Paramount Helium, LLC\" \u2014 https://www.globenewswire.com/news-release/2026/12/16/3422826/0/en/cloudastructure-to-acquire-independently-evaluated-helium-portfolio-to-supply-critical-technology-end-markets-including-semiconductor-manufacturing-ai-space-and-medical-technologie.html",
+      "headline": "Cloudastructure, Inc. Announces Agreement to Acquire Paramount Helium, LLC",
+      "url": "https://www.globenewswire.com/news-release/2026/12/16/3422826/0/en/cloudastructure-to-acquire-independently-evaluated-helium-portfolio-to-supply-critical-technology-end-markets-including-semiconductor-manufacturing-ai-space-and-medical-technologie.html",
+      "source": "GlobeNewswire"
+    },
+    {
+      "date": "2026-12-18",
+      "symbol": "JTAI",
+      "sector": "industrials",
+      "accepted": false,
+      "conviction": 0.3,
+      "rejection": "news is not bullish for this symbol",
+      "rationale": "Jet.AI entered a binding LOI for a $500 million mineral property acquisition, but it remains short of a definitive agreement and omits consideration and financing details.\nSubject check: Jet.AI Inc. is the acquirer signing a binding letter of intent for mineral properties.\nKey risk: Transaction structure uncertainty, potential massive dilution, or failure to reach a definitive closing agreement could drive sharp downside.\nNews: \"Jet.AI Announces Binding Letter of Intent to Acquire Green Bridge Metals' Mineral Properties\" \u2014 https://www.globenewswire.com/news-release/2026/12/16/3422572/0/en/jet-ai-announces-520-million-critical-mineral-deal-and-proposed-spin-off-of-data-center-assets-to-unlock-520mm-combined-company.html",
+      "headline": "Jet.AI Announces Binding Letter of Intent to Acquire Green Bridge Metals' Mineral Properties",
+      "url": "https://www.globenewswire.com/news-release/2026/12/16/3422572/0/en/jet-ai-announces-520-million-critical-mineral-deal-and-proposed-spin-off-of-data-center-assets-to-unlock-520mm-combined-company.html",
+      "source": "GlobeNewswire"
+    },
+    {
+      "date": "2026-12-18",
+      "symbol": "THO",
+      "sector": "consumer discretionary",
+      "accepted": false,
+      "conviction": 0.25,
+      "rejection": "news is not bullish for this symbol",
+      "rationale": "THOR Industries signed a non-binding letter of intent to acquire a European RV manufacturer, but without disclosed purchase price, financing details, or earnings impact, there is no clear catalyst to push shares higher over one to three days.\nSubject check: THOR Industries is the acquirer signing a non-binding letter of intent to buy Carthago Reisemobilbau GmbH.\nKey risk: The non-binding agreement may fall through or later reveal an acquisition price that investors view as dilutive or overly expensive.\nNews: \"THOR Industries Signs Letter of Intent to Acquire Carthago Reisemobilbau GmbH\" \u2014 https://www.prnewswire.com/news-releases/thor-industries-signs-letter-of-intent-to-acquire-european-rv-manufacturer-carthago-reisemobilbau-gmbh-expanding-its-product-portfolio-and-manufacturing-footprint-in-europe-302969528.html",
+      "headline": "THOR Industries Signs Letter of Intent to Acquire Carthago Reisemobilbau GmbH",
+      "url": "https://www.prnewswire.com/news-releases/thor-industries-signs-letter-of-intent-to-acquire-european-rv-manufacturer-carthago-reisemobilbau-gmbh-expanding-its-product-portfolio-and-manufacturing-footprint-in-europe-302969528.html",
+      "source": "PR Newswire"
+    },
+    {
+      "date": "2026-12-18",
+      "symbol": "PANW",
+      "sector": "technology",
+      "accepted": false,
+      "conviction": 0.2,
+      "rejection": "news is not bullish for this symbol",
+      "rationale": "Palo Alto Networks announced plans to acquire Clutch Security, but the absence of disclosed deal value, revenue scale, or financial guidance makes this a routine bolt-on announcement unlikely to move a large-cap stock in the near term.\nSubject check: Palo Alto Networks is the acquirer announcing its intent to buy Clutch Security.\nKey risk: The market could react negatively if the undisclosed price is perceived as rich or if integration adds near-term margin pressure.\nNews: \"Palo Alto Networks Announces Intent to Acquire Clutch Security\" \u2014 https://www.prnewswire.com/news-releases/palo-alto-networks-to-acquire-clutch-security-to-discover-and-secure-all-ai-agent-identities-across-the-enterprise-302970246.html",
+      "headline": "Palo Alto Networks Announces Intent to Acquire Clutch Security",
+      "url": "https://www.prnewswire.com/news-releases/palo-alto-networks-to-acquire-clutch-security-to-discover-and-secure-all-ai-agent-identities-across-the-enterprise-302970246.html",
+      "source": "PR Newswire"
+    },
+    {
+      "date": "2026-12-18",
+      "symbol": "NBTX",
+      "sector": "health care",
+      "accepted": false,
+      "conviction": 0.15,
+      "rejection": "news is not bullish for this symbol",
+      "rationale": "Nanobiotix announced a revised timeline for its Phase 3 NANORAY-312 study without providing clinical data or specifying the exact schedule change, offering no positive catalyst for a short-term long position.\nSubject check: Nanobiotix is the drug developer issuing an operational and timeline update for its JNJ-1900 Phase 3 trial.\nKey risk: Revised clinical trial timelines in biotechnology frequently indicate enrollment or operational delays that can cause steep share price declines.\nNews: \"Nanobiotix Provides Operational Update on JNJ-1900 Clinical Development Program\" \u2014 https://www.globenewswire.com/news-release/2026/12/17/3424120/0/en/nanobiotix-provides-operational-update-and-next-steps-for-the-jnj-1900-nbtxr3-development-program.html",
+      "headline": "Nanobiotix Provides Operational Update on JNJ-1900 Clinical Development Program",
+      "url": "https://www.globenewswire.com/news-release/2026/12/17/3424120/0/en/nanobiotix-provides-operational-update-and-next-steps-for-the-jnj-1900-nbtxr3-development-program.html",
+      "source": "GlobeNewswire"
+    },
+    {
+      "date": "2026-12-18",
+      "symbol": "CRT",
+      "sector": "financials",
+      "accepted": false,
+      "conviction": 0.1,
+      "rejection": "news is not bullish for this symbol",
+      "rationale": "The trust filed an Item 2.02 Form 8-K regarding results of operations, but no actual financial or distribution figures are included in the text. Without seeing the underlying numbers, there is no basis to judge whether the results are positive or negative.\nSubject check: Cross Timbers Royalty Trust is the filer reporting its own financial results under Item 2.02.\nKey risk: The undisclosed exhibit could report lower oil and gas production or a reduced monthly distribution.\nNews: \"CROSS TIMBERS ROYALTY TRUST: 8-K -- Results of Operations and Financial Condition; Financial Statements and Exhibits\" \u2014 https://www.sec.gov/Archives/edgar/data/881787/000119312526502649/0001193125-26-502649-index.htm",
+      "headline": "CROSS TIMBERS ROYALTY TRUST: 8-K -- Results of Operations and Financial Condition; Financial Statements and Exhibits",
+      "url": "https://www.sec.gov/Archives/edgar/data/881787/000119312526502649/0001193125-26-502649-index.htm",
+      "source": "SEC EDGAR"
+    },
+    {
+      "date": "2026-12-18",
+      "symbol": "PRT",
+      "sector": "energy",
+      "accepted": false,
+      "conviction": 0.1,
+      "rejection": "news is not bullish for this symbol",
+      "rationale": "The trust submitted an Item 2.02 Form 8-K covering results of operations, yet the available summary contains no numerical data or distribution details. A directional trade cannot be justified without reading the actual financial figures.\nSubject check: PermRock Royalty Trust is the filer reporting its own financial results under Item 2.02.\nKey risk: The attached financial statements may reveal weaker royalty income or a cut to distributions.\nNews: \"PermRock Royalty Trust: 8-K -- Results of Operations and Financial Condition; Financial Statements and Exhibits\" \u2014 https://www.sec.gov/Archives/edgar/data/1724009/000119312526502578/0001193125-26-502578-index.htm",
+      "headline": "PermRock Royalty Trust: 8-K -- Results of Operations and Financial Condition; Financial Statements and Exhibits",
+      "url": "https://www.sec.gov/Archives/edgar/data/1724009/000119312526502578/0001193125-26-502578-index.htm",
+      "source": "SEC EDGAR"
+    },
+    {
+      "date": "2026-12-18",
+      "symbol": "SJT",
+      "sector": "financials",
+      "accepted": false,
+      "conviction": 0.1,
+      "rejection": "news is not bullish for this symbol",
+      "rationale": "The trust filed an Item 2.02 Form 8-K on its results of operations, but no figures or commentary are provided in the text. Because the actual performance and distribution amounts are absent, the filing gives no actionable signal.\nSubject check: San Juan Basin Royalty Trust is the filer reporting its own financial results under Item 2.02.\nKey risk: The underlying filing could disclose declining natural gas revenues or higher operating costs that reduce distributions.\nNews: \"SAN JUAN BASIN ROYALTY TRUST: 8-K -- Results of Operations and Financial Condition; Financial Statements and Exhibits\" \u2014 https://www.sec.gov/Archives/edgar/data/319655/000119312526502461/0001193125-26-502461-index.htm",
+      "headline": "SAN JUAN BASIN ROYALTY TRUST: 8-K -- Results of Operations and Financial Condition; Financial Statements and Exhibits",
+      "url": "https://www.sec.gov/Archives/edgar/data/319655/000119312526502461/0001193125-26-502461-index.htm",
+      "source": "SEC EDGAR"
+    },
+    {
+      "date": "2026-12-18",
+      "symbol": "OPTU",
+      "sector": "communication services",
+      "accepted": false,
+      "conviction": 0.05,
+      "rejection": "news is not bullish for this symbol",
+      "rationale": "Optimum Communications filed an 8-K reporting Item 1.03 bankruptcy or receivership alongside debt acceleration under Item 2.04 and leadership changes, which typically wipes out or severely impairs existing equity value.\nSubject check: Optimum Communications is the registrant filing an 8-K disclosing bankruptcy or receivership and debt acceleration events.\nKey risk: Even if the market has anticipated distress, formal bankruptcy and debt acceleration disclosures create severe downside and delisting risk for shareholders.\nNews: \"Optimum Communications, Inc.: 8-K -- Entry into a Material Definitive Agreement; Bankruptcy or Receivership; Triggering Events That Accelerate or Increase a Direct Financial Obligation or an Obligation under an Off-Balance Sheet Arrangement; Departure of Directors or Certain Officers; Election of Directors; Appointment of Certain Officers: Compensatory Arrangements of Certain Officers; Regulation FD Disclosure; Other Events; Financial Statements and Exhibits\" \u2014 https://www.sec.gov/Archives/edgar/data/1702780/000121390026130300/0001213900-26-130300-index.htm",
+      "headline": "Optimum Communications, Inc.: 8-K -- Entry into a Material Definitive Agreement; Bankruptcy or Receivership; Triggering Events That Accelerate or Increase a Direct Financial Obligation or an Obligation under an Off-Balance Sheet Arrangement; Departure of Directors or Certain Officers; Election of Directors; Appointment of Certain Officers: Compensatory Arrangements of Certain Officers; Regulation FD Disclosure; Other Events; Financial Statements and Exhibits",
+      "url": "https://www.sec.gov/Archives/edgar/data/1702780/000121390026130300/0001213900-26-130300-index.htm",
+      "source": "SEC EDGAR"
+    },
+    {
       "date": "2026-12-17",
       "symbol": "OPTU",
       "sector": "communication services",
@@ -145,18 +297,6 @@
     },
     {
       "date": "2026-12-17",
-      "symbol": "FVNNR",
-      "sector": "technology",
-      "accepted": false,
-      "conviction": 0.75,
-      "rejection": "news is not bullish for this symbol",
-      "rationale": "An exchange deficiency or delisting notice severely damages liquidity and institutional investor interest for a SPAC.\nSubject check: Future Vision II received a notice of delisting or failure to satisfy continued listing standards from the exchange.\nKey risk: SPAC rights can be relatively illiquid and may experience erratic pricing or minimal immediate trading volume.\nNews: \"Future Vision II Acquisition Corp.: 8-K -- Notice of Delisting or Failure to Satisfy a Continued Listing Rule or Standard; Transfer of Listing; Financial Statements and Exhibits\" \u2014 https://www.sec.gov/Archives/edgar/data/2010653/000182912626013531/0001829126-26-013531-index.htm",
-      "headline": "Future Vision II Acquisition Corp.: 8-K -- Notice of Delisting or Failure to Satisfy a Continued Listing Rule or Standard; Transfer of Listing; Financial Statements and Exhibits",
-      "url": "https://www.sec.gov/Archives/edgar/data/2010653/000182912626013531/0001829126-26-013531-index.htm",
-      "source": "SEC EDGAR"
-    },
-    {
-      "date": "2026-12-17",
       "symbol": "AUUD",
       "sector": "technology",
       "accepted": false,
@@ -166,6 +306,18 @@
       "headline": "Auddia Inc. Prices $1.7 Million Public Offering",
       "url": "https://www.globenewswire.com/news-release/2026/12/16/3422546/0/en/auddia-announces-pricing-of-1-7-million-public-offering.html",
       "source": "GlobeNewswire"
+    },
+    {
+      "date": "2026-12-17",
+      "symbol": "FVNNR",
+      "sector": "technology",
+      "accepted": false,
+      "conviction": 0.75,
+      "rejection": "news is not bullish for this symbol",
+      "rationale": "An exchange deficiency or delisting notice severely damages liquidity and institutional investor interest for a SPAC.\nSubject check: Future Vision II received a notice of delisting or failure to satisfy continued listing standards from the exchange.\nKey risk: SPAC rights can be relatively illiquid and may experience erratic pricing or minimal immediate trading volume.\nNews: \"Future Vision II Acquisition Corp.: 8-K -- Notice of Delisting or Failure to Satisfy a Continued Listing Rule or Standard; Transfer of Listing; Financial Statements and Exhibits\" \u2014 https://www.sec.gov/Archives/edgar/data/2010653/000182912626013531/0001829126-26-013531-index.htm",
+      "headline": "Future Vision II Acquisition Corp.: 8-K -- Notice of Delisting or Failure to Satisfy a Continued Listing Rule or Standard; Transfer of Listing; Financial Statements and Exhibits",
+      "url": "https://www.sec.gov/Archives/edgar/data/2010653/000182912626013531/0001829126-26-013531-index.htm",
+      "source": "SEC EDGAR"
     },
     {
       "date": "2026-12-17",
@@ -373,18 +525,6 @@
     },
     {
       "date": "2026-12-16",
-      "symbol": "ABM",
-      "sector": "unclassified",
-      "accepted": false,
-      "conviction": 0.1,
-      "rejection": "news is not bullish for this symbol",
-      "rationale": "The filing header does not disclose actual revenue, earnings figures, or guidance metrics.\nSubject check: ABM Industries filed an 8-K announcing earnings results of operations.\nKey risk: The actual underlying earnings release could contain material surprises in either direction.\nNews: \"ABM INDUSTRIES INC /DE/: 8-K -- Results of Operations and Financial Condition; Other Events; Financial Statements and Exhibits\" \u2014 https://www.sec.gov/Archives/edgar/data/771497/000119312526498453/0001193125-26-498453-index.htm",
-      "headline": "ABM INDUSTRIES INC /DE/: 8-K -- Results of Operations and Financial Condition; Other Events; Financial Statements and Exhibits",
-      "url": "https://www.sec.gov/Archives/edgar/data/771497/000119312526498453/0001193125-26-498453-index.htm",
-      "source": "SEC EDGAR"
-    },
-    {
-      "date": "2026-12-16",
       "symbol": "PAAS",
       "sector": "unclassified",
       "accepted": false,
@@ -405,6 +545,18 @@
       "rationale": "The filing placeholder contains no earnings figures, guidance, or operational commentary to evaluate.\nSubject check: Toro filed an 8-K reporting results of operations and financial condition.\nKey risk: The underlying earnings release may contain unexpected negative operational results.\nNews: \"TORO CO: 8-K -- Results of Operations and Financial Condition; Financial Statements and Exhibits\" \u2014 https://www.sec.gov/Archives/edgar/data/737758/000073775826000064/0000737758-26-000064-index.htm",
       "headline": "TORO CO: 8-K -- Results of Operations and Financial Condition; Financial Statements and Exhibits",
       "url": "https://www.sec.gov/Archives/edgar/data/737758/000073775826000064/0000737758-26-000064-index.htm",
+      "source": "SEC EDGAR"
+    },
+    {
+      "date": "2026-12-16",
+      "symbol": "ABM",
+      "sector": "unclassified",
+      "accepted": false,
+      "conviction": 0.1,
+      "rejection": "news is not bullish for this symbol",
+      "rationale": "The filing header does not disclose actual revenue, earnings figures, or guidance metrics.\nSubject check: ABM Industries filed an 8-K announcing earnings results of operations.\nKey risk: The actual underlying earnings release could contain material surprises in either direction.\nNews: \"ABM INDUSTRIES INC /DE/: 8-K -- Results of Operations and Financial Condition; Other Events; Financial Statements and Exhibits\" \u2014 https://www.sec.gov/Archives/edgar/data/771497/000119312526498453/0001193125-26-498453-index.htm",
+      "headline": "ABM INDUSTRIES INC /DE/: 8-K -- Results of Operations and Financial Condition; Other Events; Financial Statements and Exhibits",
+      "url": "https://www.sec.gov/Archives/edgar/data/771497/000119312526498453/0001193125-26-498453-index.htm",
       "source": "SEC EDGAR"
     }
   ],
@@ -888,8 +1040,8 @@
     }
   ],
   "costs": {
-    "today": 0.018,
-    "total": 0.10439999999999999,
+    "today": 0.0682,
+    "total": 0.1546,
     "byDay": [
       {
         "day": "2026-12-16",
@@ -905,9 +1057,9 @@
       },
       {
         "day": "2026-12-18",
-        "amount": 0.018,
-        "inputTokens": 1401,
-        "outputTokens": 2118
+        "amount": 0.0682,
+        "inputTokens": 8864,
+        "outputTokens": 7314
       }
     ]
   },

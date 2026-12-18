@@ -75,6 +75,100 @@ export default function Karthik() {
         </tbody>
       </table>
 
+      <h2>Where the risk is concentrated</h2>
+      <p className="mute" style={{ marginTop: 0 }}>
+        The 10% per-stock cap does not stop three positions in the same
+        industry, which is one bet wearing three names. The mandate caps any
+        one sector at {pct(S.compliance.sectorCapPct, 0)}; sectors come from
+        each company&apos;s SEC industry classification.
+      </p>
+
+      {S.compliance.bannedSectors.length > 0 && (
+        <div className="banner" style={{ marginBottom: 16 }}>
+          Banned under mandate v{S.mandate.version}:{" "}
+          {S.compliance.bannedSectors.join(", ")}. No position will be opened
+          in {S.compliance.bannedSectors.length === 1 ? "it" : "them"}.
+        </div>
+      )}
+
+      {S.compliance.sectorExposure.length === 0 ? (
+        <div className="quiet">
+          <strong>Nothing is held, so nothing is concentrated.</strong>
+          The cap binds when the book has positions in it. What the pilot is
+          finding is shown below.
+        </div>
+      ) : (
+        <table>
+          <thead>
+            <tr>
+              <th>Sector</th><th>Held</th>
+              <th>Share of book</th><th style={{ width: "38%" }}>Against the cap</th>
+            </tr>
+          </thead>
+          <tbody>
+            {S.compliance.sectorExposure.map((x) => {
+              const ofCap = S.compliance.sectorCapPct
+                ? x.pct / S.compliance.sectorCapPct
+                : 0;
+              return (
+                <tr key={x.sector}>
+                  <td className="sym" style={{ textTransform: "capitalize" }}>
+                    {x.sector}
+                  </td>
+                  <td className="tabular">{money(x.value)}</td>
+                  <td className="tabular">{pct(x.pct)}</td>
+                  <td>
+                    <div className="bar">
+                      <i style={{ width: `${Math.min(100, ofCap * 100)}%` }} />
+                    </div>
+                    <div className="why">
+                      {pct(Math.min(1, ofCap), 0)} of the{" "}
+                      {pct(S.compliance.sectorCapPct, 0)} allowance
+                    </div>
+                  </td>
+                </tr>
+              );
+            })}
+          </tbody>
+        </table>
+      )}
+
+      {S.compliance.consideredMix.length > 0 && (
+        <>
+          <h3 style={{ fontSize: 14, margin: "26px 0 6px" }}>
+            What the last cycle was looking at
+          </h3>
+          <p className="mute" style={{ margin: "0 0 12px", fontSize: 13 }}>
+            Candidates assessed on {day(S.compliance.consideredCycle)}, by
+            sector. This is not exposure — none of these need have been bought.
+            It is the early warning: when most of what clears the relevance
+            floor sits in one industry, that is the day the cap starts to
+            matter.
+          </p>
+          <table>
+            <tbody>
+              {S.compliance.consideredMix.map((x) => {
+                const total = S.compliance.consideredMix
+                  .reduce((n, y) => n + y.count, 0);
+                return (
+                  <tr key={x.sector}>
+                    <td style={{ textTransform: "capitalize" }}>{x.sector}</td>
+                    <td className="tabular mute" style={{ width: 90 }}>
+                      {x.count} of {total}
+                    </td>
+                    <td style={{ width: "50%" }}>
+                      <div className="bar">
+                        <i style={{ width: `${(x.count / total) * 100}%` }} />
+                      </div>
+                    </td>
+                  </tr>
+                );
+              })}
+            </tbody>
+          </table>
+        </>
+      )}
+
       <h2>Positions held</h2>
       {S.positions.length === 0 ? (
         <div className="quiet">
@@ -93,7 +187,12 @@ export default function Karthik() {
           <tbody>
             {S.positions.map((p) => (
               <tr key={p.symbol}>
-                <td className="sym">{p.symbol}</td>
+                <td className="sym">
+                  {p.symbol}
+                  <div className="why" style={{ textTransform: "capitalize" }}>
+                    {p.sector}
+                  </div>
+                </td>
                 <td className="tabular">{p.qty} @ {money(p.entryPrice, true)}</td>
                 <td className="tabular">
                   {money(p.entryValue)}

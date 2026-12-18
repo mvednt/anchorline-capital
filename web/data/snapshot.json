@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T17:12:58+00:00",
+  "generatedAt": "2026-12-18T05:35:53+00:00",
   "paperOnly": true,
   "account": {
     "broker": "Alpaca paper",
@@ -29,7 +29,34 @@
     "overdue": [],
     "cashPct": 1.0,
     "cashFloorPct": 0.05,
-    "tradingPaused": false
+    "tradingPaused": false,
+    "sectorCapPct": 0.3,
+    "bannedSectors": [],
+    "sectorExposure": [],
+    "largestSectorPct": 0.0,
+    "consideredMix": [
+      {
+        "sector": "technology",
+        "count": 6
+      },
+      {
+        "sector": "communication services",
+        "count": 2
+      },
+      {
+        "sector": "health care",
+        "count": 2
+      },
+      {
+        "sector": "consumer discretionary",
+        "count": 1
+      },
+      {
+        "sector": "industrials",
+        "count": 1
+      }
+    ],
+    "consideredCycle": "2026-12-17"
   },
   "mandate": {
     "version": 1,
@@ -63,6 +90,7 @@
   "closed": [
     {
       "symbol": "JBL",
+      "sector": "technology",
       "qty": 36,
       "entryPrice": 271.79,
       "exitPrice": 276.2736,
@@ -80,6 +108,7 @@
     {
       "date": "2026-12-17",
       "symbol": "OPTU",
+      "sector": "communication services",
       "accepted": false,
       "conviction": 0.95,
       "rejection": "news is not bullish for this symbol",
@@ -91,6 +120,7 @@
     {
       "date": "2026-12-17",
       "symbol": "BRTX",
+      "sector": "health care",
       "accepted": false,
       "conviction": 0.85,
       "rejection": "news is not bullish for this symbol",
@@ -102,6 +132,7 @@
     {
       "date": "2026-12-17",
       "symbol": "FVNNR",
+      "sector": "technology",
       "accepted": false,
       "conviction": 0.75,
       "rejection": "news is not bullish for this symbol",
@@ -113,6 +144,7 @@
     {
       "date": "2026-12-17",
       "symbol": "AUUD",
+      "sector": "technology",
       "accepted": false,
       "conviction": 0.75,
       "rejection": "news is not bullish for this symbol",
@@ -124,6 +156,7 @@
     {
       "date": "2026-12-17",
       "symbol": "DRTS",
+      "sector": "health care",
       "accepted": false,
       "conviction": 0.45,
       "rejection": "conviction below the mandate floor",
@@ -135,6 +168,7 @@
     {
       "date": "2026-12-17",
       "symbol": "CLBT",
+      "sector": "technology",
       "accepted": false,
       "conviction": 0.35,
       "rejection": "news is not bullish for this symbol",
@@ -146,6 +180,7 @@
     {
       "date": "2026-12-17",
       "symbol": "THO",
+      "sector": "consumer discretionary",
       "accepted": false,
       "conviction": 0.3,
       "rejection": "news is not bullish for this symbol",
@@ -157,6 +192,7 @@
     {
       "date": "2026-12-17",
       "symbol": "CSAI",
+      "sector": "technology",
       "accepted": false,
       "conviction": 0.25,
       "rejection": "news is not bullish for this symbol",
@@ -168,6 +204,7 @@
     {
       "date": "2026-12-17",
       "symbol": "PANW",
+      "sector": "technology",
       "accepted": false,
       "conviction": 0.25,
       "rejection": "news is not bullish for this symbol",
@@ -179,6 +216,7 @@
     {
       "date": "2026-12-17",
       "symbol": "JTAI",
+      "sector": "industrials",
       "accepted": false,
       "conviction": 0.2,
       "rejection": "news is not bullish for this symbol",
@@ -190,6 +228,7 @@
     {
       "date": "2026-12-17",
       "symbol": "IA",
+      "sector": "technology",
       "accepted": false,
       "conviction": 0.1,
       "rejection": "news is not bullish for this symbol",
@@ -201,6 +240,7 @@
     {
       "date": "2026-12-17",
       "symbol": "IRDM",
+      "sector": "communication services",
       "accepted": false,
       "conviction": 0.1,
       "rejection": "news is not bullish for this symbol",
@@ -212,6 +252,7 @@
     {
       "date": "2026-12-16",
       "symbol": "JBL",
+      "sector": "technology",
       "accepted": true,
       "conviction": 0.62,
       "rejection": null,
@@ -223,6 +264,7 @@
     {
       "date": "2026-12-16",
       "symbol": "CHRS",
+      "sector": "unclassified",
       "accepted": false,
       "conviction": 0.75,
       "rejection": "news is not bullish for this symbol",
@@ -234,6 +276,7 @@
     {
       "date": "2026-12-16",
       "symbol": "APG",
+      "sector": "unclassified",
       "accepted": false,
       "conviction": 0.55,
       "rejection": "conviction below the mandate floor",
@@ -245,6 +288,7 @@
     {
       "date": "2026-12-16",
       "symbol": "CSAI",
+      "sector": "technology",
       "accepted": false,
       "conviction": 0.45,
       "rejection": "news is not bullish for this symbol",
@@ -256,6 +300,7 @@
     {
       "date": "2026-12-16",
       "symbol": "HODL",
+      "sector": "unclassified",
       "accepted": false,
       "conviction": 0.4,
       "rejection": "news is not bullish for this symbol",
@@ -267,6 +312,7 @@
     {
       "date": "2026-12-16",
       "symbol": "PGR",
+      "sector": "unclassified",
       "accepted": false,
       "conviction": 0.35,
       "rejection": "news is not bullish for this symbol",
@@ -278,6 +324,7 @@
     {
       "date": "2026-12-16",
       "symbol": "CLBT",
+      "sector": "technology",
       "accepted": false,
       "conviction": 0.3,
       "rejection": "news is not bullish for this symbol",
@@ -289,6 +336,7 @@
     {
       "date": "2026-12-16",
       "symbol": "BELFA",
+      "sector": "unclassified",
       "accepted": false,
       "conviction": 0.25,
       "rejection": "news is not bullish for this symbol",
@@ -300,6 +348,7 @@
     {
       "date": "2026-12-16",
       "symbol": "SYY",
+      "sector": "unclassified",
       "accepted": false,
       "conviction": 0.2,
       "rejection": "news is not bullish for this symbol",
@@ -311,6 +360,7 @@
     {
       "date": "2026-12-16",
       "symbol": "ABM",
+      "sector": "unclassified",
       "accepted": false,
       "conviction": 0.1,
       "rejection": "news is not bullish for this symbol",
@@ -322,6 +372,7 @@
     {
       "date": "2026-12-16",
       "symbol": "PAAS",
+      "sector": "unclassified",
       "accepted": false,
       "conviction": 0.1,
       "rejection": "news is not bullish for this symbol",
@@ -333,6 +384,7 @@
     {
       "date": "2026-12-16",
       "symbol": "TTC",
+      "sector": "unclassified",
       "accepted": false,
       "conviction": 0.1,
       "rejection": "news is not bullish for this symbol",
@@ -822,7 +874,7 @@
     }
   ],
   "costs": {
-    "today": 0.0297,
+    "today": 0,
     "total": 0.0864,
     "byDay": [
       {

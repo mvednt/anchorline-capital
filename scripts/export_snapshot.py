@@ -24,6 +24,7 @@ import sys
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent.parent))
 
 from anchorline.config import get_settings
+from anchorline.data.sectors import exposure_by_sector
 from anchorline.io.alpaca import AlpacaClient
 from anchorline.io.db import Database
 
@@ -70,8 +71,18 @@ def main() -> int:
             "FROM mandate_versions ORDER BY version"
         )]
 
+        # One read, used by positions, closed trades and decisions alike. The
+        # sector is stored per symbol rather than recomputed here so that the
+        # dashboard shows the classification a trade was actually judged
+        # against, not whatever the mapping table says this week.
+        sector_of = {
+            r["symbol"]: r["sector"]
+            for r in conn.execute("SELECT symbol, sector FROM symbol_sectors")
+        }
+
         positions = [{
             "symbol": r["symbol"],
+            "sector": sector_of.get(r["symbol"], "unclassified"),
             "qty": int(r["qty"] or 0),
             "entryPrice": f(r["entry_price"]),
             "entryValue": f(r["entry_value"]),
@@ -99,6 +110,7 @@ def main() -> int:
 
         closed = [{
             "symbol": r["symbol"],
+            "sector": sector_of.get(r["symbol"], "unclassified"),
             "qty": int(r["qty"] or 0),
             "entryPrice": f(r["entry_price"]),
             "exitPrice": f(r["exit_price"]),
@@ -124,6 +136,7 @@ def main() -> int:
         decisions = [{
             "date": iso(r["cycle_date"]),
             "symbol": r["symbol"],
+            "sector": sector_of.get(r["symbol"], "unclassified"),
             "accepted": bool(r["accepted"]),
             "conviction": f(r["conviction"]),
             "rejection": r["rejection_reason"],
@@ -198,6 +211,41 @@ def main() -> int:
     overdue = [p["symbol"] for p in positions
                if p["mustExitBy"] and p["mustExitBy"] < today.isoformat()]
 
+    # What the book is actually exposed to, by sector. Built from open
+    # positions only: a closed trade is no longer a risk, and a decision that
+    # was passed over never was one.
+    #
+    # Deliberately the same function the gate sizes against, rather than the
+    # three lines it would take to total these up here. If the dashboard and
+    # the gate ever computed exposure differently, the page would report a cap
+    # as holding while the thing enforcing it disagreed -- and the page is what
+    # anyone would check first.
+    exposure = exposure_by_sector(
+        {p["symbol"]: p["entryValue"] for p in positions},
+        {p["symbol"]: p["sector"] for p in positions},
+    )
+    sector_exposure = sorted(
+        ({"sector": k, "value": v, "pct": (v / equity) if equity else 0.0}
+         for k, v in exposure.items()),
+        key=lambda x: -x["value"],
+    )
+
+    # The sector mix of the most recent cycle's candidates -- not exposure, and
+    # labelled as such on the page. It answers a different question, and on a
+    # pilot that is flat most days it is the one with an answer: not "what are
+    # we holding" but "what is the system finding". A cycle where most of what
+    # cleared the relevance floor sits in one sector is the day the cap is
+    # about to matter.
+    latest_cycle = max((d["date"] for d in decisions if d["date"]), default=None)
+    considered: dict[str, int] = {}
+    for d in decisions:
+        if d["date"] == latest_cycle:
+            considered[d["sector"]] = considered.get(d["sector"], 0) + 1
+    considered_mix = sorted(
+        ({"sector": k, "count": v} for k, v in considered.items()),
+        key=lambda x: (-x["count"], x["sector"]),
+    )
+
     snapshot = {
         "generatedAt": dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds"),
         "paperOnly": True,
@@ -230,6 +278,14 @@ def main() -> int:
             "cashPct": (cash / equity) if equity else 0.0,
             "cashFloorPct": f(policy.get("cash_floor_pct"), 0.05),
             "tradingPaused": bool(policy.get("trading_paused")),
+            "sectorCapPct": f(policy.get("max_sector_pct"), 0.0),
+            "bannedSectors": list(policy.get("banned_sectors") or []),
+            "sectorExposure": sector_exposure,
+            "largestSectorPct": max(
+                (x["pct"] for x in sector_exposure), default=0.0
+            ),
+            "consideredMix": considered_mix,
+            "consideredCycle": latest_cycle,
         },
         "mandate": {
             "version": mandate_row["version"] if mandate_row else 0,
@@ -251,6 +307,7 @@ def main() -> int:
     print(f"wrote {OUT} ({size:,} bytes)")
     print(f"  equity ${equity:,.2f}  open {len(positions)}  closed {len(closed)}  "
           f"decisions {len(decisions)}  sources {len(sources)}  families {len(families)}")
+    print(f"  sectors {len(sector_exposure)} held, {len(considered_mix)} in the last cycle")
     return 0
 
 

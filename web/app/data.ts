@@ -14,20 +14,24 @@ import snapshot from "../data/snapshot.json";
 // the days when nothing was bought. A dashboard that stops deploying on a
 // quiet day is an R16 failure with a very confusing cause.
 
+export interface SectorSlice { sector: string; value: number; pct: number; }
+export interface SectorCount { sector: string; count: number; }
+
 export interface Position {
-  symbol: string; qty: number; entryPrice: number; entryValue: number;
+  symbol: string; sector: string; qty: number; entryPrice: number; entryValue: number;
   mustExitBy: string | null; takeProfit: number; stopLoss: number;
   pctOfPortfolio: number; conviction: number; rationale: string | null;
   headline: string | null; url: string | null; source: string | null;
 }
 export interface ClosedTrade {
-  symbol: string; qty: number; entryPrice: number; exitPrice: number;
+  symbol: string; sector: string; qty: number; entryPrice: number; exitPrice: number;
   pnl: number; pnlPct: number; reason: string | null;
   entryAt: string | null; exitAt: string | null;
   headline: string | null; url: string | null; source: string | null;
 }
 export interface Decision {
-  date: string | null; symbol: string; accepted: boolean; conviction: number;
+  date: string | null; symbol: string; sector: string;
+  accepted: boolean; conviction: number;
   rejection: string | null; rationale: string | null;
   headline: string | null; url: string | null; source: string | null;
 }
@@ -62,6 +66,9 @@ export interface Snapshot {
     largestPositionPct: number; positionCapPct: number; maxHoldingDays: number;
     overdue: string[]; cashPct: number; cashFloorPct: number;
     tradingPaused: boolean;
+    sectorCapPct: number; bannedSectors: string[];
+    sectorExposure: SectorSlice[]; largestSectorPct: number;
+    consideredMix: SectorCount[]; consideredCycle: string | null;
   };
   mandate: {
     version: number; origin: string;
@@ -119,6 +126,18 @@ export function checks(): Check[] {
       ok: c.largestPositionPct <= c.positionCapPct + 1e-9,
       detail: S.counts.openPositions
         ? `largest position is ${pct(c.largestPositionPct)} of the book`
+        : "nothing held",
+    },
+    {
+      // Not a numbered requirement: the brief asks only that no single stock
+      // exceeds 10%. The sector cap is Karthik's own, which is why it is
+      // labelled for the mandate rather than for the brief -- and why it is
+      // shown at all, since a rule the client added is a rule the client will
+      // look for.
+      rule: "Cap", claim: `No single sector above ${pct(c.sectorCapPct, 0)} of the portfolio`,
+      ok: c.largestSectorPct <= c.sectorCapPct + 1e-9,
+      detail: S.counts.openPositions
+        ? `most concentrated sector is ${pct(c.largestSectorPct)} of the book`
         : "nothing held",
     },
     {

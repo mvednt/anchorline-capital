@@ -11,3 +11,10 @@ node_modules/
 *.log
 .pytest_cache/
 .vercel/
+
+# Build artefacts that Next.js and tsc regenerate. tsconfig.tsbuildinfo was
+# tracked by accident and changes on every build; AGENTS.md is written by
+# `next dev` on each run and is the tool talking to its own agents, not
+# anything this project asserts.
+web/tsconfig.tsbuildinfo
+web/AGENTS.md

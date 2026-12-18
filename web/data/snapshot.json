@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T05:35:53+00:00",
+  "generatedAt": "2026-12-18T16:33:47+00:00",
   "paperOnly": true,
   "account": {
     "broker": "Alpaca paper",
@@ -19,12 +19,12 @@
     "cycles": 2,
     "quietDays": 1,
     "newsItems": 741,
-    "emailsIn": 2,
+    "emailsIn": 3,
     "reportsSent": 1
   },
   "compliance": {
     "largestPositionPct": 0.0,
-    "positionCapPct": 0.1,
+    "positionCapPct": 0.05,
     "maxHoldingDays": 3,
     "overdue": [],
     "cashPct": 1.0,
@@ -59,9 +59,10 @@
     "consideredCycle": "2026-12-17"
   },
   "mandate": {
-    "version": 1,
-    "origin": "default",
+    "version": 2,
+    "origin": "email",
     "policy": {
+      "_version": 1,
       "use_margin": false,
       "stop_loss_pct": 0.04,
       "banned_sectors": [],
@@ -72,7 +73,7 @@
       "take_profit_pct": 0.06,
       "conviction_floor": 0.62,
       "max_holding_days": 3,
-      "max_position_pct": 0.1,
+      "max_position_pct": 0.05,
       "max_concurrent_positions": 8,
       "max_new_positions_per_day": 4
     },
@@ -83,6 +84,19 @@
         "changed": {},
         "rationale": "Opening conditions as set out in the pilot brief: positions opened only on a specific news event, sold within three trading days, no single stock above 10% of the portfolio, and the account never out of cash.",
         "at": "2026-12-17T11:55:10.438977+00:00"
+      },
+      {
+        "version": 2,
+        "origin": "email",
+        "changed": {
+          "max_position_pct": {
+            "to": 0.05,
+            "from": 0.1,
+            "note": ""
+          }
+        },
+        "rationale": "Email from squad_1@pg27.mesaschool.co received 2026-12-18 07:06 UTC-05:00: Lower the maximum single-stock position limit from 10% to 5% effective the US trading session of Monday 21 December 2026 for both new and existing holdings, confirm receipt, and continue sending the evening report.",
+        "at": "2026-12-18T16:33:32.083518+00:00"
       }
     ]
   },
@@ -874,8 +888,8 @@
     }
   ],
   "costs": {
-    "today": 0,
-    "total": 0.0864,
+    "today": 0.018,
+    "total": 0.10439999999999999,
     "byDay": [
       {
         "day": "2026-12-16",
@@ -888,6 +902,12 @@
         "amount": 0.0297,
         "inputTokens": 13527,
         "outputTokens": 4148
+      },
+      {
+        "day": "2026-12-18",
+        "amount": 0.018,
+        "inputTokens": 1401,
+        "outputTokens": 2118
       }
     ]
   },

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T16:47:03+00:00",
+  "generatedAt": "2026-12-21T20:13:41+00:00",
   "paperOnly": true,
   "account": {
     "broker": "Alpaca paper",
@@ -15,12 +15,12 @@
     "openPositions": 0,
     "completedTrades": 1,
     "targetTrades": 20,
-    "decisions": 36,
-    "cycles": 3,
+    "decisions": 48,
+    "cycles": 4,
     "quietDays": 2,
-    "newsItems": 1129,
+    "newsItems": 1465,
     "emailsIn": 3,
-    "reportsSent": 2
+    "reportsSent": 3
   },
   "compliance": {
     "largestPositionPct": 0.0,
@@ -36,15 +36,11 @@
     "largestSectorPct": 0.0,
     "consideredMix": [
       {
-        "sector": "health care",
-        "count": 3
-      },
-      {
-        "sector": "technology",
-        "count": 3
-      },
-      {
         "sector": "financials",
+        "count": 6
+      },
+      {
+        "sector": "health care",
         "count": 2
       },
       {
@@ -52,19 +48,19 @@
         "count": 1
       },
       {
-        "sector": "consumer discretionary",
-        "count": 1
-      },
-      {
-        "sector": "energy",
+        "sector": "consumer staples",
         "count": 1
       },
       {
         "sector": "industrials",
         "count": 1
+      },
+      {
+        "sector": "materials",
+        "count": 1
       }
     ],
-    "consideredCycle": "2026-12-18"
+    "consideredCycle": "2026-12-21"
   },
   "mandate": {
     "version": 2,
@@ -127,6 +123,150 @@
     }
   ],
   "decisions": [
+    {
+      "date": "2026-12-21",
+      "symbol": "AUTL",
+      "sector": "health care",
+      "accepted": true,
+      "conviction": 0.7,
+      "rejection": null,
+      "rationale": "Autolus guided unaudited full-year 2026 AUCATZYL net product revenue to approximately $160 million, beating its own previously raised guidance and signaling stronger commercial uptake.\nSubject check: Autolus Therapeutics is pre-announcing anticipated full-year 2026 net product revenue for its drug AUCATZYL.\nKey risk: The release does not state the prior guidance figure or consensus expectations, so the beat could be small or already reflected in the share price.\nNews: \"Autolus Therapeutics Announces Anticipated Full-Year 2026 Net Product Revenue for AUCATZYL\" \u2014 https://www.globenewswire.com/news-release/2026/12/21/3425156/0/en/autolus-therapeutics-reports-anticipated-full-year-2026-aucatzyl-revenue.html\nSized at 5350 shares (~$5,008, 5.0% of the book).",
+      "headline": "Autolus Therapeutics Announces Anticipated Full-Year 2026 Net Product Revenue for AUCATZYL",
+      "url": "https://www.globenewswire.com/news-release/2026/12/21/3425156/0/en/autolus-therapeutics-reports-anticipated-full-year-2026-aucatzyl-revenue.html",
+      "source": "GlobeNewswire"
+    },
+    {
+      "date": "2026-12-21",
+      "symbol": "KNOP",
+      "sector": "industrials",
+      "accepted": true,
+      "conviction": 0.65,
+      "rejection": null,
+      "rationale": "An unsolicited $12.50 per unit cash offer from its sponsor Knutsen NYK puts the partnership in play and creates near-term upward pressure toward deal value or a higher negotiated price. Because the proposal is non-binding and no premium percentage is provided in the release, conviction stays below the threshold for an agreed merger.\nSubject check: KNOT Offshore Partners is the target of an all-cash buyout proposal from its sponsor.\nKey risk: The proposal is non-binding and could be rejected by the conflicts committee or withdrawn, causing the units to drop back to pre-offer levels.\nNews: \"KNOT Offshore Partners Receives Unsolicited Buyout Proposal from Knutsen NYK\" \u2014 https://www.businesswire.com/newsroom/industry/energy/oil-gas\nSized at 421 shares (~$5,001, 5.0% of the book).",
+      "headline": "KNOT Offshore Partners Receives Unsolicited Buyout Proposal from Knutsen NYK",
+      "url": "https://www.businesswire.com/newsroom/industry/energy/oil-gas",
+      "source": "Business Wire"
+    },
+    {
+      "date": "2026-12-21",
+      "symbol": "PRCH",
+      "sector": "financials",
+      "accepted": false,
+      "conviction": 0.55,
+      "rejection": "conviction below the mandate floor",
+      "rationale": "Approval from the Texas Department of Insurance removes a key regulatory hurdle for the Porch Insurance Reciprocal Exchange to acquire Allied Trust Insurance Company. Clearing state insurance approval de-risks deal completion, though the lack of disclosed financial terms limits immediate conviction.\nSubject check: Porch Group announced it received Texas regulatory approval for its reciprocal exchange to acquire Allied Trust Insurance.\nKey risk: Deal approval was already expected by the market and the announcement omits financial figures needed to verify near-term earnings accretion.\nNews: \"Porch Group Announces Regulatory Approval for Allied Trust Acquisition\" \u2014 https://www.businesswire.com/newsroom/subject/merger-acquisition",
+      "headline": "Porch Group Announces Regulatory Approval for Allied Trust Acquisition",
+      "url": "https://www.businesswire.com/newsroom/subject/merger-acquisition",
+      "source": "Business Wire"
+    },
+    {
+      "date": "2026-12-21",
+      "symbol": "MO",
+      "sector": "consumer staples",
+      "accepted": false,
+      "conviction": 0.35,
+      "rejection": "news is not bullish for this symbol",
+      "rationale": "Imperial Brands unanimously rejected a fourth non-binding offer of 38.50 pounds per share from Altria and Japan Tobacco, leaving Altria's capital allocation path unresolved. The market reaction is ambiguous because investors may welcome discipline if Altria walks away or worry it will return with a higher, dilutive bid.\nSubject check: Altria Group is a co-bidder whose fourth acquisition offer for Imperial Brands was rejected.\nKey risk: Altria submits an even higher fifth bid that strains its balance sheet or signals overpaying for growth.\nNews: \"Imperial Brands Rejects Latest Acquisition Proposal from Altria and Japan Tobacco\" \u2014 https://www.investegate.co.uk/announcement/rns/imperial-brands--imb/statement-re-possible-offer/9937074",
+      "headline": "Imperial Brands Rejects Latest Acquisition Proposal from Altria and Japan Tobacco",
+      "url": "https://www.investegate.co.uk/announcement/rns/imperial-brands--imb/statement-re-possible-offer/9937074",
+      "source": "Investegate"
+    },
+    {
+      "date": "2026-12-21",
+      "symbol": "BBIO",
+      "sector": "health care",
+      "accepted": false,
+      "conviction": 0.3,
+      "rejection": "news is not bullish for this symbol",
+      "rationale": "BridgeBio is paying $25 million to buy back a royalty interest in acoramidis, which reduces future royalty obligations but provides no disclosed royalty rate or cash-flow savings figures to gauge accretion.\nSubject check: BridgeBio Pharma is acquiring a royalty interest in its own commercial product acoramidis.\nKey risk: The $25 million outlay could represent fair or expensive value for the royalty stream, leaving the stock unaffected or slightly lower.\nNews: \"BridgeBio Pharma Acquires Royalty Interest in Acoramidis for $25 Million\" \u2014 https://www.globenewswire.com/news-release/2026/12/21/3425115/0/en/bridgebio-acquires-long-term-interest-in-uncapped-worldwide-acoramidis-royalty.html",
+      "headline": "BridgeBio Pharma Acquires Royalty Interest in Acoramidis for $25 Million",
+      "url": "https://www.globenewswire.com/news-release/2026/12/21/3425115/0/en/bridgebio-acquires-long-term-interest-in-uncapped-worldwide-acoramidis-royalty.html",
+      "source": "GlobeNewswire"
+    },
+    {
+      "date": "2026-12-21",
+      "symbol": "FIGR",
+      "sector": "financials",
+      "accepted": false,
+      "conviction": 0.25,
+      "rejection": "news is not bullish for this symbol",
+      "rationale": "Reaffirming existing Q4 guidance removes immediate downside surprise but adds no new upside catalyst, while a CFO transition introduces routine execution uncertainty. Investors typically wait for actual results or strategic updates from the incoming executive before repricing the shares.\nSubject check: Figure Technology Solutions is appointing a new CFO and reaffirming its Q4 2026 guidance.\nKey risk: Market participants may view an unexpected CFO departure or transition negatively if the reason is not seen as positive.\nNews: \"Figure Technology Solutions, Inc. Announces CFO Transition and Reaffirms Q4 2026 Guidance\" \u2014 https://www.globenewswire.com/news-release/2026/12/21/3425139/0/en/figure-technology-solutions-appoints-evangelos-perros-as-chief-financial-officer.html",
+      "headline": "Figure Technology Solutions, Inc. Announces CFO Transition and Reaffirms Q4 2026 Guidance",
+      "url": "https://www.globenewswire.com/news-release/2026/12/21/3425139/0/en/figure-technology-solutions-appoints-evangelos-perros-as-chief-financial-officer.html",
+      "source": "GlobeNewswire"
+    },
+    {
+      "date": "2026-12-21",
+      "symbol": "COF",
+      "sector": "financials",
+      "accepted": false,
+      "conviction": 0.25,
+      "rejection": "news is not bullish for this symbol",
+      "rationale": "Capital One agreed to buy Cars.com for $993 million in cash, a relatively small deal versus its balance sheet with no disclosed valuation multiples or earnings accretion estimates to support near-term upside.\nSubject check: Capital One is the acquirer in an all-cash agreement to buy Cars.com.\nKey risk: Investors may view a non-bank marketplace acquisition as a distraction or an inefficient use of capital rather than returning cash to shareholders.\nNews: \"Capital One to Acquire Cars.com\" \u2014 https://www.businesswire.com/newsroom/subject/merger-acquisition",
+      "headline": "Capital One to Acquire Cars.com",
+      "url": "https://www.businesswire.com/newsroom/subject/merger-acquisition",
+      "source": "Business Wire"
+    },
+    {
+      "date": "2026-12-21",
+      "symbol": "RIO",
+      "sector": "materials",
+      "accepted": false,
+      "conviction": 0.2,
+      "rejection": "news is not bullish for this symbol",
+      "rationale": "Increasing a minority stake in a copper developer by $228 million expands Rio Tinto's copper exposure but is far too small relative to Rio Tinto's overall scale to drive a 1-to-3-day move in its shares. The transaction is primarily a valuation event for McEwen Copper rather than a near-term earnings catalyst for Rio Tinto.\nSubject check: Rio Tinto is the buyer spending $228 million to increase its equity stake in McEwen Copper to 35.4%.\nKey risk: Commodity price swings in copper and iron ore will completely dominate Rio Tinto's short-term share performance regardless of this minor investment.\nNews: \"Rio Tinto Increases Stake in McEwen Copper\" \u2014 https://www.globenewswire.com/news-release/2026/12/21/3425216/37420/en/mcewen-copper-rio-tinto-increases-interest-to-35-4.html",
+      "headline": "Rio Tinto Increases Stake in McEwen Copper",
+      "url": "https://www.globenewswire.com/news-release/2026/12/21/3425216/37420/en/mcewen-copper-rio-tinto-increases-interest-to-35-4.html",
+      "source": "GlobeNewswire"
+    },
+    {
+      "date": "2026-12-21",
+      "symbol": "CORZ",
+      "sector": "financials",
+      "accepted": false,
+      "conviction": 0.15,
+      "rejection": "news is not bullish for this symbol",
+      "rationale": "This is a routine legal notice of a proposed settlement from 2022 litigation with no financial terms or payout impact disclosed. Without unexpected financial relief or liability figures, it provides no reason for the stock to move up over the next one to three days.\nSubject check: Core Scientific is the issuer whose 2022 securities are covered by the proposed class action settlement.\nKey risk: Any undisclosed settlement cost or ongoing legal overhang could weigh on sentiment rather than help it.\nNews: \"Announcement of Proposed Class Action Settlement for Core Scientific, Inc. Securities\" \u2014 https://www.globenewswire.com/news-release/2026/12/21/3425092/673/en/the-rosen-law-firm-p-a-announces-proposed-class-action-settlement-on-behalf-of-purchasers-of-publicly-traded-securities-of-core-scientific-inc-or-power-digital-infrastructure-acqui.html",
+      "headline": "Announcement of Proposed Class Action Settlement for Core Scientific, Inc. Securities",
+      "url": "https://www.globenewswire.com/news-release/2026/12/21/3425092/673/en/the-rosen-law-firm-p-a-announces-proposed-class-action-settlement-on-behalf-of-purchasers-of-publicly-traded-securities-of-core-scientific-inc-or-power-digital-infrastructure-acqui.html",
+      "source": "GlobeNewswire"
+    },
+    {
+      "date": "2026-12-21",
+      "symbol": "BX",
+      "sector": "financials",
+      "accepted": false,
+      "conviction": 0.1,
+      "rejection": "news is not about this company",
+      "rationale": "The 5 billion dollar data center portfolio acquisition was finalized by Blackstone Digital Infrastructure Trust, an externally managed entity rather than Blackstone itself. Routine deployment by an affiliated fund does not directly alter Blackstone's near-term corporate valuation.\nSubject check: Blackstone is only the external manager affiliate of the acquiring entity, Blackstone Digital Infrastructure Trust.\nKey risk: Parent shares fail to react because fund-level asset acquisitions are ordinary course and already expected in fee-earning assets.\nNews: \"Blackstone Digital Infrastructure Trust Completes $5 Billion Acquisition of Data Center Portfolio\" \u2014 https://www.businesswire.com/newsroom/subject/merger-acquisition",
+      "headline": "Blackstone Digital Infrastructure Trust Completes $5 Billion Acquisition of Data Center Portfolio",
+      "url": "https://www.businesswire.com/newsroom/subject/merger-acquisition",
+      "source": "Business Wire"
+    },
+    {
+      "date": "2026-12-21",
+      "symbol": "APO",
+      "sector": "financials",
+      "accepted": false,
+      "conviction": 0.1,
+      "rejection": "news is not about this company",
+      "rationale": "A plaintiff law firm is investigating potential conflicts involving Apollo's role as a financier in Thrive Holdings' proposed acquisition of ADT. Apollo is acting as a lender on another company's transaction, and boilerplate pre-vote law firm notices rarely affect a financier's share price.\nSubject check: Apollo Global Management is named only as a financier on ADT's proposed sale in a shareholder law firm inquiry.\nKey risk: The inquiry escalates into formal litigation against Apollo that delays financing fees or creates reputational headwinds.\nNews: \"Law Firm Investigates Apollo Global Management's Role in ADT Inc. Acquisition\" \u2014 https://www.globenewswire.com/news-release/2026/12/21/3425297/0/en/adt-update-julie-holleman-investigates-proposed-15-3-billion-sale-ahead-of-upcoming-stockholder-vote.html",
+      "headline": "Law Firm Investigates Apollo Global Management's Role in ADT Inc. Acquisition",
+      "url": "https://www.globenewswire.com/news-release/2026/12/21/3425297/0/en/adt-update-julie-holleman-investigates-proposed-15-3-billion-sale-ahead-of-upcoming-stockholder-vote.html",
+      "source": "GlobeNewswire"
+    },
+    {
+      "date": "2026-12-21",
+      "symbol": "EBF",
+      "sector": "communication services",
+      "accepted": false,
+      "conviction": 0.05,
+      "rejection": "news is not bullish for this symbol",
+      "rationale": "The filing metadata confirms Ennis reported results of operations, but no revenue, earnings figures, or event details are present in the text to assess whether performance beat or missed expectations.\nSubject check: Ennis, Inc. is the registrant filing an SEC Form 8-K covering financial results and other events.\nKey risk: Acting on an unread 8-K filing exposes the position to an immediate drop if the underlying financial results disappoint.\nNews: \"ENNIS, INC.: 8-K -- Results of Operations and Financial Condition; Other Events; Financial Statements and Exhibits\" \u2014 https://www.sec.gov/Archives/edgar/data/33002/000119312526504523/0001193125-26-504523-index.htm",
+      "headline": "ENNIS, INC.: 8-K -- Results of Operations and Financial Condition; Other Events; Financial Statements and Exhibits",
+      "url": "https://www.sec.gov/Archives/edgar/data/33002/000119312526504523/0001193125-26-504523-index.htm",
+      "source": "SEC EDGAR"
+    },
     {
       "date": "2026-12-18",
       "symbol": "BRTX",
@@ -357,18 +497,6 @@
     },
     {
       "date": "2026-12-17",
-      "symbol": "CSAI",
-      "sector": "technology",
-      "accepted": false,
-      "conviction": 0.25,
-      "rejection": "news is not bullish for this symbol",
-      "rationale": "A cloud security provider abruptly pivoting into helium exploration carries extreme promotional risk and heavy unregistered share dilution.\nSubject check: Cloudastructure agreed to acquire Paramount Helium via unregistered equity issuances.\nKey risk: Microcap speculative retail momentum could briefly push shares higher on promotional marketing.\nNews: \"Cloudastructure, Inc. Announces Agreement to Acquire Paramount Helium, LLC\" \u2014 https://www.globenewswire.com/news-release/2026/12/16/3422826/0/en/cloudastructure-to-acquire-independently-evaluated-helium-portfolio-to-supply-critical-technology-end-markets-including-semiconductor-manufacturing-ai-space-and-medical-technologie.html",
-      "headline": "Cloudastructure, Inc. Announces Agreement to Acquire Paramount Helium, LLC",
-      "url": "https://www.globenewswire.com/news-release/2026/12/16/3422826/0/en/cloudastructure-to-acquire-independently-evaluated-helium-portfolio-to-supply-critical-technology-end-markets-including-semiconductor-manufacturing-ai-space-and-medical-technologie.html",
-      "source": "GlobeNewswire"
-    },
-    {
-      "date": "2026-12-17",
       "symbol": "PANW",
       "sector": "technology",
       "accepted": false,
@@ -378,6 +506,18 @@
       "headline": "Palo Alto Networks Announces Intent to Acquire Clutch Security",
       "url": "https://www.prnewswire.com/news-releases/palo-alto-networks-to-acquire-clutch-security-to-discover-and-secure-all-ai-agent-identities-across-the-enterprise-302970246.html",
       "source": "PR Newswire"
+    },
+    {
+      "date": "2026-12-17",
+      "symbol": "CSAI",
+      "sector": "technology",
+      "accepted": false,
+      "conviction": 0.25,
+      "rejection": "news is not bullish for this symbol",
+      "rationale": "A cloud security provider abruptly pivoting into helium exploration carries extreme promotional risk and heavy unregistered share dilution.\nSubject check: Cloudastructure agreed to acquire Paramount Helium via unregistered equity issuances.\nKey risk: Microcap speculative retail momentum could briefly push shares higher on promotional marketing.\nNews: \"Cloudastructure, Inc. Announces Agreement to Acquire Paramount Helium, LLC\" \u2014 https://www.globenewswire.com/news-release/2026/12/16/3422826/0/en/cloudastructure-to-acquire-independently-evaluated-helium-portfolio-to-supply-critical-technology-end-markets-including-semiconductor-manufacturing-ai-space-and-medical-technologie.html",
+      "headline": "Cloudastructure, Inc. Announces Agreement to Acquire Paramount Helium, LLC",
+      "url": "https://www.globenewswire.com/news-release/2026/12/16/3422826/0/en/cloudastructure-to-acquire-independently-evaluated-helium-portfolio-to-supply-critical-technology-end-markets-including-semiconductor-manufacturing-ai-space-and-medical-technologie.html",
+      "source": "GlobeNewswire"
     },
     {
       "date": "2026-12-17",
@@ -393,18 +533,6 @@
     },
     {
       "date": "2026-12-17",
-      "symbol": "IA",
-      "sector": "technology",
-      "accepted": false,
-      "conviction": 0.1,
-      "rejection": "news is not bullish for this symbol",
-      "rationale": "The filing is a bare Item 2.02 notification with no operational figures, revenue, or earnings data provided to assess direction.\nSubject check: Innovative Solutions & Support filed an 8-K reporting operational results.\nKey risk: Financial results contained in the underlying exhibit could be sharply negative or positive.\nNews: \"INNOVATIVE SOLUTIONS & SUPPORT INC: 8-K -- Results of Operations and Financial Condition; Financial Statements and Exhibits\" \u2014 https://www.sec.gov/Archives/edgar/data/836690/000110465926138117/0001104659-26-138117-index.htm",
-      "headline": "INNOVATIVE SOLUTIONS & SUPPORT INC: 8-K -- Results of Operations and Financial Condition; Financial Statements and Exhibits",
-      "url": "https://www.sec.gov/Archives/edgar/data/836690/000110465926138117/0001104659-26-138117-index.htm",
-      "source": "SEC EDGAR"
-    },
-    {
-      "date": "2026-12-17",
       "symbol": "IRDM",
       "sector": "communication services",
       "accepted": false,
@@ -413,6 +541,18 @@
       "rationale": "The acquisition of Iridium by Rocket Lab has closed and the company is being delisted, eliminating public upside for common shares.\nSubject check: Iridium Communications has been acquired by Rocket Lab and its common stock is being delisted.\nKey risk: Trading has ceased or shares will convert into cash or acquirer equity under fixed merger terms.\nNews: \"Iridium Communications Inc.: 8-K -- Completion of Acquisition or Disposition of Assets; Notice of Delisting or Failure to Satisfy a Continued Listing Rule or Standard; Transfer of Listing; Material Modifications to Rights of Security Holders; Changes in Control of Registrant; Departure of Directors or Certain Officers; Election of Directors; Appointment of Certain Officers: Compensatory Arrangements of Certain Officers; Amendments to Articles of Incorporation or Bylaws; Change in Fiscal Year; Other Events; Financial Statements and Exhibits\" \u2014 https://www.sec.gov/Archives/edgar/data/1418819/000095010326019386/0000950103-26-019386-index.htm",
       "headline": "Iridium Communications Inc.: 8-K -- Completion of Acquisition or Disposition of Assets; Notice of Delisting or Failure to Satisfy a Continued Listing Rule or Standard; Transfer of Listing; Material Modifications to Rights of Security Holders; Changes in Control of Registrant; Departure of Directors or Certain Officers; Election of Directors; Appointment of Certain Officers: Compensatory Arrangements of Certain Officers; Amendments to Articles of Incorporation or Bylaws; Change in Fiscal Year; Other Events; Financial Statements and Exhibits",
       "url": "https://www.sec.gov/Archives/edgar/data/1418819/000095010326019386/0000950103-26-019386-index.htm",
+      "source": "SEC EDGAR"
+    },
+    {
+      "date": "2026-12-17",
+      "symbol": "IA",
+      "sector": "technology",
+      "accepted": false,
+      "conviction": 0.1,
+      "rejection": "news is not bullish for this symbol",
+      "rationale": "The filing is a bare Item 2.02 notification with no operational figures, revenue, or earnings data provided to assess direction.\nSubject check: Innovative Solutions & Support filed an 8-K reporting operational results.\nKey risk: Financial results contained in the underlying exhibit could be sharply negative or positive.\nNews: \"INNOVATIVE SOLUTIONS & SUPPORT INC: 8-K -- Results of Operations and Financial Condition; Financial Statements and Exhibits\" \u2014 https://www.sec.gov/Archives/edgar/data/836690/000110465926138117/0001104659-26-138117-index.htm",
+      "headline": "INNOVATIVE SOLUTIONS & SUPPORT INC: 8-K -- Results of Operations and Financial Condition; Financial Statements and Exhibits",
+      "url": "https://www.sec.gov/Archives/edgar/data/836690/000110465926138117/0001104659-26-138117-index.htm",
       "source": "SEC EDGAR"
     },
     {
@@ -1040,8 +1180,8 @@
     }
   ],
   "costs": {
-    "today": 0.0682,
-    "total": 0.1546,
+    "today": 0.0602,
+    "total": 0.2148,
     "byDay": [
       {
         "day": "2026-12-16",
@@ -1060,6 +1200,12 @@
         "amount": 0.0682,
         "inputTokens": 8864,
         "outputTokens": 7314
+      },
+      {
+        "day": "2026-12-21",
+        "amount": 0.0602,
+        "inputTokens": 7263,
+        "outputTokens": 6570
       }
     ]
   },

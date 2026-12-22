@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T20:13:41+00:00",
+  "generatedAt": "2026-12-22T17:58:35+00:00",
   "paperOnly": true,
   "account": {
     "broker": "Alpaca paper",
@@ -15,12 +15,12 @@
     "openPositions": 0,
     "completedTrades": 1,
     "targetTrades": 20,
-    "decisions": 48,
-    "cycles": 4,
+    "decisions": 60,
+    "cycles": 5,
     "quietDays": 2,
-    "newsItems": 1465,
+    "newsItems": 1779,
     "emailsIn": 3,
-    "reportsSent": 3
+    "reportsSent": 4
   },
   "compliance": {
     "largestPositionPct": 0.0,
@@ -37,10 +37,10 @@
     "consideredMix": [
       {
         "sector": "financials",
-        "count": 6
+        "count": 5
       },
       {
-        "sector": "health care",
+        "sector": "industrials",
         "count": 2
       },
       {
@@ -52,15 +52,19 @@
         "count": 1
       },
       {
-        "sector": "industrials",
+        "sector": "materials",
         "count": 1
       },
       {
-        "sector": "materials",
+        "sector": "technology",
+        "count": 1
+      },
+      {
+        "sector": "unclassified",
         "count": 1
       }
     ],
-    "consideredCycle": "2026-12-21"
+    "consideredCycle": "2026-12-22"
   },
   "mandate": {
     "version": 2,
@@ -124,6 +128,150 @@
   ],
   "decisions": [
     {
+      "date": "2026-12-22",
+      "symbol": "KNOP",
+      "sector": "industrials",
+      "accepted": true,
+      "conviction": 0.65,
+      "rejection": null,
+      "rationale": "Sponsor Knutsen NYK submitted an unsolicited, non-binding $12.50 per unit cash offer for all publicly held common units. Cash buyout proposals from a controlling sponsor typically pull the trading price toward the offer level, though missing pre-offer price context and prior-day publication reduce certainty.\nSubject check: KNOT Offshore Partners is the target of an unsolicited all-cash buyout proposal from its sponsor.\nKey risk: The proposal is non-binding and could be withdrawn, rejected by the conflicts committee, or already priced in since the release date.\nNews: \"KNOT Offshore Partners Receives Unsolicited Buyout Proposal from Knutsen NYK\" \u2014 https://www.businesswire.com/newsroom/industry/energy/oil-gas\nSized at 426 shares (~$5,003, 5.0% of the book).",
+      "headline": "KNOT Offshore Partners Receives Unsolicited Buyout Proposal from Knutsen NYK",
+      "url": "https://www.businesswire.com/newsroom/industry/energy/oil-gas",
+      "source": "Business Wire"
+    },
+    {
+      "date": "2026-12-22",
+      "symbol": "CCAQW",
+      "sector": "financials",
+      "accepted": false,
+      "conviction": 0.55,
+      "rejection": "news is not bullish for this symbol",
+      "rationale": "Receiving a notice of delisting or failure to meet continued listing standards signals exchange compliance trouble and potential loss of liquidity. Even without full filing details, listing deficiency notices typically pressure SPAC securities downward.\nSubject check: Collective Acquisition Corp. filed Form 8-K Item 3.01 regarding a notice of delisting or listing non-compliance.\nKey risk: The filing reflects a voluntary listing transfer rather than an involuntary delisting threat, causing a neutral or positive market reaction.\nNews: \"COLLECTIVE ACQUISITION CORP.: 8-K -- Notice of Delisting or Failure to Satisfy a Continued Listing Rule or Standard; Transfer of Listing\" \u2014 https://www.sec.gov/Archives/edgar/data/2041047/000121390026131716/0001213900-26-131716-index.htm",
+      "headline": "COLLECTIVE ACQUISITION CORP.: 8-K -- Notice of Delisting or Failure to Satisfy a Continued Listing Rule or Standard; Transfer of Listing",
+      "url": "https://www.sec.gov/Archives/edgar/data/2041047/000121390026131716/0001213900-26-131716-index.htm",
+      "source": "SEC EDGAR"
+    },
+    {
+      "date": "2026-12-22",
+      "symbol": "AIR",
+      "sector": "industrials",
+      "accepted": false,
+      "conviction": 0.35,
+      "rejection": "news is not bullish for this symbol",
+      "rationale": "AAR CORP. closed its acquisition of a controlling stake in MRO Holdings citing $75 million in expected cost synergies, alongside an 8-K disclosing unregistered equity sales. Without the purchase price, target earnings, or equity dilution figures, the net valuation impact over one to three days is unclear.\nSubject check: AAR CORP. is the acquirer finalizing its purchase of a controlling interest in MRO Holdings.\nKey risk: Deal terms and equity issuance size could prove dilutive or the acquisition may already be priced in.\nNews: \"AAR CORP. Completes Acquisition of Controlling Interest in MRO Holdings\" \u2014 https://www.prnewswire.com/news-releases/automotive-transportation-latest-news/airlines-aviation-list/",
+      "headline": "AAR CORP. Completes Acquisition of Controlling Interest in MRO Holdings",
+      "url": "https://www.prnewswire.com/news-releases/automotive-transportation-latest-news/airlines-aviation-list/",
+      "source": "PR Newswire"
+    },
+    {
+      "date": "2026-12-22",
+      "symbol": "CB",
+      "sector": "financials",
+      "accepted": false,
+      "conviction": 0.3,
+      "rejection": "news is not bullish for this symbol",
+      "rationale": "Chubb agreed to buy Central American insurer ASSA Seguros for $1.2 billion in cash, expanding its regional footprint. Because no earnings accretion or valuation multiples are disclosed and bolt-on cash acquisitions rarely lift a mega-cap acquirer's stock immediately, near-term price direction is unclear.\nSubject check: Chubb Limited is the acquirer buying Grupo ASSA's insurance business for approximately $1.2 billion in cash.\nKey risk: Investors view the $1.2 billion cash outlay as overpriced or dilutive to near-term capital returns.\nNews: \"Chubb to Acquire Grupo ASSA's Insurance Business for $1.2 Billion\" \u2014 https://www.prnewswire.com/news-releases/chubb-to-acquire-assa-seguros-grupo-assas-insurance-business-and-the-1-privately-held-insurer-in-central-america-for-1-2-billion-302973666.html",
+      "headline": "Chubb to Acquire Grupo ASSA's Insurance Business for $1.2 Billion",
+      "url": "https://www.prnewswire.com/news-releases/chubb-to-acquire-assa-seguros-grupo-assas-insurance-business-and-the-1-privately-held-insurer-in-central-america-for-1-2-billion-302973666.html",
+      "source": "PR Newswire"
+    },
+    {
+      "date": "2026-12-22",
+      "symbol": "VSNT",
+      "sector": "communication services",
+      "accepted": false,
+      "conviction": 0.3,
+      "rejection": "news is not bullish for this symbol",
+      "rationale": "AI Media Investments agreed to acquire all of Versant Media Group's Class B shares, signaling a significant ownership shift. Because no purchase price, premium, or operational impact is disclosed, the near-term directional effect on publicly traded shares is unclear.\nSubject check: Versant Media Group is the company whose issued and outstanding Class B shares are being acquired.\nKey risk: The private Class B block transaction may occur at a discount or reflect an exiting holder without benefiting common shareholders.\nNews: \"AI Media Investments to Acquire Significant Stake in Versant Media Group, Inc.\" \u2014 https://www.prnewswire.com/news-releases/access-industries-affiliate-to-buy-brccs-versant-stake-302973614.html",
+      "headline": "AI Media Investments to Acquire Significant Stake in Versant Media Group, Inc.",
+      "url": "https://www.prnewswire.com/news-releases/access-industries-affiliate-to-buy-brccs-versant-stake-302973614.html",
+      "source": "PR Newswire"
+    },
+    {
+      "date": "2026-12-22",
+      "symbol": "NTWO",
+      "sector": "technology",
+      "accepted": false,
+      "conviction": 0.3,
+      "rejection": "news is not bullish for this symbol",
+      "rationale": "SEC effectiveness of the Form S-4 registration statement is a routine procedural milestone advancing NTWO's proposed merger with FORT Robotics toward a shareholder vote. No financial terms or valuation catalysts are provided to drive near-term buying.\nSubject check: Newbury Street II Acquisition Corp is the SPAC whose Form S-4 for the FORT Robotics merger was declared effective.\nKey risk: High SPAC shareholder redemptions or post-merger selling pressure around closing.\nNews: \"Newbury Street II Acquisition Corp and FORT Robotics Announce Effectiveness of Form S-4 Registration Statement\" \u2014 https://www.globenewswire.com/news-release/2026/12/22/3425889/0/en/fort-robotics-and-newbury-street-ii-acquisition-corp-announce-effectiveness-of-form-s-4-registration-statement-in-connection-with-proposed-business-combination.html",
+      "headline": "Newbury Street II Acquisition Corp and FORT Robotics Announce Effectiveness of Form S-4 Registration Statement",
+      "url": "https://www.globenewswire.com/news-release/2026/12/22/3425889/0/en/fort-robotics-and-newbury-street-ii-acquisition-corp-announce-effectiveness-of-form-s-4-registration-statement-in-connection-with-proposed-business-combination.html",
+      "source": "GlobeNewswire"
+    },
+    {
+      "date": "2026-12-22",
+      "symbol": "RIO",
+      "sector": "materials",
+      "accepted": false,
+      "conviction": 0.25,
+      "rejection": "news is not bullish for this symbol",
+      "rationale": "Rio Tinto spent $228 million to lift its stake in McEwen Copper to 35.4%, which is too small relative to Rio Tinto's scale to move its share price in the short term. The release is also roughly a day old and already absorbed by the market.\nSubject check: Rio Tinto is the buyer paying $228 million to increase its minority stake in McEwen Copper.\nKey risk: Copper price fluctuations or overpaying for an early-stage copper development stake.\nNews: \"Rio Tinto Increases Stake in McEwen Copper\" \u2014 https://www.globenewswire.com/news-release/2026/12/21/3425216/37420/en/mcewen-copper-rio-tinto-increases-interest-to-35-4.html",
+      "headline": "Rio Tinto Increases Stake in McEwen Copper",
+      "url": "https://www.globenewswire.com/news-release/2026/12/21/3425216/37420/en/mcewen-copper-rio-tinto-increases-interest-to-35-4.html",
+      "source": "GlobeNewswire"
+    },
+    {
+      "date": "2026-12-22",
+      "symbol": "OTLY",
+      "sector": "consumer staples",
+      "accepted": false,
+      "conviction": 0.25,
+      "rejection": "news is not bullish for this symbol",
+      "rationale": "Oatly agreed to divest its Greater China business following a strategic review, but no deal price or financial terms are disclosed. With Verlinvest also extending its existing tender offer for Oatly shares to January 2027, upside over the next one to three days is unclear.\nSubject check: Oatly Group AB is selling its Greater China business and licensing its brand and IP to a local consortium.\nKey risk: Deal proceeds disappoint expectations or regulatory approvals for the broader Verlinvest tender offer face delays.\nNews: \"Oatly Announces Sale of Greater China Business to Local Consortium\" \u2014 https://www.globenewswire.com/news-release/2026/12/22/3425798/0/en/oatly-concludes-strategic-review-with-agreement-to-sell-greater-china-business-and-license-brand-and-ip.html",
+      "headline": "Oatly Announces Sale of Greater China Business to Local Consortium",
+      "url": "https://www.globenewswire.com/news-release/2026/12/22/3425798/0/en/oatly-concludes-strategic-review-with-agreement-to-sell-greater-china-business-and-license-brand-and-ip.html",
+      "source": "GlobeNewswire"
+    },
+    {
+      "date": "2026-12-22",
+      "symbol": "FIGR",
+      "sector": "financials",
+      "accepted": false,
+      "conviction": 0.25,
+      "rejection": "news is not bullish for this symbol",
+      "rationale": "The company appointed Evangelos Perros as CFO effective January 1, 2027, and reaffirmed Q4 2026 guidance without providing updated financial figures. Reaffirmation offers stability around the leadership transition, but there is no earnings beat or new positive catalyst to drive shares higher.\nSubject check: Figure Technology Solutions is announcing its own CFO appointment and reaffirming its Q4 2026 guidance.\nKey risk: Investors may view an unscheduled or sudden CFO transition skeptically, or the market may already expect in-line Q4 results.\nNews: \"Figure Technology Solutions, Inc. Announces CFO Transition and Reaffirms Q4 2026 Guidance\" \u2014 https://www.globenewswire.com/news-release/2026/12/21/3425139/0/en/figure-technology-solutions-appoints-evangelos-perros-as-chief-financial-officer.html",
+      "headline": "Figure Technology Solutions, Inc. Announces CFO Transition and Reaffirms Q4 2026 Guidance",
+      "url": "https://www.globenewswire.com/news-release/2026/12/21/3425139/0/en/figure-technology-solutions-appoints-evangelos-perros-as-chief-financial-officer.html",
+      "source": "GlobeNewswire"
+    },
+    {
+      "date": "2026-12-22",
+      "symbol": "MLCI",
+      "sector": "financials",
+      "accepted": false,
+      "conviction": 0.25,
+      "rejection": "news is not bullish for this symbol",
+      "rationale": "Mount Logan Capital and affiliates initiated a $7.00 per share cash tender offer for up to 1,975,000 shares of RWAY, a modest $13.8 million maximum commitment shared across multiple purchasers. Buying a minority stake at a fixed cash price offers no clear near-term upside catalyst for MLCI itself.\nSubject check: Mount Logan Capital Inc. is one of the buyers launching a partial cash tender offer for Runway Growth Finance Corp. shares.\nKey risk: MLCI ties up capital in RWAY shares that could decline below the $7.00 tender price.\nNews: \"Mount Logan Capital Inc. and Affiliates Commence Tender Offer for Runway Growth Finance Corp. Shares\" \u2014 https://www.prnewswire.com/news-releases/runway-growth-capital-bc-partners-credit-mount-logan-and-affiliated-purchasers-commence-tender-offer-for-initially-up-to-1-975-000-shares-of-runway-growth-finance-corp-nasdaq-rway-at-7-00-per-share-in-cash-302972822.html",
+      "headline": "Mount Logan Capital Inc. and Affiliates Commence Tender Offer for Runway Growth Finance Corp. Shares",
+      "url": "https://www.prnewswire.com/news-releases/runway-growth-capital-bc-partners-credit-mount-logan-and-affiliated-purchasers-commence-tender-offer-for-initially-up-to-1-975-000-shares-of-runway-growth-finance-corp-nasdaq-rway-at-7-00-per-share-in-cash-302972822.html",
+      "source": "PR Newswire"
+    },
+    {
+      "date": "2026-12-22",
+      "symbol": "CORZ",
+      "sector": "financials",
+      "accepted": false,
+      "conviction": 0.15,
+      "rejection": "news is not bullish for this symbol",
+      "rationale": "This is a routine summary notice of a proposed class action settlement concerning 2022 securities purchases with no financial impact figures disclosed. Without settlement terms or new material financial exposure, it is unlikely to move the share price.\nSubject check: Core Scientific is the issuer of the securities covered by the proposed class action settlement.\nKey risk: Unfavorable final settlement terms or unexpected legal costs emerging in subsequent court filings.\nNews: \"Announcement of Proposed Class Action Settlement for Core Scientific, Inc. Securities\" \u2014 https://www.globenewswire.com/news-release/2026/12/21/3425092/673/en/the-rosen-law-firm-p-a-announces-proposed-class-action-settlement-on-behalf-of-purchasers-of-publicly-traded-securities-of-core-scientific-inc-or-power-digital-infrastructure-acqui.html",
+      "headline": "Announcement of Proposed Class Action Settlement for Core Scientific, Inc. Securities",
+      "url": "https://www.globenewswire.com/news-release/2026/12/21/3425092/673/en/the-rosen-law-firm-p-a-announces-proposed-class-action-settlement-on-behalf-of-purchasers-of-publicly-traded-securities-of-core-scientific-inc-or-power-digital-infrastructure-acqui.html",
+      "source": "GlobeNewswire"
+    },
+    {
+      "date": "2026-12-22",
+      "symbol": "KIE",
+      "sector": "unclassified",
+      "accepted": false,
+      "conviction": 0.1,
+      "rejection": "news is not bullish for this symbol",
+      "rationale": "Senior managers acquired ordinary shares through a routine employee Share Incentive Plan with no transaction sizes disclosed. Scheduled employee plan purchases carry negligible informational value and do not move the stock.\nSubject check: Kier Group plc is reporting routine share purchases by its senior managers under a company Share Incentive Plan.\nKey risk: Zero near-term price catalyst combined with transaction costs and normal market volatility.\nNews: \"Kier Group plc Announces PDMR Share Dealings\" \u2014 https://www.investegate.co.uk/announcement/rns/kier-group--kie/director-pdmr-shareholding/9937455",
+      "headline": "Kier Group plc Announces PDMR Share Dealings",
+      "url": "https://www.investegate.co.uk/announcement/rns/kier-group--kie/director-pdmr-shareholding/9937455",
+      "source": "Investegate"
+    },
+    {
       "date": "2026-12-21",
       "symbol": "AUTL",
       "sector": "health care",
@@ -185,18 +333,6 @@
     },
     {
       "date": "2026-12-21",
-      "symbol": "FIGR",
-      "sector": "financials",
-      "accepted": false,
-      "conviction": 0.25,
-      "rejection": "news is not bullish for this symbol",
-      "rationale": "Reaffirming existing Q4 guidance removes immediate downside surprise but adds no new upside catalyst, while a CFO transition introduces routine execution uncertainty. Investors typically wait for actual results or strategic updates from the incoming executive before repricing the shares.\nSubject check: Figure Technology Solutions is appointing a new CFO and reaffirming its Q4 2026 guidance.\nKey risk: Market participants may view an unexpected CFO departure or transition negatively if the reason is not seen as positive.\nNews: \"Figure Technology Solutions, Inc. Announces CFO Transition and Reaffirms Q4 2026 Guidance\" \u2014 https://www.globenewswire.com/news-release/2026/12/21/3425139/0/en/figure-technology-solutions-appoints-evangelos-perros-as-chief-financial-officer.html",
-      "headline": "Figure Technology Solutions, Inc. Announces CFO Transition and Reaffirms Q4 2026 Guidance",
-      "url": "https://www.globenewswire.com/news-release/2026/12/21/3425139/0/en/figure-technology-solutions-appoints-evangelos-perros-as-chief-financial-officer.html",
-      "source": "GlobeNewswire"
-    },
-    {
-      "date": "2026-12-21",
       "symbol": "COF",
       "sector": "financials",
       "accepted": false,
@@ -206,6 +342,18 @@
       "headline": "Capital One to Acquire Cars.com",
       "url": "https://www.businesswire.com/newsroom/subject/merger-acquisition",
       "source": "Business Wire"
+    },
+    {
+      "date": "2026-12-21",
+      "symbol": "FIGR",
+      "sector": "financials",
+      "accepted": false,
+      "conviction": 0.25,
+      "rejection": "news is not bullish for this symbol",
+      "rationale": "Reaffirming existing Q4 guidance removes immediate downside surprise but adds no new upside catalyst, while a CFO transition introduces routine execution uncertainty. Investors typically wait for actual results or strategic updates from the incoming executive before repricing the shares.\nSubject check: Figure Technology Solutions is appointing a new CFO and reaffirming its Q4 2026 guidance.\nKey risk: Market participants may view an unexpected CFO departure or transition negatively if the reason is not seen as positive.\nNews: \"Figure Technology Solutions, Inc. Announces CFO Transition and Reaffirms Q4 2026 Guidance\" \u2014 https://www.globenewswire.com/news-release/2026/12/21/3425139/0/en/figure-technology-solutions-appoints-evangelos-perros-as-chief-financial-officer.html",
+      "headline": "Figure Technology Solutions, Inc. Announces CFO Transition and Reaffirms Q4 2026 Guidance",
+      "url": "https://www.globenewswire.com/news-release/2026/12/21/3425139/0/en/figure-technology-solutions-appoints-evangelos-perros-as-chief-financial-officer.html",
+      "source": "GlobeNewswire"
     },
     {
       "date": "2026-12-21",
@@ -1180,8 +1328,8 @@
     }
   ],
   "costs": {
-    "today": 0.0602,
-    "total": 0.2148,
+    "today": 0.0619,
+    "total": 0.2767,
     "byDay": [
       {
         "day": "2026-12-16",
@@ -1206,6 +1354,12 @@
         "amount": 0.0602,
         "inputTokens": 7263,
         "outputTokens": 6570
+      },
+      {
+        "day": "2026-12-22",
+        "amount": 0.0619,
+        "inputTokens": 7877,
+        "outputTokens": 6677
       }
     ]
   },

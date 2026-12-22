@@ -1,18 +1,18 @@
 {
-  "generatedAt": "2026-12-22T17:58:35+00:00",
+  "generatedAt": "2026-12-22T20:00:29+00:00",
   "paperOnly": true,
   "account": {
     "broker": "Alpaca paper",
-    "equity": 100161.19,
-    "cash": 100161.19,
+    "equity": 100159.27,
+    "cash": 97914.79,
     "startingEquity": 100000.0,
-    "pnl": 161.19000000000233,
-    "pnlPct": 0.0016119000000001105,
+    "pnl": 159.27000000000407,
+    "pnlPct": 0.0015927000000000024,
     "realised": 161.41,
     "reachable": true
   },
   "counts": {
-    "openPositions": 0,
+    "openPositions": 1,
     "completedTrades": 1,
     "targetTrades": 20,
     "decisions": 60,
@@ -23,17 +23,23 @@
     "reportsSent": 4
   },
   "compliance": {
-    "largestPositionPct": 0.0,
+    "largestPositionPct": 0.015068999604330183,
     "positionCapPct": 0.05,
     "maxHoldingDays": 3,
     "overdue": [],
-    "cashPct": 1.0,
+    "cashPct": 0.9775908909879234,
     "cashFloorPct": 0.05,
     "tradingPaused": false,
     "sectorCapPct": 0.3,
     "bannedSectors": [],
-    "sectorExposure": [],
-    "largestSectorPct": 0.0,
+    "sectorExposure": [
+      {
+        "sector": "industrials",
+        "value": 1509.3,
+        "pct": 0.015068999604330183
+      }
+    ],
+    "largestSectorPct": 0.015068999604330183,
     "consideredMix": [
       {
         "sector": "financials",
@@ -108,7 +114,24 @@
       }
     ]
   },
-  "positions": [],
+  "positions": [
+    {
+      "symbol": "KNOP",
+      "sector": "industrials",
+      "qty": 129,
+      "entryPrice": 11.7,
+      "entryValue": 1509.3,
+      "mustExitBy": "2026-12-24",
+      "takeProfit": 12.42,
+      "stopLoss": 11.25,
+      "conviction": 0.65,
+      "pctOfPortfolio": 0.05,
+      "rationale": "Sponsor Knutsen NYK submitted an unsolicited, non-binding $12.50 per unit cash offer for all publicly held common units. Cash buyout proposals from a controlling sponsor typically pull the trading price toward the offer level, though missing pre-offer price context and prior-day publication reduce certainty.\nSubject check: KNOT Offshore Partners is the target of an unsolicited all-cash buyout proposal from its sponsor.\nKey risk: The proposal is non-binding and could be withdrawn, rejected by the conflicts committee, or already priced in since the release date.\nNews: \"KNOT Offshore Partners Receives Unsolicited Buyout Proposal from Knutsen NYK\" \u2014 https://www.businesswire.com/newsroom/industry/energy/oil-gas\nSized at 426 shares (~$5,003, 5.0% of the book).",
+      "headline": "KNOT Offshore Partners Receives Unsolicited Buyout Proposal from Knutsen NYK",
+      "url": "https://www.businesswire.com/newsroom/industry/energy/oil-gas",
+      "source": "Business Wire"
+    }
+  ],
   "closed": [
     {
       "symbol": "JBL",
@@ -165,15 +188,15 @@
     },
     {
       "date": "2026-12-22",
-      "symbol": "CB",
-      "sector": "financials",
+      "symbol": "NTWO",
+      "sector": "technology",
       "accepted": false,
       "conviction": 0.3,
       "rejection": "news is not bullish for this symbol",
-      "rationale": "Chubb agreed to buy Central American insurer ASSA Seguros for $1.2 billion in cash, expanding its regional footprint. Because no earnings accretion or valuation multiples are disclosed and bolt-on cash acquisitions rarely lift a mega-cap acquirer's stock immediately, near-term price direction is unclear.\nSubject check: Chubb Limited is the acquirer buying Grupo ASSA's insurance business for approximately $1.2 billion in cash.\nKey risk: Investors view the $1.2 billion cash outlay as overpriced or dilutive to near-term capital returns.\nNews: \"Chubb to Acquire Grupo ASSA's Insurance Business for $1.2 Billion\" \u2014 https://www.prnewswire.com/news-releases/chubb-to-acquire-assa-seguros-grupo-assas-insurance-business-and-the-1-privately-held-insurer-in-central-america-for-1-2-billion-302973666.html",
-      "headline": "Chubb to Acquire Grupo ASSA's Insurance Business for $1.2 Billion",
-      "url": "https://www.prnewswire.com/news-releases/chubb-to-acquire-assa-seguros-grupo-assas-insurance-business-and-the-1-privately-held-insurer-in-central-america-for-1-2-billion-302973666.html",
-      "source": "PR Newswire"
+      "rationale": "SEC effectiveness of the Form S-4 registration statement is a routine procedural milestone advancing NTWO's proposed merger with FORT Robotics toward a shareholder vote. No financial terms or valuation catalysts are provided to drive near-term buying.\nSubject check: Newbury Street II Acquisition Corp is the SPAC whose Form S-4 for the FORT Robotics merger was declared effective.\nKey risk: High SPAC shareholder redemptions or post-merger selling pressure around closing.\nNews: \"Newbury Street II Acquisition Corp and FORT Robotics Announce Effectiveness of Form S-4 Registration Statement\" \u2014 https://www.globenewswire.com/news-release/2026/12/22/3425889/0/en/fort-robotics-and-newbury-street-ii-acquisition-corp-announce-effectiveness-of-form-s-4-registration-statement-in-connection-with-proposed-business-combination.html",
+      "headline": "Newbury Street II Acquisition Corp and FORT Robotics Announce Effectiveness of Form S-4 Registration Statement",
+      "url": "https://www.globenewswire.com/news-release/2026/12/22/3425889/0/en/fort-robotics-and-newbury-street-ii-acquisition-corp-announce-effectiveness-of-form-s-4-registration-statement-in-connection-with-proposed-business-combination.html",
+      "source": "GlobeNewswire"
     },
     {
       "date": "2026-12-22",
@@ -189,27 +212,15 @@
     },
     {
       "date": "2026-12-22",
-      "symbol": "NTWO",
-      "sector": "technology",
+      "symbol": "CB",
+      "sector": "financials",
       "accepted": false,
       "conviction": 0.3,
       "rejection": "news is not bullish for this symbol",
-      "rationale": "SEC effectiveness of the Form S-4 registration statement is a routine procedural milestone advancing NTWO's proposed merger with FORT Robotics toward a shareholder vote. No financial terms or valuation catalysts are provided to drive near-term buying.\nSubject check: Newbury Street II Acquisition Corp is the SPAC whose Form S-4 for the FORT Robotics merger was declared effective.\nKey risk: High SPAC shareholder redemptions or post-merger selling pressure around closing.\nNews: \"Newbury Street II Acquisition Corp and FORT Robotics Announce Effectiveness of Form S-4 Registration Statement\" \u2014 https://www.globenewswire.com/news-release/2026/12/22/3425889/0/en/fort-robotics-and-newbury-street-ii-acquisition-corp-announce-effectiveness-of-form-s-4-registration-statement-in-connection-with-proposed-business-combination.html",
-      "headline": "Newbury Street II Acquisition Corp and FORT Robotics Announce Effectiveness of Form S-4 Registration Statement",
-      "url": "https://www.globenewswire.com/news-release/2026/12/22/3425889/0/en/fort-robotics-and-newbury-street-ii-acquisition-corp-announce-effectiveness-of-form-s-4-registration-statement-in-connection-with-proposed-business-combination.html",
-      "source": "GlobeNewswire"
-    },
-    {
-      "date": "2026-12-22",
-      "symbol": "RIO",
-      "sector": "materials",
-      "accepted": false,
-      "conviction": 0.25,
-      "rejection": "news is not bullish for this symbol",
-      "rationale": "Rio Tinto spent $228 million to lift its stake in McEwen Copper to 35.4%, which is too small relative to Rio Tinto's scale to move its share price in the short term. The release is also roughly a day old and already absorbed by the market.\nSubject check: Rio Tinto is the buyer paying $228 million to increase its minority stake in McEwen Copper.\nKey risk: Copper price fluctuations or overpaying for an early-stage copper development stake.\nNews: \"Rio Tinto Increases Stake in McEwen Copper\" \u2014 https://www.globenewswire.com/news-release/2026/12/21/3425216/37420/en/mcewen-copper-rio-tinto-increases-interest-to-35-4.html",
-      "headline": "Rio Tinto Increases Stake in McEwen Copper",
-      "url": "https://www.globenewswire.com/news-release/2026/12/21/3425216/37420/en/mcewen-copper-rio-tinto-increases-interest-to-35-4.html",
-      "source": "GlobeNewswire"
+      "rationale": "Chubb agreed to buy Central American insurer ASSA Seguros for $1.2 billion in cash, expanding its regional footprint. Because no earnings accretion or valuation multiples are disclosed and bolt-on cash acquisitions rarely lift a mega-cap acquirer's stock immediately, near-term price direction is unclear.\nSubject check: Chubb Limited is the acquirer buying Grupo ASSA's insurance business for approximately $1.2 billion in cash.\nKey risk: Investors view the $1.2 billion cash outlay as overpriced or dilutive to near-term capital returns.\nNews: \"Chubb to Acquire Grupo ASSA's Insurance Business for $1.2 Billion\" \u2014 https://www.prnewswire.com/news-releases/chubb-to-acquire-assa-seguros-grupo-assas-insurance-business-and-the-1-privately-held-insurer-in-central-america-for-1-2-billion-302973666.html",
+      "headline": "Chubb to Acquire Grupo ASSA's Insurance Business for $1.2 Billion",
+      "url": "https://www.prnewswire.com/news-releases/chubb-to-acquire-assa-seguros-grupo-assas-insurance-business-and-the-1-privately-held-insurer-in-central-america-for-1-2-billion-302973666.html",
+      "source": "PR Newswire"
     },
     {
       "date": "2026-12-22",
@@ -225,18 +236,6 @@
     },
     {
       "date": "2026-12-22",
-      "symbol": "FIGR",
-      "sector": "financials",
-      "accepted": false,
-      "conviction": 0.25,
-      "rejection": "news is not bullish for this symbol",
-      "rationale": "The company appointed Evangelos Perros as CFO effective January 1, 2027, and reaffirmed Q4 2026 guidance without providing updated financial figures. Reaffirmation offers stability around the leadership transition, but there is no earnings beat or new positive catalyst to drive shares higher.\nSubject check: Figure Technology Solutions is announcing its own CFO appointment and reaffirming its Q4 2026 guidance.\nKey risk: Investors may view an unscheduled or sudden CFO transition skeptically, or the market may already expect in-line Q4 results.\nNews: \"Figure Technology Solutions, Inc. Announces CFO Transition and Reaffirms Q4 2026 Guidance\" \u2014 https://www.globenewswire.com/news-release/2026/12/21/3425139/0/en/figure-technology-solutions-appoints-evangelos-perros-as-chief-financial-officer.html",
-      "headline": "Figure Technology Solutions, Inc. Announces CFO Transition and Reaffirms Q4 2026 Guidance",
-      "url": "https://www.globenewswire.com/news-release/2026/12/21/3425139/0/en/figure-technology-solutions-appoints-evangelos-perros-as-chief-financial-officer.html",
-      "source": "GlobeNewswire"
-    },
-    {
-      "date": "2026-12-22",
       "symbol": "MLCI",
       "sector": "financials",
       "accepted": false,
@@ -246,6 +245,30 @@
       "headline": "Mount Logan Capital Inc. and Affiliates Commence Tender Offer for Runway Growth Finance Corp. Shares",
       "url": "https://www.prnewswire.com/news-releases/runway-growth-capital-bc-partners-credit-mount-logan-and-affiliated-purchasers-commence-tender-offer-for-initially-up-to-1-975-000-shares-of-runway-growth-finance-corp-nasdaq-rway-at-7-00-per-share-in-cash-302972822.html",
       "source": "PR Newswire"
+    },
+    {
+      "date": "2026-12-22",
+      "symbol": "RIO",
+      "sector": "materials",
+      "accepted": false,
+      "conviction": 0.25,
+      "rejection": "news is not bullish for this symbol",
+      "rationale": "Rio Tinto spent $228 million to lift its stake in McEwen Copper to 35.4%, which is too small relative to Rio Tinto's scale to move its share price in the short term. The release is also roughly a day old and already absorbed by the market.\nSubject check: Rio Tinto is the buyer paying $228 million to increase its minority stake in McEwen Copper.\nKey risk: Copper price fluctuations or overpaying for an early-stage copper development stake.\nNews: \"Rio Tinto Increases Stake in McEwen Copper\" \u2014 https://www.globenewswire.com/news-release/2026/12/21/3425216/37420/en/mcewen-copper-rio-tinto-increases-interest-to-35-4.html",
+      "headline": "Rio Tinto Increases Stake in McEwen Copper",
+      "url": "https://www.globenewswire.com/news-release/2026/12/21/3425216/37420/en/mcewen-copper-rio-tinto-increases-interest-to-35-4.html",
+      "source": "GlobeNewswire"
+    },
+    {
+      "date": "2026-12-22",
+      "symbol": "FIGR",
+      "sector": "financials",
+      "accepted": false,
+      "conviction": 0.25,
+      "rejection": "news is not bullish for this symbol",
+      "rationale": "The company appointed Evangelos Perros as CFO effective January 1, 2027, and reaffirmed Q4 2026 guidance without providing updated financial figures. Reaffirmation offers stability around the leadership transition, but there is no earnings beat or new positive catalyst to drive shares higher.\nSubject check: Figure Technology Solutions is announcing its own CFO appointment and reaffirming its Q4 2026 guidance.\nKey risk: Investors may view an unscheduled or sudden CFO transition skeptically, or the market may already expect in-line Q4 results.\nNews: \"Figure Technology Solutions, Inc. Announces CFO Transition and Reaffirms Q4 2026 Guidance\" \u2014 https://www.globenewswire.com/news-release/2026/12/21/3425139/0/en/figure-technology-solutions-appoints-evangelos-perros-as-chief-financial-officer.html",
+      "headline": "Figure Technology Solutions, Inc. Announces CFO Transition and Reaffirms Q4 2026 Guidance",
+      "url": "https://www.globenewswire.com/news-release/2026/12/21/3425139/0/en/figure-technology-solutions-appoints-evangelos-perros-as-chief-financial-officer.html",
+      "source": "GlobeNewswire"
     },
     {
       "date": "2026-12-22",
@@ -585,18 +608,6 @@
     },
     {
       "date": "2026-12-17",
-      "symbol": "AUUD",
-      "sector": "technology",
-      "accepted": false,
-      "conviction": 0.75,
-      "rejection": "news is not bullish for this symbol",
-      "rationale": "The company priced a dilutive public offering of common stock at one dollar per share, directly exerting downward pressure on market price.\nSubject check: Auddia announced the pricing of a dilutive $1.7 million public offering of common stock.\nKey risk: A short-lived microcap bounce could occur if speculative retail buyers bid the unrelated partnership headline.\nNews: \"Auddia Inc. Prices $1.7 Million Public Offering\" \u2014 https://www.globenewswire.com/news-release/2026/12/16/3422546/0/en/auddia-announces-pricing-of-1-7-million-public-offering.html",
-      "headline": "Auddia Inc. Prices $1.7 Million Public Offering",
-      "url": "https://www.globenewswire.com/news-release/2026/12/16/3422546/0/en/auddia-announces-pricing-of-1-7-million-public-offering.html",
-      "source": "GlobeNewswire"
-    },
-    {
-      "date": "2026-12-17",
       "symbol": "FVNNR",
       "sector": "technology",
       "accepted": false,
@@ -606,6 +617,18 @@
       "headline": "Future Vision II Acquisition Corp.: 8-K -- Notice of Delisting or Failure to Satisfy a Continued Listing Rule or Standard; Transfer of Listing; Financial Statements and Exhibits",
       "url": "https://www.sec.gov/Archives/edgar/data/2010653/000182912626013531/0001829126-26-013531-index.htm",
       "source": "SEC EDGAR"
+    },
+    {
+      "date": "2026-12-17",
+      "symbol": "AUUD",
+      "sector": "technology",
+      "accepted": false,
+      "conviction": 0.75,
+      "rejection": "news is not bullish for this symbol",
+      "rationale": "The company priced a dilutive public offering of common stock at one dollar per share, directly exerting downward pressure on market price.\nSubject check: Auddia announced the pricing of a dilutive $1.7 million public offering of common stock.\nKey risk: A short-lived microcap bounce could occur if speculative retail buyers bid the unrelated partnership headline.\nNews: \"Auddia Inc. Prices $1.7 Million Public Offering\" \u2014 https://www.globenewswire.com/news-release/2026/12/16/3422546/0/en/auddia-announces-pricing-of-1-7-million-public-offering.html",
+      "headline": "Auddia Inc. Prices $1.7 Million Public Offering",
+      "url": "https://www.globenewswire.com/news-release/2026/12/16/3422546/0/en/auddia-announces-pricing-of-1-7-million-public-offering.html",
+      "source": "GlobeNewswire"
     },
     {
       "date": "2026-12-17",
@@ -645,18 +668,6 @@
     },
     {
       "date": "2026-12-17",
-      "symbol": "PANW",
-      "sector": "technology",
-      "accepted": false,
-      "conviction": 0.25,
-      "rejection": "news is not bullish for this symbol",
-      "rationale": "This appears to be a small bolt-on acquisition with no disclosed financial terms, which is routine and immaterial for a company of PANW's scale.\nSubject check: PANW is acquiring Clutch Security\nKey risk: Tuck-in acquisitions consume capital with uncertain synergy and no near-term revenue impact.\nNews: \"Palo Alto Networks Announces Intent to Acquire Clutch Security\" \u2014 https://www.prnewswire.com/news-releases/palo-alto-networks-to-acquire-clutch-security-to-discover-and-secure-all-ai-agent-identities-across-the-enterprise-302970246.html",
-      "headline": "Palo Alto Networks Announces Intent to Acquire Clutch Security",
-      "url": "https://www.prnewswire.com/news-releases/palo-alto-networks-to-acquire-clutch-security-to-discover-and-secure-all-ai-agent-identities-across-the-enterprise-302970246.html",
-      "source": "PR Newswire"
-    },
-    {
-      "date": "2026-12-17",
       "symbol": "CSAI",
       "sector": "technology",
       "accepted": false,
@@ -666,6 +677,18 @@
       "headline": "Cloudastructure, Inc. Announces Agreement to Acquire Paramount Helium, LLC",
       "url": "https://www.globenewswire.com/news-release/2026/12/16/3422826/0/en/cloudastructure-to-acquire-independently-evaluated-helium-portfolio-to-supply-critical-technology-end-markets-including-semiconductor-manufacturing-ai-space-and-medical-technologie.html",
       "source": "GlobeNewswire"
+    },
+    {
+      "date": "2026-12-17",
+      "symbol": "PANW",
+      "sector": "technology",
+      "accepted": false,
+      "conviction": 0.25,
+      "rejection": "news is not bullish for this symbol",
+      "rationale": "This appears to be a small bolt-on acquisition with no disclosed financial terms, which is routine and immaterial for a company of PANW's scale.\nSubject check: PANW is acquiring Clutch Security\nKey risk: Tuck-in acquisitions consume capital with uncertain synergy and no near-term revenue impact.\nNews: \"Palo Alto Networks Announces Intent to Acquire Clutch Security\" \u2014 https://www.prnewswire.com/news-releases/palo-alto-networks-to-acquire-clutch-security-to-discover-and-secure-all-ai-agent-identities-across-the-enterprise-302970246.html",
+      "headline": "Palo Alto Networks Announces Intent to Acquire Clutch Security",
+      "url": "https://www.prnewswire.com/news-releases/palo-alto-networks-to-acquire-clutch-security-to-discover-and-secure-all-ai-agent-identities-across-the-enterprise-302970246.html",
+      "source": "PR Newswire"
     },
     {
       "date": "2026-12-17",
@@ -813,6 +836,18 @@
     },
     {
       "date": "2026-12-16",
+      "symbol": "ABM",
+      "sector": "unclassified",
+      "accepted": false,
+      "conviction": 0.1,
+      "rejection": "news is not bullish for this symbol",
+      "rationale": "The filing header does not disclose actual revenue, earnings figures, or guidance metrics.\nSubject check: ABM Industries filed an 8-K announcing earnings results of operations.\nKey risk: The actual underlying earnings release could contain material surprises in either direction.\nNews: \"ABM INDUSTRIES INC /DE/: 8-K -- Results of Operations and Financial Condition; Other Events; Financial Statements and Exhibits\" \u2014 https://www.sec.gov/Archives/edgar/data/771497/000119312526498453/0001193125-26-498453-index.htm",
+      "headline": "ABM INDUSTRIES INC /DE/: 8-K -- Results of Operations and Financial Condition; Other Events; Financial Statements and Exhibits",
+      "url": "https://www.sec.gov/Archives/edgar/data/771497/000119312526498453/0001193125-26-498453-index.htm",
+      "source": "SEC EDGAR"
+    },
+    {
+      "date": "2026-12-16",
       "symbol": "PAAS",
       "sector": "unclassified",
       "accepted": false,
@@ -833,18 +868,6 @@
       "rationale": "The filing placeholder contains no earnings figures, guidance, or operational commentary to evaluate.\nSubject check: Toro filed an 8-K reporting results of operations and financial condition.\nKey risk: The underlying earnings release may contain unexpected negative operational results.\nNews: \"TORO CO: 8-K -- Results of Operations and Financial Condition; Financial Statements and Exhibits\" \u2014 https://www.sec.gov/Archives/edgar/data/737758/000073775826000064/0000737758-26-000064-index.htm",
       "headline": "TORO CO: 8-K -- Results of Operations and Financial Condition; Financial Statements and Exhibits",
       "url": "https://www.sec.gov/Archives/edgar/data/737758/000073775826000064/0000737758-26-000064-index.htm",
-      "source": "SEC EDGAR"
-    },
-    {
-      "date": "2026-12-16",
-      "symbol": "ABM",
-      "sector": "unclassified",
-      "accepted": false,
-      "conviction": 0.1,
-      "rejection": "news is not bullish for this symbol",
-      "rationale": "The filing header does not disclose actual revenue, earnings figures, or guidance metrics.\nSubject check: ABM Industries filed an 8-K announcing earnings results of operations.\nKey risk: The actual underlying earnings release could contain material surprises in either direction.\nNews: \"ABM INDUSTRIES INC /DE/: 8-K -- Results of Operations and Financial Condition; Other Events; Financial Statements and Exhibits\" \u2014 https://www.sec.gov/Archives/edgar/data/771497/000119312526498453/0001193125-26-498453-index.htm",
-      "headline": "ABM INDUSTRIES INC /DE/: 8-K -- Results of Operations and Financial Condition; Other Events; Financial Statements and Exhibits",
-      "url": "https://www.sec.gov/Archives/edgar/data/771497/000119312526498453/0001193125-26-498453-index.htm",
       "source": "SEC EDGAR"
     }
   ],

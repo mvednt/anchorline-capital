@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-22T20:00:29+00:00",
+  "generatedAt": "2026-12-22T20:15:13+00:00",
   "paperOnly": true,
   "account": {
     "broker": "Alpaca paper",
-    "equity": 100159.27,
-    "cash": 97914.79,
+    "equity": 100156.92,
+    "cash": 95165.29,
     "startingEquity": 100000.0,
-    "pnl": 159.27000000000407,
-    "pnlPct": 0.0015927000000000024,
+    "pnl": 156.91999999999825,
+    "pnlPct": 0.0015692000000000483,
     "realised": 161.41,
     "reachable": true
   },
@@ -23,11 +23,11 @@
     "reportsSent": 4
   },
   "compliance": {
-    "largestPositionPct": 0.015068999604330183,
+    "largestPositionPct": 0.01506935317100406,
     "positionCapPct": 0.05,
     "maxHoldingDays": 3,
     "overdue": [],
-    "cashPct": 0.9775908909879234,
+    "cashPct": 0.9501619059372033,
     "cashFloorPct": 0.05,
     "tradingPaused": false,
     "sectorCapPct": 0.3,
@@ -36,10 +36,10 @@
       {
         "sector": "industrials",
         "value": 1509.3,
-        "pct": 0.015068999604330183
+        "pct": 0.01506935317100406
       }
     ],
-    "largestSectorPct": 0.015068999604330183,
+    "largestSectorPct": 0.01506935317100406,
     "consideredMix": [
       {
         "sector": "financials",

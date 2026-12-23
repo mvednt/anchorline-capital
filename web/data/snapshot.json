@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-23T01:05:28+00:00",
+  "generatedAt": "2026-12-23T17:54:48+00:00",
   "paperOnly": true,
   "account": {
     "broker": "Alpaca paper",
-    "equity": 100161.19,
-    "cash": 95165.29,
+    "equity": 100155.46,
+    "cash": 95165.28,
     "startingEquity": 100000.0,
-    "pnl": 161.19000000000233,
-    "pnlPct": 0.0016119000000001105,
+    "pnl": 155.4600000000064,
+    "pnlPct": 0.0015545999999999616,
     "realised": 161.41,
     "reachable": true
   },
@@ -15,19 +15,19 @@
     "openPositions": 1,
     "completedTrades": 1,
     "targetTrades": 20,
-    "decisions": 60,
-    "cycles": 5,
+    "decisions": 72,
+    "cycles": 6,
     "quietDays": 2,
-    "newsItems": 1779,
+    "newsItems": 2075,
     "emailsIn": 3,
-    "reportsSent": 4
+    "reportsSent": 5
   },
   "compliance": {
-    "largestPositionPct": 0.015068710745149892,
+    "largestPositionPct": 0.015069572842059733,
     "positionCapPct": 0.05,
     "maxHoldingDays": 3,
     "overdue": [],
-    "cashPct": 0.9501213993164418,
+    "cashPct": 0.9501756569237463,
     "cashFloorPct": 0.05,
     "tradingPaused": false,
     "sectorCapPct": 0.3,
@@ -36,17 +36,21 @@
       {
         "sector": "industrials",
         "value": 1509.3,
-        "pct": 0.015068710745149892
+        "pct": 0.015069572842059733
       }
     ],
-    "largestSectorPct": 0.015068710745149892,
+    "largestSectorPct": 0.015069572842059733,
     "consideredMix": [
       {
         "sector": "financials",
-        "count": 5
+        "count": 2
       },
       {
-        "sector": "industrials",
+        "sector": "health care",
+        "count": 2
+      },
+      {
+        "sector": "unclassified",
         "count": 2
       },
       {
@@ -54,7 +58,15 @@
         "count": 1
       },
       {
+        "sector": "consumer discretionary",
+        "count": 1
+      },
+      {
         "sector": "consumer staples",
+        "count": 1
+      },
+      {
+        "sector": "industrials",
         "count": 1
       },
       {
@@ -64,13 +76,9 @@
       {
         "sector": "technology",
         "count": 1
-      },
-      {
-        "sector": "unclassified",
-        "count": 1
       }
     ],
-    "consideredCycle": "2026-12-22"
+    "consideredCycle": "2026-12-23"
   },
   "mandate": {
     "version": 2,
@@ -150,6 +158,150 @@
     }
   ],
   "decisions": [
+    {
+      "date": "2026-12-23",
+      "symbol": "CMPS",
+      "sector": "health care",
+      "accepted": true,
+      "conviction": 0.68,
+      "rejection": null,
+      "rationale": "FDA acceptance of the COMP360 New Drug Application with Priority Review for treatment-resistant depression validates the filing and shortens the regulatory review timeline. This concrete milestone improves near-term commercialization visibility and typically draws buying interest in clinical-stage biotech.\nSubject check: Compass Pathways is the developer and NDA sponsor of COMP360.\nKey risk: Sell-the-news profit-taking or equity dilution risk following the regulatory milestone, as Priority Review does not guarantee eventual approval.\nNews: \"Compass Pathways Announces FDA Acceptance of COMP360 New Drug Application for Treatment-Resistant Depression\" \u2014 https://www.businesswire.com/newsroom/industry/health/pharmaceutical\nSized at 456 shares (~$5,005, 5.0% of the book).",
+      "headline": "Compass Pathways Announces FDA Acceptance of COMP360 New Drug Application for Treatment-Resistant Depression",
+      "url": "https://www.businesswire.com/newsroom/industry/health/pharmaceutical",
+      "source": "Business Wire"
+    },
+    {
+      "date": "2026-12-23",
+      "symbol": "CCAQW",
+      "sector": "financials",
+      "accepted": false,
+      "conviction": 0.6,
+      "rejection": "news is not bullish for this symbol",
+      "rationale": "Receiving a notice of delisting or failure to satisfy continued listing standards signals compliance distress and potential loss of exchange liquidity. Even if a transfer of listing is involved, the absence of reassuring details in the filing creates downward pressure on the securities.\nSubject check: Collective Acquisition Corp. is the issuer receiving an SEC Form 8-K Item 3.01 listing notice.\nKey risk: The Item 3.01 filing could reflect a routine voluntary listing transfer rather than forced delisting, causing a relief bounce.\nNews: \"COLLECTIVE ACQUISITION CORP.: 8-K -- Notice of Delisting or Failure to Satisfy a Continued Listing Rule or Standard; Transfer of Listing\" \u2014 https://www.sec.gov/Archives/edgar/data/2041047/000121390026131716/0001213900-26-131716-index.htm",
+      "headline": "COLLECTIVE ACQUISITION CORP.: 8-K -- Notice of Delisting or Failure to Satisfy a Continued Listing Rule or Standard; Transfer of Listing",
+      "url": "https://www.sec.gov/Archives/edgar/data/2041047/000121390026131716/0001213900-26-131716-index.htm",
+      "source": "SEC EDGAR"
+    },
+    {
+      "date": "2026-12-23",
+      "symbol": "AIR",
+      "sector": "industrials",
+      "accepted": false,
+      "conviction": 0.6,
+      "rejection": "conviction below the mandate floor",
+      "rationale": "AAR CORP. closed the acquisition of a controlling interest in MRO Holdings alongside an 8-K filing, projecting $75 million in cost synergies. The defined synergy target provides a tangible earnings catalyst if the deal terms are well received.\nSubject check: AAR CORP. is the acquirer finalizing a controlling interest in MRO Holdings.\nKey risk: Purchase price details are omitted from the release and the accompanying 8-K discloses unregistered equity sales, creating dilution or overpaying risk.\nNews: \"AAR CORP. Completes Acquisition of Controlling Interest in MRO Holdings\" \u2014 https://www.prnewswire.com/news-releases/automotive-transportation-latest-news/airlines-aviation-list/",
+      "headline": "AAR CORP. Completes Acquisition of Controlling Interest in MRO Holdings",
+      "url": "https://www.prnewswire.com/news-releases/automotive-transportation-latest-news/airlines-aviation-list/",
+      "source": "PR Newswire"
+    },
+    {
+      "date": "2026-12-23",
+      "symbol": "VSNT",
+      "sector": "communication services",
+      "accepted": false,
+      "conviction": 0.35,
+      "rejection": "news is not bullish for this symbol",
+      "rationale": "An investor agreed to acquire all Class B shares of Versant Media Group, which changes significant ownership but includes no disclosed purchase price, premium, or offer for public shareholders. Without deal valuation terms or an injection of capital into the company, the near-term price impact is unclear.\nSubject check: Versant Media Group, Inc. is the company whose Class B shares are being acquired by AI Media Investments.\nKey risk: The stake transfer occurs at an undisclosed discount or leaves minority public shareholders without any buyout upside or governance benefit.\nNews: \"AI Media Investments to Acquire Significant Stake in Versant Media Group, Inc.\" \u2014 https://www.prnewswire.com/news-releases/access-industries-affiliate-to-buy-brccs-versant-stake-302973614.html",
+      "headline": "AI Media Investments to Acquire Significant Stake in Versant Media Group, Inc.",
+      "url": "https://www.prnewswire.com/news-releases/access-industries-affiliate-to-buy-brccs-versant-stake-302973614.html",
+      "source": "PR Newswire"
+    },
+    {
+      "date": "2026-12-23",
+      "symbol": "CB",
+      "sector": "financials",
+      "accepted": false,
+      "conviction": 0.3,
+      "rejection": "news is not bullish for this symbol",
+      "rationale": "Chubb is deploying $1.2 billion in cash to expand in Central America, but the announcement lacks earnings accretion, valuation multiples, or return metrics. For a large-cap insurer, an acquisition of this size without financial impact details rarely moves the stock higher over a one-to-three-day window.\nSubject check: Chubb Limited is the acquirer buying ASSA Seguros for $1.2 billion in cash.\nKey risk: Investors may view the cash outlay as modestly dilutive or overpriced, pushing shares slightly lower on integration and capital allocation concerns.\nNews: \"Chubb to Acquire Grupo ASSA's Insurance Business for $1.2 Billion\" \u2014 https://www.prnewswire.com/news-releases/chubb-to-acquire-assa-seguros-grupo-assas-insurance-business-and-the-1-privately-held-insurer-in-central-america-for-1-2-billion-302973666.html",
+      "headline": "Chubb to Acquire Grupo ASSA's Insurance Business for $1.2 Billion",
+      "url": "https://www.prnewswire.com/news-releases/chubb-to-acquire-assa-seguros-grupo-assas-insurance-business-and-the-1-privately-held-insurer-in-central-america-for-1-2-billion-302973666.html",
+      "source": "PR Newswire"
+    },
+    {
+      "date": "2026-12-23",
+      "symbol": "OTLY",
+      "sector": "consumer staples",
+      "accepted": false,
+      "conviction": 0.25,
+      "rejection": "news is not bullish for this symbol",
+      "rationale": "Oatly agreed to sell its Greater China unit on the same day Verlinvest extended its tender offer for all Oatly shares to January 13, 2027 for regulatory approvals, but no sale price or financial terms were disclosed. Without valuation figures and with the stock likely anchored by the pending buyout, the near-term price impact is unclear.\nSubject check: Oatly is the seller divesting its Greater China business while also the target of an extended tender offer.\nKey risk: Regulatory delays or failure of the Verlinvest tender offer alongside unfavorable undisclosed divestiture terms.\nNews: \"Oatly Announces Sale of Greater China Business to Local Consortium\" \u2014 https://www.globenewswire.com/news-release/2026/12/22/3425798/0/en/oatly-concludes-strategic-review-with-agreement-to-sell-greater-china-business-and-license-brand-and-ip.html",
+      "headline": "Oatly Announces Sale of Greater China Business to Local Consortium",
+      "url": "https://www.globenewswire.com/news-release/2026/12/22/3425798/0/en/oatly-concludes-strategic-review-with-agreement-to-sell-greater-china-business-and-license-brand-and-ip.html",
+      "source": "GlobeNewswire"
+    },
+    {
+      "date": "2026-12-23",
+      "symbol": "PULM",
+      "sector": "health care",
+      "accepted": false,
+      "conviction": 0.25,
+      "rejection": "news is not bullish for this symbol",
+      "rationale": "Pulmatrix announced a reverse stock split tied to its merger process without disclosing the split ratio or terms, and reverse splits in small-cap biotechs typically attract selling pressure.\nSubject check: Pulmatrix is the company executing a reverse stock split as part of its ongoing merger with Eos SENOLYTIX.\nKey risk: Post-split share overhang, dilution around the merger, or merger delays could push the share price lower.\nNews: \"Pulmatrix, Inc. Announces Reverse Stock Split in Connection with the Proposed Merger with Eos SENOLYTIX\" \u2014 https://www.prnewswire.com/news-releases/financial-services-latest-news/acquisitions-mergers-and-takeovers-list/",
+      "headline": "Pulmatrix, Inc. Announces Reverse Stock Split in Connection with the Proposed Merger with Eos SENOLYTIX",
+      "url": "https://www.prnewswire.com/news-releases/financial-services-latest-news/acquisitions-mergers-and-takeovers-list/",
+      "source": "PR Newswire"
+    },
+    {
+      "date": "2026-12-23",
+      "symbol": "ENGY",
+      "sector": "unclassified",
+      "accepted": false,
+      "conviction": 0.15,
+      "rejection": "news is not bullish for this symbol",
+      "rationale": "Expion Energy completed the all-cash sale of its battery business, but no purchase price or balance sheet impact is disclosed and completion of a previously agreed sale is typically priced in.\nSubject check: Expion Energy is the seller of its LiFePO4 battery business to Solidion Technology in an all-cash transaction.\nKey risk: Without disclosed cash proceeds, the sale price may disappoint investors or leave the remaining company with weak core operations.\nNews: \"Solidion Technology Completes Acquisition of Expion Energy's Battery Business\" \u2014 https://www.prnewswire.com/news-releases/solidion-technology-nasdaq-sti-completes-all-cash-acquisition-of-expion-energys-nasdaq-engy-lithium-iron-phosphate-battery-business-accelerating-commercialization-strategy-302974052.html",
+      "headline": "Solidion Technology Completes Acquisition of Expion Energy's Battery Business",
+      "url": "https://www.prnewswire.com/news-releases/solidion-technology-nasdaq-sti-completes-all-cash-acquisition-of-expion-energys-nasdaq-engy-lithium-iron-phosphate-battery-business-accelerating-commercialization-strategy-302974052.html",
+      "source": "PR Newswire"
+    },
+    {
+      "date": "2026-12-23",
+      "symbol": "SMTK",
+      "sector": "technology",
+      "accepted": false,
+      "conviction": 0.15,
+      "rejection": "news is not bullish for this symbol",
+      "rationale": "Ferrox completed pit optimization and hired a FEED contractor, which is an early-stage step for SmartKem's proposed merger target with no financial metrics disclosed and an unclosed deal.\nSubject check: SmartKem is the proposed merger partner of Ferrox Critical Minerals, whose mining project achieved an early engineering milestone.\nKey risk: The proposed merger may fail to close or the early mining milestone may fail to translate into near-term shareholder value.\nNews: \"SmartKem, Inc. Merger Partner Ferrox Completes Pit Optimization and Engages FEED Contractor at the Tivani Critical Minerals Project\" \u2014 https://www.globenewswire.com/news-release/2026/12/22/3425837/0/en/smartkem-inc-merger-partner-ferrox-completes-pit-optimization-and-engages-feed-contractor-at-the-tivani-critical-minerals-project.html",
+      "headline": "SmartKem, Inc. Merger Partner Ferrox Completes Pit Optimization and Engages FEED Contractor at the Tivani Critical Minerals Project",
+      "url": "https://www.globenewswire.com/news-release/2026/12/22/3425837/0/en/smartkem-inc-merger-partner-ferrox-completes-pit-optimization-and-engages-feed-contractor-at-the-tivani-critical-minerals-project.html",
+      "source": "GlobeNewswire"
+    },
+    {
+      "date": "2026-12-23",
+      "symbol": "KIE",
+      "sector": "unclassified",
+      "accepted": false,
+      "conviction": 0.15,
+      "rejection": "news is not bullish for this symbol",
+      "rationale": "Routine Share Incentive Plan purchases by senior managers from four days earlier do not reveal meaningful new valuation information. Routine employee plan acquisitions rarely move a stock over a one to three day window.\nSubject check: Kier Group plc reported share acquisitions by its senior managers under a Share Incentive Plan.\nKey risk: Routine insider plan purchases are ignored by the market while broader UK construction sector sentiment drives the shares.\nNews: \"Kier Group plc Announces PDMR Share Dealings\" \u2014 https://www.investegate.co.uk/announcement/rns/kier-group--kie/director-pdmr-shareholding/9937455",
+      "headline": "Kier Group plc Announces PDMR Share Dealings",
+      "url": "https://www.investegate.co.uk/announcement/rns/kier-group--kie/director-pdmr-shareholding/9937455",
+      "source": "Investegate"
+    },
+    {
+      "date": "2026-12-23",
+      "symbol": "SNES",
+      "sector": "materials",
+      "accepted": false,
+      "conviction": 0.1,
+      "rejection": "news is not bullish for this symbol",
+      "rationale": "Expanding an external marketing services agreement without any revenue figures, contract values, or sales results is a routine promotional announcement with no near-term valuation catalyst.\nSubject check: SenesTech is the company expanding a marketing services agreement with vendor Sandstrom Partners.\nKey risk: Increased marketing expenses without corresponding revenue growth could widen operating losses.\nNews: \"SenesTech Expands Engagement with Sandstrom Partners to Advance Commercialization Strategy\" \u2014 https://www.globenewswire.com/news-release/2026/12/22/3426394/0/en/senestech-expands-sandstrom-partners-engagement-to-advance-commercialization-strategy.html",
+      "headline": "SenesTech Expands Engagement with Sandstrom Partners to Advance Commercialization Strategy",
+      "url": "https://www.globenewswire.com/news-release/2026/12/22/3426394/0/en/senestech-expands-sandstrom-partners-engagement-to-advance-commercialization-strategy.html",
+      "source": "GlobeNewswire"
+    },
+    {
+      "date": "2026-12-23",
+      "symbol": "TRUG",
+      "sector": "consumer discretionary",
+      "accepted": false,
+      "conviction": 0.1,
+      "rejection": "news is not bullish for this symbol",
+      "rationale": "The CFO discussed strategy and an earlier acquisition in a promotional audio production with no new financial figures or material disclosures. Paid or promotional media interviews rarely generate sustainable buying demand.\nSubject check: TruGolf Holdings, Inc. is the company whose CFO is giving a strategy interview.\nKey risk: Thin microcap liquidity and promotional fade could push the share price lower immediately after any brief retail attention.\nNews: \"TruGolf Holdings, Inc. CFO Natalie Hirsch Discusses Business Strategy and Polymath Integration\" \u2014 https://www.globenewswire.com/news-release/2026/12/22/3425894/0/en/ibn-announces-cryptocurrencywire-audio-production-featuring-natalie-hirsch-cfo-of-trugolf-holdings-inc.html",
+      "headline": "TruGolf Holdings, Inc. CFO Natalie Hirsch Discusses Business Strategy and Polymath Integration",
+      "url": "https://www.globenewswire.com/news-release/2026/12/22/3425894/0/en/ibn-announces-cryptocurrencywire-audio-production-featuring-natalie-hirsch-cfo-of-trugolf-holdings-inc.html",
+      "source": "GlobeNewswire"
+    },
     {
       "date": "2026-12-22",
       "symbol": "KNOP",
@@ -476,18 +628,6 @@
     },
     {
       "date": "2026-12-18",
-      "symbol": "CSAI",
-      "sector": "technology",
-      "accepted": false,
-      "conviction": 0.3,
-      "rejection": "news is not bullish for this symbol",
-      "rationale": "While Cloudastructure agreed to acquire a helium portfolio citing an evaluated NPV10 of $300 million, the absence of a disclosed purchase price, financing terms, or closing timeline makes the net value to shareholders unclear.\nSubject check: Cloudastructure, Inc. is the acquirer entering into an agreement to purchase Paramount Helium, LLC.\nKey risk: Promotional headline figures without acquisition cost details could mask heavy share dilution or deal execution failure.\nNews: \"Cloudastructure, Inc. Announces Agreement to Acquire Paramount Helium, LLC\" \u2014 https://www.globenewswire.com/news-release/2026/12/16/3422826/0/en/cloudastructure-to-acquire-independently-evaluated-helium-portfolio-to-supply-critical-technology-end-markets-including-semiconductor-manufacturing-ai-space-and-medical-technologie.html",
-      "headline": "Cloudastructure, Inc. Announces Agreement to Acquire Paramount Helium, LLC",
-      "url": "https://www.globenewswire.com/news-release/2026/12/16/3422826/0/en/cloudastructure-to-acquire-independently-evaluated-helium-portfolio-to-supply-critical-technology-end-markets-including-semiconductor-manufacturing-ai-space-and-medical-technologie.html",
-      "source": "GlobeNewswire"
-    },
-    {
-      "date": "2026-12-18",
       "symbol": "JTAI",
       "sector": "industrials",
       "accepted": false,
@@ -496,6 +636,18 @@
       "rationale": "Jet.AI entered a binding LOI for a $500 million mineral property acquisition, but it remains short of a definitive agreement and omits consideration and financing details.\nSubject check: Jet.AI Inc. is the acquirer signing a binding letter of intent for mineral properties.\nKey risk: Transaction structure uncertainty, potential massive dilution, or failure to reach a definitive closing agreement could drive sharp downside.\nNews: \"Jet.AI Announces Binding Letter of Intent to Acquire Green Bridge Metals' Mineral Properties\" \u2014 https://www.globenewswire.com/news-release/2026/12/16/3422572/0/en/jet-ai-announces-520-million-critical-mineral-deal-and-proposed-spin-off-of-data-center-assets-to-unlock-520mm-combined-company.html",
       "headline": "Jet.AI Announces Binding Letter of Intent to Acquire Green Bridge Metals' Mineral Properties",
       "url": "https://www.globenewswire.com/news-release/2026/12/16/3422572/0/en/jet-ai-announces-520-million-critical-mineral-deal-and-proposed-spin-off-of-data-center-assets-to-unlock-520mm-combined-company.html",
+      "source": "GlobeNewswire"
+    },
+    {
+      "date": "2026-12-18",
+      "symbol": "CSAI",
+      "sector": "technology",
+      "accepted": false,
+      "conviction": 0.3,
+      "rejection": "news is not bullish for this symbol",
+      "rationale": "While Cloudastructure agreed to acquire a helium portfolio citing an evaluated NPV10 of $300 million, the absence of a disclosed purchase price, financing terms, or closing timeline makes the net value to shareholders unclear.\nSubject check: Cloudastructure, Inc. is the acquirer entering into an agreement to purchase Paramount Helium, LLC.\nKey risk: Promotional headline figures without acquisition cost details could mask heavy share dilution or deal execution failure.\nNews: \"Cloudastructure, Inc. Announces Agreement to Acquire Paramount Helium, LLC\" \u2014 https://www.globenewswire.com/news-release/2026/12/16/3422826/0/en/cloudastructure-to-acquire-independently-evaluated-helium-portfolio-to-supply-critical-technology-end-markets-including-semiconductor-manufacturing-ai-space-and-medical-technologie.html",
+      "headline": "Cloudastructure, Inc. Announces Agreement to Acquire Paramount Helium, LLC",
+      "url": "https://www.globenewswire.com/news-release/2026/12/16/3422826/0/en/cloudastructure-to-acquire-independently-evaluated-helium-portfolio-to-supply-critical-technology-end-markets-including-semiconductor-manufacturing-ai-space-and-medical-technologie.html",
       "source": "GlobeNewswire"
     },
     {
@@ -536,18 +688,6 @@
     },
     {
       "date": "2026-12-18",
-      "symbol": "CRT",
-      "sector": "financials",
-      "accepted": false,
-      "conviction": 0.1,
-      "rejection": "news is not bullish for this symbol",
-      "rationale": "The trust filed an Item 2.02 Form 8-K regarding results of operations, but no actual financial or distribution figures are included in the text. Without seeing the underlying numbers, there is no basis to judge whether the results are positive or negative.\nSubject check: Cross Timbers Royalty Trust is the filer reporting its own financial results under Item 2.02.\nKey risk: The undisclosed exhibit could report lower oil and gas production or a reduced monthly distribution.\nNews: \"CROSS TIMBERS ROYALTY TRUST: 8-K -- Results of Operations and Financial Condition; Financial Statements and Exhibits\" \u2014 https://www.sec.gov/Archives/edgar/data/881787/000119312526502649/0001193125-26-502649-index.htm",
-      "headline": "CROSS TIMBERS ROYALTY TRUST: 8-K -- Results of Operations and Financial Condition; Financial Statements and Exhibits",
-      "url": "https://www.sec.gov/Archives/edgar/data/881787/000119312526502649/0001193125-26-502649-index.htm",
-      "source": "SEC EDGAR"
-    },
-    {
-      "date": "2026-12-18",
       "symbol": "PRT",
       "sector": "energy",
       "accepted": false,
@@ -556,6 +696,18 @@
       "rationale": "The trust submitted an Item 2.02 Form 8-K covering results of operations, yet the available summary contains no numerical data or distribution details. A directional trade cannot be justified without reading the actual financial figures.\nSubject check: PermRock Royalty Trust is the filer reporting its own financial results under Item 2.02.\nKey risk: The attached financial statements may reveal weaker royalty income or a cut to distributions.\nNews: \"PermRock Royalty Trust: 8-K -- Results of Operations and Financial Condition; Financial Statements and Exhibits\" \u2014 https://www.sec.gov/Archives/edgar/data/1724009/000119312526502578/0001193125-26-502578-index.htm",
       "headline": "PermRock Royalty Trust: 8-K -- Results of Operations and Financial Condition; Financial Statements and Exhibits",
       "url": "https://www.sec.gov/Archives/edgar/data/1724009/000119312526502578/0001193125-26-502578-index.htm",
+      "source": "SEC EDGAR"
+    },
+    {
+      "date": "2026-12-18",
+      "symbol": "CRT",
+      "sector": "financials",
+      "accepted": false,
+      "conviction": 0.1,
+      "rejection": "news is not bullish for this symbol",
+      "rationale": "The trust filed an Item 2.02 Form 8-K regarding results of operations, but no actual financial or distribution figures are included in the text. Without seeing the underlying numbers, there is no basis to judge whether the results are positive or negative.\nSubject check: Cross Timbers Royalty Trust is the filer reporting its own financial results under Item 2.02.\nKey risk: The undisclosed exhibit could report lower oil and gas production or a reduced monthly distribution.\nNews: \"CROSS TIMBERS ROYALTY TRUST: 8-K -- Results of Operations and Financial Condition; Financial Statements and Exhibits\" \u2014 https://www.sec.gov/Archives/edgar/data/881787/000119312526502649/0001193125-26-502649-index.htm",
+      "headline": "CROSS TIMBERS ROYALTY TRUST: 8-K -- Results of Operations and Financial Condition; Financial Statements and Exhibits",
+      "url": "https://www.sec.gov/Archives/edgar/data/881787/000119312526502649/0001193125-26-502649-index.htm",
       "source": "SEC EDGAR"
     },
     {
@@ -608,18 +760,6 @@
     },
     {
       "date": "2026-12-17",
-      "symbol": "FVNNR",
-      "sector": "technology",
-      "accepted": false,
-      "conviction": 0.75,
-      "rejection": "news is not bullish for this symbol",
-      "rationale": "An exchange deficiency or delisting notice severely damages liquidity and institutional investor interest for a SPAC.\nSubject check: Future Vision II received a notice of delisting or failure to satisfy continued listing standards from the exchange.\nKey risk: SPAC rights can be relatively illiquid and may experience erratic pricing or minimal immediate trading volume.\nNews: \"Future Vision II Acquisition Corp.: 8-K -- Notice of Delisting or Failure to Satisfy a Continued Listing Rule or Standard; Transfer of Listing; Financial Statements and Exhibits\" \u2014 https://www.sec.gov/Archives/edgar/data/2010653/000182912626013531/0001829126-26-013531-index.htm",
-      "headline": "Future Vision II Acquisition Corp.: 8-K -- Notice of Delisting or Failure to Satisfy a Continued Listing Rule or Standard; Transfer of Listing; Financial Statements and Exhibits",
-      "url": "https://www.sec.gov/Archives/edgar/data/2010653/000182912626013531/0001829126-26-013531-index.htm",
-      "source": "SEC EDGAR"
-    },
-    {
-      "date": "2026-12-17",
       "symbol": "AUUD",
       "sector": "technology",
       "accepted": false,
@@ -629,6 +769,18 @@
       "headline": "Auddia Inc. Prices $1.7 Million Public Offering",
       "url": "https://www.globenewswire.com/news-release/2026/12/16/3422546/0/en/auddia-announces-pricing-of-1-7-million-public-offering.html",
       "source": "GlobeNewswire"
+    },
+    {
+      "date": "2026-12-17",
+      "symbol": "FVNNR",
+      "sector": "technology",
+      "accepted": false,
+      "conviction": 0.75,
+      "rejection": "news is not bullish for this symbol",
+      "rationale": "An exchange deficiency or delisting notice severely damages liquidity and institutional investor interest for a SPAC.\nSubject check: Future Vision II received a notice of delisting or failure to satisfy continued listing standards from the exchange.\nKey risk: SPAC rights can be relatively illiquid and may experience erratic pricing or minimal immediate trading volume.\nNews: \"Future Vision II Acquisition Corp.: 8-K -- Notice of Delisting or Failure to Satisfy a Continued Listing Rule or Standard; Transfer of Listing; Financial Statements and Exhibits\" \u2014 https://www.sec.gov/Archives/edgar/data/2010653/000182912626013531/0001829126-26-013531-index.htm",
+      "headline": "Future Vision II Acquisition Corp.: 8-K -- Notice of Delisting or Failure to Satisfy a Continued Listing Rule or Standard; Transfer of Listing; Financial Statements and Exhibits",
+      "url": "https://www.sec.gov/Archives/edgar/data/2010653/000182912626013531/0001829126-26-013531-index.htm",
+      "source": "SEC EDGAR"
     },
     {
       "date": "2026-12-17",
@@ -1351,8 +1503,8 @@
     }
   ],
   "costs": {
-    "today": 0,
-    "total": 0.2767,
+    "today": 0.0547,
+    "total": 0.3314,
     "byDay": [
       {
         "day": "2026-12-16",
@@ -1383,6 +1535,12 @@
         "amount": 0.0619,
         "inputTokens": 7877,
         "outputTokens": 6677
+      },
+      {
+        "day": "2026-12-23",
+        "amount": 0.0547,
+        "inputTokens": 7549,
+        "outputTokens": 5795
       }
     ]
   },

@@ -1,18 +1,18 @@
 {
-  "generatedAt": "2026-12-23T17:54:48+00:00",
+  "generatedAt": "2026-12-23T19:41:32+00:00",
   "paperOnly": true,
   "account": {
     "broker": "Alpaca paper",
-    "equity": 100155.46,
-    "cash": 95165.28,
+    "equity": 100146.15,
+    "cash": 90156.96,
     "startingEquity": 100000.0,
-    "pnl": 155.4600000000064,
-    "pnlPct": 0.0015545999999999616,
+    "pnl": 146.14999999999418,
+    "pnlPct": 0.0014615000000000045,
     "realised": 161.41,
     "reachable": true
   },
   "counts": {
-    "openPositions": 1,
+    "openPositions": 2,
     "completedTrades": 1,
     "targetTrades": 20,
     "decisions": 72,
@@ -23,23 +23,28 @@
     "reportsSent": 5
   },
   "compliance": {
-    "largestPositionPct": 0.015069572842059733,
+    "largestPositionPct": 0.05001011022390776,
     "positionCapPct": 0.05,
     "maxHoldingDays": 3,
     "overdue": [],
-    "cashPct": 0.9501756569237463,
+    "cashPct": 0.900253878955906,
     "cashFloorPct": 0.05,
     "tradingPaused": false,
     "sectorCapPct": 0.3,
     "bannedSectors": [],
     "sectorExposure": [
       {
+        "sector": "health care",
+        "value": 5008.32,
+        "pct": 0.05001011022390776
+      },
+      {
         "sector": "industrials",
         "value": 1509.3,
-        "pct": 0.015069572842059733
+        "pct": 0.015070973771832467
       }
     ],
-    "largestSectorPct": 0.015069572842059733,
+    "largestSectorPct": 0.05001011022390776,
     "consideredMix": [
       {
         "sector": "financials",
@@ -137,6 +142,22 @@
       "rationale": "Sponsor Knutsen NYK submitted an unsolicited, non-binding $12.50 per unit cash offer for all publicly held common units. Cash buyout proposals from a controlling sponsor typically pull the trading price toward the offer level, though missing pre-offer price context and prior-day publication reduce certainty.\nSubject check: KNOT Offshore Partners is the target of an unsolicited all-cash buyout proposal from its sponsor.\nKey risk: The proposal is non-binding and could be withdrawn, rejected by the conflicts committee, or already priced in since the release date.\nNews: \"KNOT Offshore Partners Receives Unsolicited Buyout Proposal from Knutsen NYK\" \u2014 https://www.businesswire.com/newsroom/industry/energy/oil-gas\nSized at 426 shares (~$5,003, 5.0% of the book).",
       "headline": "KNOT Offshore Partners Receives Unsolicited Buyout Proposal from Knutsen NYK",
       "url": "https://www.businesswire.com/newsroom/industry/energy/oil-gas",
+      "source": "Business Wire"
+    },
+    {
+      "symbol": "CMPS",
+      "sector": "health care",
+      "qty": 444,
+      "entryPrice": 11.28,
+      "entryValue": 5008.32,
+      "mustExitBy": "2026-12-28",
+      "takeProfit": 11.95,
+      "stopLoss": 10.82,
+      "conviction": 0.68,
+      "pctOfPortfolio": 0.05,
+      "rationale": "FDA acceptance of the COMP360 New Drug Application with Priority Review for treatment-resistant depression validates the filing and shortens the regulatory review timeline. This concrete milestone improves near-term commercialization visibility and typically draws buying interest in clinical-stage biotech.\nSubject check: Compass Pathways is the developer and NDA sponsor of COMP360.\nKey risk: Sell-the-news profit-taking or equity dilution risk following the regulatory milestone, as Priority Review does not guarantee eventual approval.\nNews: \"Compass Pathways Announces FDA Acceptance of COMP360 New Drug Application for Treatment-Resistant Depression\" \u2014 https://www.businesswire.com/newsroom/industry/health/pharmaceutical\nSized at 456 shares (~$5,005, 5.0% of the book).",
+      "headline": "Compass Pathways Announces FDA Acceptance of COMP360 New Drug Application for Treatment-Resistant Depression",
+      "url": "https://www.businesswire.com/newsroom/industry/health/pharmaceutical",
       "source": "Business Wire"
     }
   ],

@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-23T23:58:20+00:00",
+  "generatedAt": "2026-12-24T17:48:26+00:00",
   "paperOnly": true,
   "account": {
     "broker": "Alpaca paper",
-    "equity": 100117.63,
-    "cash": 90156.96,
+    "equity": 100470.15,
+    "cash": 95463.57,
     "startingEquity": 100000.0,
-    "pnl": 117.63000000000466,
-    "pnlPct": 0.001176300000000019,
+    "pnl": 470.1499999999942,
+    "pnlPct": 0.004701499999999914,
     "realised": 161.41,
     "reachable": true
   },
@@ -18,16 +18,16 @@
     "decisions": 72,
     "cycles": 6,
     "quietDays": 2,
-    "newsItems": 2075,
+    "newsItems": 2369,
     "emailsIn": 3,
-    "reportsSent": 5
+    "reportsSent": 6
   },
   "compliance": {
-    "largestPositionPct": 0.05002435634962593,
+    "largestPositionPct": 0.049848835698961334,
     "positionCapPct": 0.05,
     "maxHoldingDays": 3,
     "overdue": [],
-    "cashPct": 0.9005103296991749,
+    "cashPct": 0.9501684828777504,
     "cashFloorPct": 0.05,
     "tradingPaused": false,
     "sectorCapPct": 0.3,
@@ -36,15 +36,15 @@
       {
         "sector": "health care",
         "value": 5008.32,
-        "pct": 0.05002435634962593
+        "pct": 0.049848835698961334
       },
       {
         "sector": "industrials",
         "value": 1509.3,
-        "pct": 0.015075266963470868
+        "pct": 0.015022372316553723
       }
     ],
-    "largestSectorPct": 0.05002435634962593,
+    "largestSectorPct": 0.049848835698961334,
     "consideredMix": [
       {
         "sector": "financials",
@@ -1524,7 +1524,7 @@
     }
   ],
   "costs": {
-    "today": 0.0547,
+    "today": 0,
     "total": 0.3314,
     "byDay": [
       {

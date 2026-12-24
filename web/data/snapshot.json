@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T19:39:02+00:00",
+  "generatedAt": "2026-12-24T19:49:02+00:00",
   "paperOnly": true,
   "account": {
     "broker": "Alpaca paper",
@@ -8,12 +8,12 @@
     "startingEquity": 100000.0,
     "pnl": 468.00999999999476,
     "pnlPct": 0.004680099999999854,
-    "realised": 161.41,
+    "realised": 459.71000000000004,
     "reachable": true
   },
   "counts": {
-    "openPositions": 2,
-    "completedTrades": 1,
+    "openPositions": 1,
+    "completedTrades": 2,
     "targetTrades": 20,
     "decisions": 72,
     "cycles": 6,
@@ -23,7 +23,7 @@
     "reportsSent": 6
   },
   "compliance": {
-    "largestPositionPct": 0.04984989749473489,
+    "largestPositionPct": 0.015022692297777173,
     "positionCapPct": 0.05,
     "maxHoldingDays": 3,
     "overdue": [],
@@ -34,17 +34,12 @@
     "bannedSectors": [],
     "sectorExposure": [
       {
-        "sector": "health care",
-        "value": 5008.32,
-        "pct": 0.04984989749473489
-      },
-      {
         "sector": "industrials",
         "value": 1509.3,
         "pct": 0.015022692297777173
       }
     ],
-    "largestSectorPct": 0.04984989749473489,
+    "largestSectorPct": 0.015022692297777173,
     "consideredMix": [
       {
         "sector": "financials",
@@ -143,25 +138,24 @@
       "headline": "KNOT Offshore Partners Receives Unsolicited Buyout Proposal from Knutsen NYK",
       "url": "https://www.businesswire.com/newsroom/industry/energy/oil-gas",
       "source": "Business Wire"
-    },
+    }
+  ],
+  "closed": [
     {
       "symbol": "CMPS",
       "sector": "health care",
       "qty": 444,
       "entryPrice": 11.28,
-      "entryValue": 5008.32,
-      "mustExitBy": "2026-12-28",
-      "takeProfit": 11.95,
-      "stopLoss": 10.82,
-      "conviction": 0.68,
-      "pctOfPortfolio": 0.05,
-      "rationale": "FDA acceptance of the COMP360 New Drug Application with Priority Review for treatment-resistant depression validates the filing and shortens the regulatory review timeline. This concrete milestone improves near-term commercialization visibility and typically draws buying interest in clinical-stage biotech.\nSubject check: Compass Pathways is the developer and NDA sponsor of COMP360.\nKey risk: Sell-the-news profit-taking or equity dilution risk following the regulatory milestone, as Priority Review does not guarantee eventual approval.\nNews: \"Compass Pathways Announces FDA Acceptance of COMP360 New Drug Application for Treatment-Resistant Depression\" \u2014 https://www.businesswire.com/newsroom/industry/health/pharmaceutical\nSized at 456 shares (~$5,005, 5.0% of the book).",
+      "exitPrice": 11.9518,
+      "pnl": 298.3,
+      "pnlPct": 0.0596,
+      "reason": "take_profit",
+      "entryAt": "2026-12-23T19:41:29.505730+00:00",
+      "exitAt": "2026-12-24T14:58:17.872598+00:00",
       "headline": "Compass Pathways Announces FDA Acceptance of COMP360 New Drug Application for Treatment-Resistant Depression",
       "url": "https://www.businesswire.com/newsroom/industry/health/pharmaceutical",
       "source": "Business Wire"
-    }
-  ],
-  "closed": [
+    },
     {
       "symbol": "JBL",
       "sector": "technology",
@@ -1046,6 +1040,15 @@
   ],
   "sources": [
     {
+      "name": "Business Wire",
+      "tier": "A",
+      "baseWeight": 1.0,
+      "learned": 1.167,
+      "effective": 1.167,
+      "attributed": 1,
+      "won": 1
+    },
+    {
       "name": "Nasdaq",
       "tier": "B",
       "baseWeight": 0.7,
@@ -1053,24 +1056,6 @@
       "effective": 0.8169,
       "attributed": 1,
       "won": 1
-    },
-    {
-      "name": "PR Newswire",
-      "tier": "A",
-      "baseWeight": 1.0,
-      "learned": 1.0,
-      "effective": 1.0,
-      "attributed": 0,
-      "won": 0
-    },
-    {
-      "name": "Business Wire",
-      "tier": "A",
-      "baseWeight": 1.0,
-      "learned": 1.0,
-      "effective": 1.0,
-      "attributed": 0,
-      "won": 0
     },
     {
       "name": "SEC EDGAR",
@@ -1082,7 +1067,7 @@
       "won": 0
     },
     {
-      "name": "GlobeNewswire",
+      "name": "PR Newswire",
       "tier": "A",
       "baseWeight": 1.0,
       "learned": 1.0,
@@ -1127,6 +1112,42 @@
       "won": 0
     },
     {
+      "name": "GlobeNewswire",
+      "tier": "A",
+      "baseWeight": 1.0,
+      "learned": 1.0,
+      "effective": 1.0,
+      "attributed": 0,
+      "won": 0
+    },
+    {
+      "name": "EQS News",
+      "tier": "A",
+      "baseWeight": 0.9,
+      "learned": 1.0,
+      "effective": 0.9,
+      "attributed": 0,
+      "won": 0
+    },
+    {
+      "name": "Notified",
+      "tier": "A",
+      "baseWeight": 0.9,
+      "learned": 1.0,
+      "effective": 0.9,
+      "attributed": 0,
+      "won": 0
+    },
+    {
+      "name": "Newsfile Corp",
+      "tier": "A",
+      "baseWeight": 0.9,
+      "learned": 1.0,
+      "effective": 0.9,
+      "attributed": 0,
+      "won": 0
+    },
+    {
       "name": "Investegate",
       "tier": "A",
       "baseWeight": 0.9,
@@ -1145,38 +1166,38 @@
       "won": 0
     },
     {
-      "name": "EQS News",
-      "tier": "A",
-      "baseWeight": 0.9,
-      "learned": 1.0,
-      "effective": 0.9,
-      "attributed": 0,
-      "won": 0
-    },
-    {
-      "name": "Newsfile Corp",
-      "tier": "A",
-      "baseWeight": 0.9,
-      "learned": 1.0,
-      "effective": 0.9,
-      "attributed": 0,
-      "won": 0
-    },
-    {
-      "name": "Notified",
-      "tier": "A",
-      "baseWeight": 0.9,
-      "learned": 1.0,
-      "effective": 0.9,
-      "attributed": 0,
-      "won": 0
-    },
-    {
       "name": "The Newswire (Canada)",
       "tier": "A",
       "baseWeight": 0.85,
       "learned": 1.0,
       "effective": 0.85,
+      "attributed": 0,
+      "won": 0
+    },
+    {
+      "name": "MarketWatch",
+      "tier": "B",
+      "baseWeight": 0.75,
+      "learned": 1.0,
+      "effective": 0.75,
+      "attributed": 0,
+      "won": 0
+    },
+    {
+      "name": "Barrons",
+      "tier": "B",
+      "baseWeight": 0.75,
+      "learned": 1.0,
+      "effective": 0.75,
+      "attributed": 0,
+      "won": 0
+    },
+    {
+      "name": "The Wall Street Journal",
+      "tier": "B",
+      "baseWeight": 0.75,
+      "learned": 1.0,
+      "effective": 0.75,
       "attributed": 0,
       "won": 0
     },
@@ -1217,15 +1238,6 @@
       "won": 0
     },
     {
-      "name": "The Wall Street Journal",
-      "tier": "B",
-      "baseWeight": 0.75,
-      "learned": 1.0,
-      "effective": 0.75,
-      "attributed": 0,
-      "won": 0
-    },
-    {
       "name": "CNBC",
       "tier": "B",
       "baseWeight": 0.75,
@@ -1235,25 +1247,7 @@
       "won": 0
     },
     {
-      "name": "MarketWatch",
-      "tier": "B",
-      "baseWeight": 0.75,
-      "learned": 1.0,
-      "effective": 0.75,
-      "attributed": 0,
-      "won": 0
-    },
-    {
-      "name": "Barrons",
-      "tier": "B",
-      "baseWeight": 0.75,
-      "learned": 1.0,
-      "effective": 0.75,
-      "attributed": 0,
-      "won": 0
-    },
-    {
-      "name": "Morningstar",
+      "name": "Benzinga",
       "tier": "B",
       "baseWeight": 0.7,
       "learned": 1.0,
@@ -1262,7 +1256,7 @@
       "won": 0
     },
     {
-      "name": "Benzinga",
+      "name": "Morningstar",
       "tier": "B",
       "baseWeight": 0.7,
       "learned": 1.0,
@@ -1280,7 +1274,7 @@
       "won": 0
     },
     {
-      "name": "StreetInsider",
+      "name": "MarketScreener",
       "tier": "B",
       "baseWeight": 0.6,
       "learned": 1.0,
@@ -1289,7 +1283,7 @@
       "won": 0
     },
     {
-      "name": "MarketScreener",
+      "name": "StreetInsider",
       "tier": "B",
       "baseWeight": 0.6,
       "learned": 1.0,
@@ -1303,15 +1297,6 @@
       "baseWeight": 0.55,
       "learned": 1.0,
       "effective": 0.55,
-      "attributed": 0,
-      "won": 0
-    },
-    {
-      "name": "Newswire.ca",
-      "tier": "C",
-      "baseWeight": 0.4,
-      "learned": 1.0,
-      "effective": 0.4,
       "attributed": 0,
       "won": 0
     },
@@ -1352,6 +1337,15 @@
       "won": 0
     },
     {
+      "name": "Quantisnow",
+      "tier": "C",
+      "baseWeight": 0.4,
+      "learned": 1.0,
+      "effective": 0.4,
+      "attributed": 0,
+      "won": 0
+    },
+    {
       "name": "Zacks",
       "tier": "C",
       "baseWeight": 0.4,
@@ -1361,7 +1355,7 @@
       "won": 0
     },
     {
-      "name": "Quantisnow",
+      "name": "Newswire.ca",
       "tier": "C",
       "baseWeight": 0.4,
       "learned": 1.0,
@@ -1379,15 +1373,6 @@
       "won": 0
     },
     {
-      "name": "moomoo",
-      "tier": "C",
-      "baseWeight": 0.35,
-      "learned": 1.0,
-      "effective": 0.35,
-      "attributed": 0,
-      "won": 0
-    },
-    {
       "name": "Milano Finanza",
       "tier": "C",
       "baseWeight": 0.35,
@@ -1397,25 +1382,25 @@
       "won": 0
     },
     {
-      "name": "EIN Presswire",
+      "name": "moomoo",
       "tier": "C",
-      "baseWeight": 0.3,
+      "baseWeight": 0.35,
       "learned": 1.0,
-      "effective": 0.3,
-      "attributed": 0,
-      "won": 0
-    },
-    {
-      "name": "Avanza",
-      "tier": "C",
-      "baseWeight": 0.3,
-      "learned": 1.0,
-      "effective": 0.3,
+      "effective": 0.35,
       "attributed": 0,
       "won": 0
     },
     {
       "name": "Vox Markets",
+      "tier": "C",
+      "baseWeight": 0.3,
+      "learned": 1.0,
+      "effective": 0.3,
+      "attributed": 0,
+      "won": 0
+    },
+    {
+      "name": "EIN Presswire",
       "tier": "C",
       "baseWeight": 0.3,
       "learned": 1.0,
@@ -1442,6 +1427,15 @@
       "won": 0
     },
     {
+      "name": "Avanza",
+      "tier": "C",
+      "baseWeight": 0.3,
+      "learned": 1.0,
+      "effective": 0.3,
+      "attributed": 0,
+      "won": 0
+    },
+    {
       "name": "24-7 Press Release",
       "tier": "C",
       "baseWeight": 0.25,
@@ -1451,7 +1445,7 @@
       "won": 0
     },
     {
-      "name": "NewMediaWire",
+      "name": "Unknown",
       "tier": "C",
       "baseWeight": 0.25,
       "learned": 1.0,
@@ -1496,7 +1490,7 @@
       "won": 0
     },
     {
-      "name": "Unknown",
+      "name": "NewMediaWire",
       "tier": "C",
       "baseWeight": 0.25,
       "learned": 1.0,

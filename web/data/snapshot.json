@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-24T19:49:02+00:00",
+  "generatedAt": "2026-12-25T17:42:08+00:00",
   "paperOnly": true,
   "account": {
     "broker": "Alpaca paper",
-    "equity": 100468.01,
-    "cash": 95463.57,
+    "equity": 100467.89,
+    "cash": 95463.45,
     "startingEquity": 100000.0,
-    "pnl": 468.00999999999476,
-    "pnlPct": 0.004680099999999854,
+    "pnl": 467.8899999999994,
+    "pnlPct": 0.004678900000000041,
     "realised": 459.71000000000004,
     "reachable": true
   },
@@ -15,19 +15,21 @@
     "openPositions": 1,
     "completedTrades": 2,
     "targetTrades": 20,
-    "decisions": 72,
-    "cycles": 6,
+    "decisions": 84,
+    "cycles": 7,
     "quietDays": 2,
-    "newsItems": 2369,
+    "newsItems": 2604,
     "emailsIn": 3,
-    "reportsSent": 6
+    "reportsSent": 7
   },
   "compliance": {
-    "largestPositionPct": 0.015022692297777173,
+    "largestPositionPct": 0.015022710241053136,
     "positionCapPct": 0.05,
     "maxHoldingDays": 3,
-    "overdue": [],
-    "cashPct": 0.9501887217632758,
+    "overdue": [
+      "KNOP"
+    ],
+    "cashPct": 0.9501886622681137,
     "cashFloorPct": 0.05,
     "tradingPaused": false,
     "sectorCapPct": 0.3,
@@ -36,10 +38,10 @@
       {
         "sector": "industrials",
         "value": 1509.3,
-        "pct": 0.015022692297777173
+        "pct": 0.015022710241053136
       }
     ],
-    "largestSectorPct": 0.015022692297777173,
+    "largestSectorPct": 0.015022710241053136,
     "consideredMix": [
       {
         "sector": "financials",
@@ -50,19 +52,19 @@
         "count": 2
       },
       {
-        "sector": "unclassified",
+        "sector": "technology",
         "count": 2
       },
       {
-        "sector": "communication services",
-        "count": 1
-      },
-      {
-        "sector": "consumer discretionary",
-        "count": 1
+        "sector": "utilities",
+        "count": 2
       },
       {
         "sector": "consumer staples",
+        "count": 1
+      },
+      {
+        "sector": "energy",
         "count": 1
       },
       {
@@ -70,15 +72,11 @@
         "count": 1
       },
       {
-        "sector": "materials",
-        "count": 1
-      },
-      {
-        "sector": "technology",
+        "sector": "unclassified",
         "count": 1
       }
     ],
-    "consideredCycle": "2026-12-23"
+    "consideredCycle": "2026-12-25"
   },
   "mandate": {
     "version": 2,
@@ -174,6 +172,150 @@
   ],
   "decisions": [
     {
+      "date": "2026-12-25",
+      "symbol": "XIFR",
+      "sector": "utilities",
+      "accepted": true,
+      "conviction": 0.65,
+      "rejection": null,
+      "rationale": "Agreeing to an all-cash acquisition at $11.00 per unit with a credible infrastructure buyer provides a concrete valuation anchor that typically drives units toward the offer price.\nSubject check: XPLR Infrastructure, LP is the target being acquired in an all-cash buyout by an Ares Management fund.\nKey risk: Because the prior trading price is not disclosed, an immediate market gap close to $11.00 would leave minimal upside against potential deal-closing or regulatory risks.\nNews: \"XPLR Infrastructure, LP Enters Definitive Merger Agreement with Ares Management\" \u2014 https://www.prnewswire.com/news-releases/xplr-infrastructure-to-be-acquired-by-ares-for-11-00-per-common-unit-in-cash-302974781.html\nSized at 464 shares (~$5,016, 5.0% of the book).",
+      "headline": "XPLR Infrastructure, LP Enters Definitive Merger Agreement with Ares Management",
+      "url": "https://www.prnewswire.com/news-releases/xplr-infrastructure-to-be-acquired-by-ares-for-11-00-per-common-unit-in-cash-302974781.html",
+      "source": "PR Newswire"
+    },
+    {
+      "date": "2026-12-25",
+      "symbol": "DDC",
+      "sector": "consumer staples",
+      "accepted": false,
+      "conviction": 0.42,
+      "rejection": "conviction below the mandate floor",
+      "rationale": "Approving a tender offer for up to 1,000,000 shares at a stated significant premium alongside planned buybacks and insider buying provides near-term valuation support, though the underlying release dates back to December 23 and omits the exact offer price in the summary.\nSubject check: DDC Enterprise Limited approved a share repurchase tender offer and outlined capital allocation plans.\nKey risk: The December 23 announcement is already priced in by the time of this December 25 feed, or the tender offer is prorated with shares selling off afterward.\nNews: \"DDC Enterprise Limited Announces Tender Offer and Capital Allocation Updates\" \u2014 https://www.globenewswire.com/news-release/2026/12/23/3426818/0/en/ddc-enterprise-limited-announces-the-approval-of-a-tender-offer-at-an-approximately-84-premium-to-the-last-closing-price-founder-intends-to-adopt-an-up-to-1-million-open-market-pur.html",
+      "headline": "DDC Enterprise Limited Announces Tender Offer and Capital Allocation Updates",
+      "url": "https://www.globenewswire.com/news-release/2026/12/23/3426818/0/en/ddc-enterprise-limited-announces-the-approval-of-a-tender-offer-at-an-approximately-84-premium-to-the-last-closing-price-founder-intends-to-adopt-an-up-to-1-million-open-market-pur.html",
+      "source": "GlobeNewswire"
+    },
+    {
+      "date": "2026-12-25",
+      "symbol": "GPUS",
+      "sector": "industrials",
+      "accepted": false,
+      "conviction": 0.35,
+      "rejection": "news is not bullish for this symbol",
+      "rationale": "While a $5 million repurchase plan signals capital return intent, the release only states a plan to initiate the offer, omits the current share price needed to verify any premium over market, and was published over a day earlier on December 24.\nSubject check: Hyperscale Data, Inc. announced its intent to launch a $5 million cash tender offer at $0.19 per share.\nKey risk: The $0.19 tender price may represent little or no premium to market value, or the non-binding intent to launch the offer may be delayed or withdrawn.\nNews: \"Hyperscale Data Announces Intent to Launch a Cash Tender Offer to Repurchase Up to $5 Million of Common Shares\" \u2014 https://www.prnewswire.com/news-releases/latest-news-topics/artificial-intelligence/",
+      "headline": "Hyperscale Data Announces Intent to Launch a Cash Tender Offer to Repurchase Up to $5 Million of Common Shares",
+      "url": "https://www.prnewswire.com/news-releases/latest-news-topics/artificial-intelligence/",
+      "source": "PR Newswire"
+    },
+    {
+      "date": "2026-12-25",
+      "symbol": "PULM",
+      "sector": "health care",
+      "accepted": false,
+      "conviction": 0.3,
+      "rejection": "news is not bullish for this symbol",
+      "rationale": "Completing a previously announced merger and changing the ticker is an expected administrative milestone rather than new fundamental upside, and no fresh financial terms are disclosed.\nSubject check: Pulmatrix, Inc. completed its merger with Eos SENOLYTIX and will trade under ticker MTXL.\nKey risk: Post-merger sell-the-news pressure or dilution from combined-entity capital structure as trading transitions to the new ticker.\nNews: \"Eos SENOLYTIX Completes Merger with Pulmatrix, Inc.\" \u2014 https://www.globenewswire.com/news-release/2026/12/24/3427334/0/en/eos-senolytix-completes-merger-with-pulmatrix-and-receives-nasdaq-initial-listing-approval.html",
+      "headline": "Eos SENOLYTIX Completes Merger with Pulmatrix, Inc.",
+      "url": "https://www.globenewswire.com/news-release/2026/12/24/3427334/0/en/eos-senolytix-completes-merger-with-pulmatrix-and-receives-nasdaq-initial-listing-approval.html",
+      "source": "GlobeNewswire"
+    },
+    {
+      "date": "2026-12-25",
+      "symbol": "ARES",
+      "sector": "financials",
+      "accepted": false,
+      "conviction": 0.3,
+      "rejection": "news is not bullish for this symbol",
+      "rationale": "Acquiring XPLR Infrastructure expands Ares Management's infrastructure footprint, but the brief report omits total deal size, funding details, and fee-earnings accretion, leaving the short-term price impact for the acquirer unclear.\nSubject check: Ares Management is the acquirer buying all publicly traded common units of XPLR Infrastructure for $11.00 per unit in cash.\nKey risk: Investors may view the cash outlay or integration complexity of the infrastructure buyout negatively, pressuring the acquirer's shares.\nNews: \"Ares Management to Acquire XPLR Infrastructure for $11 per Unit in Cash\" \u2014 https://www.prnewswire.com/news-releases/xplr-infrastructure-to-be-acquired-by-ares-for-11-00-per-common-unit-in-cash-302974781.html",
+      "headline": "Ares Management to Acquire XPLR Infrastructure for $11 per Unit in Cash",
+      "url": "https://www.prnewswire.com/news-releases/xplr-infrastructure-to-be-acquired-by-ares-for-11-00-per-common-unit-in-cash-302974781.html",
+      "source": "PR Newswire"
+    },
+    {
+      "date": "2026-12-25",
+      "symbol": "SPEG",
+      "sector": "financials",
+      "accepted": false,
+      "conviction": 0.25,
+      "rejection": "news is not bullish for this symbol",
+      "rationale": "Signing a $600 million de-SPAC merger gives the shell a target, yet without target financials, PIPE backing, or cash terms disclosed, SPAC units rarely sustain gains above trust value.\nSubject check: Silver Pegasus Acquisition Corp. is the SPAC entering into a definitive business combination with International Battery Company.\nKey risk: Heavy shareholder redemptions or market skepticism toward early-stage battery valuations could leave the stock stagnant or trading below trust.\nNews: \"Silver Pegasus Acquisition Corp. Announces $600 Million Business Combination with International Battery Company\" \u2014 https://www.globenewswire.com/news-release/2026/12/23/3427145/0/en/international-battery-company-inc-and-silver-pegasus-acquisition-corp-announce-600-million-business-combination-to-accelerate-turnkey-gigafactory-solutions-and-advanced-battery-tec.html",
+      "headline": "Silver Pegasus Acquisition Corp. Announces $600 Million Business Combination with International Battery Company",
+      "url": "https://www.globenewswire.com/news-release/2026/12/23/3427145/0/en/international-battery-company-inc-and-silver-pegasus-acquisition-corp-announce-600-million-business-combination-to-accelerate-turnkey-gigafactory-solutions-and-advanced-battery-tec.html",
+      "source": "GlobeNewswire"
+    },
+    {
+      "date": "2026-12-25",
+      "symbol": "PRME",
+      "sector": "health care",
+      "accepted": false,
+      "conviction": 0.25,
+      "rejection": "news is not bullish for this symbol",
+      "rationale": "Extending an acquisition closing deadline to February 28, 2027 indicates a delay in completing the deal with no new financial terms or catalysts provided.\nSubject check: Prime Drink Group Corp. agreed to extend the closing deadline for its acquisition of Prime Capital Investments Inc.\nKey risk: Continued delays or eventual termination of the acquisition if closing conditions cannot be met.\nNews: \"Prime Drink Group Agrees to Extension of Deadline to Acquire Prime Capital Investments Inc.\" \u2014 https://www.businesswire.com/newsroom/subject/merger-acquisition",
+      "headline": "Prime Drink Group Agrees to Extension of Deadline to Acquire Prime Capital Investments Inc.",
+      "url": "https://www.businesswire.com/newsroom/subject/merger-acquisition",
+      "source": "Business Wire"
+    },
+    {
+      "date": "2026-12-25",
+      "symbol": "NEE",
+      "sector": "utilities",
+      "accepted": false,
+      "conviction": 0.25,
+      "rejection": "news is not bullish for this symbol",
+      "rationale": "Retaining a minority stake in the XPLR operating partnership clarifies the restructuring of NextEra's affiliate, but the announcement omits financial terms and is unlikely to be material to NextEra Energy's overall valuation.\nSubject check: NextEra Energy's subsidiary is retaining a 30% ownership interest in XPLR Infrastructure's operating partnership as part of the Ares buyout.\nKey risk: Unfavorable implied valuation or ongoing capital commitments tied to the retained 30% operating partnership stake could weigh on sentiment.\nNews: \"Ares Management to Acquire XPLR Infrastructure in Partnership with NextEra Energy\" \u2014 https://www.prnewswire.com/news-releases/xplr-infrastructure-to-be-acquired-by-ares-for-11-00-per-common-unit-in-cash-302974781.html",
+      "headline": "Ares Management to Acquire XPLR Infrastructure in Partnership with NextEra Energy",
+      "url": "https://www.prnewswire.com/news-releases/xplr-infrastructure-to-be-acquired-by-ares-for-11-00-per-common-unit-in-cash-302974781.html",
+      "source": "PR Newswire"
+    },
+    {
+      "date": "2026-12-25",
+      "symbol": "SVAQ",
+      "sector": "technology",
+      "accepted": false,
+      "conviction": 0.2,
+      "rejection": "news is not bullish for this symbol",
+      "rationale": "Receiving shareholder approval is a routine procedural milestone with no disclosed redemption rates or new financial data to attract fresh buyers over the next three days.\nSubject check: Silicon Valley Acquisition Corp. is the SPAC whose shareholders voted to approve its merger with EigenQ.\nKey risk: Once the redemption floor falls away after the vote, low-float volatility and post-approval selling frequently push de-SPAC shares lower.\nNews: \"Silicon Valley Acquisition Corp. Shareholders Approve Business Combination with EigenQ\" \u2014 https://www.prnewswire.com/news-releases/silicon-valley-acquisition-corp-shareholders-approve-business-combination-with-eigenq-302974544.html",
+      "headline": "Silicon Valley Acquisition Corp. Shareholders Approve Business Combination with EigenQ",
+      "url": "https://www.prnewswire.com/news-releases/silicon-valley-acquisition-corp-shareholders-approve-business-combination-with-eigenq-302974544.html",
+      "source": "PR Newswire"
+    },
+    {
+      "date": "2026-12-25",
+      "symbol": "XX",
+      "sector": "unclassified",
+      "accepted": false,
+      "conviction": 0.2,
+      "rejection": "news is not bullish for this symbol",
+      "rationale": "Finalizing full ownership of an existing affiliate is an incremental step, but the absence of disclosed financial terms or earnings impact leaves no clear near-term upside catalyst.\nSubject check: Avante Corp. is the acquirer buying out the remaining 45% minority stake in North Star Support Group.\nKey risk: The purchase price may be value-neutral or already reflected in the share price from earlier stages of the transaction.\nNews: \"Avante Corp. Completes Acquisition of Remaining 45% Interest in North Star Support Group\" \u2014 https://www.globenewswire.com/news-release/2026/12/23/3427156/36577/en/avante-corp-completes-acquisition-of-remaining-45-of-north-star-support-group-nssg.html",
+      "headline": "Avante Corp. Completes Acquisition of Remaining 45% Interest in North Star Support Group",
+      "url": "https://www.globenewswire.com/news-release/2026/12/23/3427156/36577/en/avante-corp-completes-acquisition-of-remaining-45-of-north-star-support-group-nssg.html",
+      "source": "GlobeNewswire"
+    },
+    {
+      "date": "2026-12-25",
+      "symbol": "SUNE",
+      "sector": "technology",
+      "accepted": false,
+      "conviction": 0.2,
+      "rejection": "news is not bullish for this symbol",
+      "rationale": "Closing a small dilutive registered direct offering with participation from a merger partner's major shareholder signals deal alignment, but the financing closing is routine follow-through on an already disclosed, dated event.\nSubject check: SUNation Energy is the issuer closing a $1.974 million registered direct equity offering.\nKey risk: Share dilution from the newly issued equity and potential risk around completing the pending Suniva merger could drive the stock lower.\nNews: \"SUNation Energy Closes $1.974 Million Registered Direct Offering\" \u2014 https://www.globenewswire.com/news-release/2026/12/23/3427104/0/en/sunation-energy-closes-registered-direct-offering-with-institutional-investment-from-key-pending-merger-partner-stockholder-lion-point-capital.html",
+      "headline": "SUNation Energy Closes $1.974 Million Registered Direct Offering",
+      "url": "https://www.globenewswire.com/news-release/2026/12/23/3427104/0/en/sunation-energy-closes-registered-direct-offering-with-institutional-investment-from-key-pending-merger-partner-stockholder-lion-point-capital.html",
+      "source": "GlobeNewswire"
+    },
+    {
+      "date": "2026-12-25",
+      "symbol": "SHEL",
+      "sector": "energy",
+      "accepted": false,
+      "conviction": 0.15,
+      "rejection": "news is not bullish for this symbol",
+      "rationale": "Routine execution of an already announced share buyback program provides no new fundamental information or near-term valuation catalyst.\nSubject check: Shell is executing routine daily share repurchases under its existing buyback program.\nKey risk: Fluctuations in global crude oil and natural gas prices overwhelm any marginal technical support from ongoing buybacks.\nNews: \"Shell Continues Share Buyback Program\" \u2014 https://www.globenewswire.com/news-release/2026/12/24/3427227/0/en/transaction-in-own-shares.html",
+      "headline": "Shell Continues Share Buyback Program",
+      "url": "https://www.globenewswire.com/news-release/2026/12/24/3427227/0/en/transaction-in-own-shares.html",
+      "source": "GlobeNewswire"
+    },
+    {
       "date": "2026-12-23",
       "symbol": "CMPS",
       "sector": "health care",
@@ -235,18 +377,6 @@
     },
     {
       "date": "2026-12-23",
-      "symbol": "OTLY",
-      "sector": "consumer staples",
-      "accepted": false,
-      "conviction": 0.25,
-      "rejection": "news is not bullish for this symbol",
-      "rationale": "Oatly agreed to sell its Greater China unit on the same day Verlinvest extended its tender offer for all Oatly shares to January 13, 2027 for regulatory approvals, but no sale price or financial terms were disclosed. Without valuation figures and with the stock likely anchored by the pending buyout, the near-term price impact is unclear.\nSubject check: Oatly is the seller divesting its Greater China business while also the target of an extended tender offer.\nKey risk: Regulatory delays or failure of the Verlinvest tender offer alongside unfavorable undisclosed divestiture terms.\nNews: \"Oatly Announces Sale of Greater China Business to Local Consortium\" \u2014 https://www.globenewswire.com/news-release/2026/12/22/3425798/0/en/oatly-concludes-strategic-review-with-agreement-to-sell-greater-china-business-and-license-brand-and-ip.html",
-      "headline": "Oatly Announces Sale of Greater China Business to Local Consortium",
-      "url": "https://www.globenewswire.com/news-release/2026/12/22/3425798/0/en/oatly-concludes-strategic-review-with-agreement-to-sell-greater-china-business-and-license-brand-and-ip.html",
-      "source": "GlobeNewswire"
-    },
-    {
-      "date": "2026-12-23",
       "symbol": "PULM",
       "sector": "health care",
       "accepted": false,
@@ -256,6 +386,18 @@
       "headline": "Pulmatrix, Inc. Announces Reverse Stock Split in Connection with the Proposed Merger with Eos SENOLYTIX",
       "url": "https://www.prnewswire.com/news-releases/financial-services-latest-news/acquisitions-mergers-and-takeovers-list/",
       "source": "PR Newswire"
+    },
+    {
+      "date": "2026-12-23",
+      "symbol": "OTLY",
+      "sector": "consumer staples",
+      "accepted": false,
+      "conviction": 0.25,
+      "rejection": "news is not bullish for this symbol",
+      "rationale": "Oatly agreed to sell its Greater China unit on the same day Verlinvest extended its tender offer for all Oatly shares to January 13, 2027 for regulatory approvals, but no sale price or financial terms were disclosed. Without valuation figures and with the stock likely anchored by the pending buyout, the near-term price impact is unclear.\nSubject check: Oatly is the seller divesting its Greater China business while also the target of an extended tender offer.\nKey risk: Regulatory delays or failure of the Verlinvest tender offer alongside unfavorable undisclosed divestiture terms.\nNews: \"Oatly Announces Sale of Greater China Business to Local Consortium\" \u2014 https://www.globenewswire.com/news-release/2026/12/22/3425798/0/en/oatly-concludes-strategic-review-with-agreement-to-sell-greater-china-business-and-license-brand-and-ip.html",
+      "headline": "Oatly Announces Sale of Greater China Business to Local Consortium",
+      "url": "https://www.globenewswire.com/news-release/2026/12/22/3425798/0/en/oatly-concludes-strategic-review-with-agreement-to-sell-greater-china-business-and-license-brand-and-ip.html",
+      "source": "GlobeNewswire"
     },
     {
       "date": "2026-12-23",
@@ -295,18 +437,6 @@
     },
     {
       "date": "2026-12-23",
-      "symbol": "SNES",
-      "sector": "materials",
-      "accepted": false,
-      "conviction": 0.1,
-      "rejection": "news is not bullish for this symbol",
-      "rationale": "Expanding an external marketing services agreement without any revenue figures, contract values, or sales results is a routine promotional announcement with no near-term valuation catalyst.\nSubject check: SenesTech is the company expanding a marketing services agreement with vendor Sandstrom Partners.\nKey risk: Increased marketing expenses without corresponding revenue growth could widen operating losses.\nNews: \"SenesTech Expands Engagement with Sandstrom Partners to Advance Commercialization Strategy\" \u2014 https://www.globenewswire.com/news-release/2026/12/22/3426394/0/en/senestech-expands-sandstrom-partners-engagement-to-advance-commercialization-strategy.html",
-      "headline": "SenesTech Expands Engagement with Sandstrom Partners to Advance Commercialization Strategy",
-      "url": "https://www.globenewswire.com/news-release/2026/12/22/3426394/0/en/senestech-expands-sandstrom-partners-engagement-to-advance-commercialization-strategy.html",
-      "source": "GlobeNewswire"
-    },
-    {
-      "date": "2026-12-23",
       "symbol": "TRUG",
       "sector": "consumer discretionary",
       "accepted": false,
@@ -315,6 +445,18 @@
       "rationale": "The CFO discussed strategy and an earlier acquisition in a promotional audio production with no new financial figures or material disclosures. Paid or promotional media interviews rarely generate sustainable buying demand.\nSubject check: TruGolf Holdings, Inc. is the company whose CFO is giving a strategy interview.\nKey risk: Thin microcap liquidity and promotional fade could push the share price lower immediately after any brief retail attention.\nNews: \"TruGolf Holdings, Inc. CFO Natalie Hirsch Discusses Business Strategy and Polymath Integration\" \u2014 https://www.globenewswire.com/news-release/2026/12/22/3425894/0/en/ibn-announces-cryptocurrencywire-audio-production-featuring-natalie-hirsch-cfo-of-trugolf-holdings-inc.html",
       "headline": "TruGolf Holdings, Inc. CFO Natalie Hirsch Discusses Business Strategy and Polymath Integration",
       "url": "https://www.globenewswire.com/news-release/2026/12/22/3425894/0/en/ibn-announces-cryptocurrencywire-audio-production-featuring-natalie-hirsch-cfo-of-trugolf-holdings-inc.html",
+      "source": "GlobeNewswire"
+    },
+    {
+      "date": "2026-12-23",
+      "symbol": "SNES",
+      "sector": "materials",
+      "accepted": false,
+      "conviction": 0.1,
+      "rejection": "news is not bullish for this symbol",
+      "rationale": "Expanding an external marketing services agreement without any revenue figures, contract values, or sales results is a routine promotional announcement with no near-term valuation catalyst.\nSubject check: SenesTech is the company expanding a marketing services agreement with vendor Sandstrom Partners.\nKey risk: Increased marketing expenses without corresponding revenue growth could widen operating losses.\nNews: \"SenesTech Expands Engagement with Sandstrom Partners to Advance Commercialization Strategy\" \u2014 https://www.globenewswire.com/news-release/2026/12/22/3426394/0/en/senestech-expands-sandstrom-partners-engagement-to-advance-commercialization-strategy.html",
+      "headline": "SenesTech Expands Engagement with Sandstrom Partners to Advance Commercialization Strategy",
+      "url": "https://www.globenewswire.com/news-release/2026/12/22/3426394/0/en/senestech-expands-sandstrom-partners-engagement-to-advance-commercialization-strategy.html",
       "source": "GlobeNewswire"
     },
     {
@@ -523,18 +665,6 @@
     },
     {
       "date": "2026-12-21",
-      "symbol": "COF",
-      "sector": "financials",
-      "accepted": false,
-      "conviction": 0.25,
-      "rejection": "news is not bullish for this symbol",
-      "rationale": "Capital One agreed to buy Cars.com for $993 million in cash, a relatively small deal versus its balance sheet with no disclosed valuation multiples or earnings accretion estimates to support near-term upside.\nSubject check: Capital One is the acquirer in an all-cash agreement to buy Cars.com.\nKey risk: Investors may view a non-bank marketplace acquisition as a distraction or an inefficient use of capital rather than returning cash to shareholders.\nNews: \"Capital One to Acquire Cars.com\" \u2014 https://www.businesswire.com/newsroom/subject/merger-acquisition",
-      "headline": "Capital One to Acquire Cars.com",
-      "url": "https://www.businesswire.com/newsroom/subject/merger-acquisition",
-      "source": "Business Wire"
-    },
-    {
-      "date": "2026-12-21",
       "symbol": "FIGR",
       "sector": "financials",
       "accepted": false,
@@ -544,6 +674,18 @@
       "headline": "Figure Technology Solutions, Inc. Announces CFO Transition and Reaffirms Q4 2026 Guidance",
       "url": "https://www.globenewswire.com/news-release/2026/12/21/3425139/0/en/figure-technology-solutions-appoints-evangelos-perros-as-chief-financial-officer.html",
       "source": "GlobeNewswire"
+    },
+    {
+      "date": "2026-12-21",
+      "symbol": "COF",
+      "sector": "financials",
+      "accepted": false,
+      "conviction": 0.25,
+      "rejection": "news is not bullish for this symbol",
+      "rationale": "Capital One agreed to buy Cars.com for $993 million in cash, a relatively small deal versus its balance sheet with no disclosed valuation multiples or earnings accretion estimates to support near-term upside.\nSubject check: Capital One is the acquirer in an all-cash agreement to buy Cars.com.\nKey risk: Investors may view a non-bank marketplace acquisition as a distraction or an inefficient use of capital rather than returning cash to shareholders.\nNews: \"Capital One to Acquire Cars.com\" \u2014 https://www.businesswire.com/newsroom/subject/merger-acquisition",
+      "headline": "Capital One to Acquire Cars.com",
+      "url": "https://www.businesswire.com/newsroom/subject/merger-acquisition",
+      "source": "Business Wire"
     },
     {
       "date": "2026-12-21",
@@ -703,6 +845,18 @@
     },
     {
       "date": "2026-12-18",
+      "symbol": "SJT",
+      "sector": "financials",
+      "accepted": false,
+      "conviction": 0.1,
+      "rejection": "news is not bullish for this symbol",
+      "rationale": "The trust filed an Item 2.02 Form 8-K on its results of operations, but no figures or commentary are provided in the text. Because the actual performance and distribution amounts are absent, the filing gives no actionable signal.\nSubject check: San Juan Basin Royalty Trust is the filer reporting its own financial results under Item 2.02.\nKey risk: The underlying filing could disclose declining natural gas revenues or higher operating costs that reduce distributions.\nNews: \"SAN JUAN BASIN ROYALTY TRUST: 8-K -- Results of Operations and Financial Condition; Financial Statements and Exhibits\" \u2014 https://www.sec.gov/Archives/edgar/data/319655/000119312526502461/0001193125-26-502461-index.htm",
+      "headline": "SAN JUAN BASIN ROYALTY TRUST: 8-K -- Results of Operations and Financial Condition; Financial Statements and Exhibits",
+      "url": "https://www.sec.gov/Archives/edgar/data/319655/000119312526502461/0001193125-26-502461-index.htm",
+      "source": "SEC EDGAR"
+    },
+    {
+      "date": "2026-12-18",
       "symbol": "PRT",
       "sector": "energy",
       "accepted": false,
@@ -723,18 +877,6 @@
       "rationale": "The trust filed an Item 2.02 Form 8-K regarding results of operations, but no actual financial or distribution figures are included in the text. Without seeing the underlying numbers, there is no basis to judge whether the results are positive or negative.\nSubject check: Cross Timbers Royalty Trust is the filer reporting its own financial results under Item 2.02.\nKey risk: The undisclosed exhibit could report lower oil and gas production or a reduced monthly distribution.\nNews: \"CROSS TIMBERS ROYALTY TRUST: 8-K -- Results of Operations and Financial Condition; Financial Statements and Exhibits\" \u2014 https://www.sec.gov/Archives/edgar/data/881787/000119312526502649/0001193125-26-502649-index.htm",
       "headline": "CROSS TIMBERS ROYALTY TRUST: 8-K -- Results of Operations and Financial Condition; Financial Statements and Exhibits",
       "url": "https://www.sec.gov/Archives/edgar/data/881787/000119312526502649/0001193125-26-502649-index.htm",
-      "source": "SEC EDGAR"
-    },
-    {
-      "date": "2026-12-18",
-      "symbol": "SJT",
-      "sector": "financials",
-      "accepted": false,
-      "conviction": 0.1,
-      "rejection": "news is not bullish for this symbol",
-      "rationale": "The trust filed an Item 2.02 Form 8-K on its results of operations, but no figures or commentary are provided in the text. Because the actual performance and distribution amounts are absent, the filing gives no actionable signal.\nSubject check: San Juan Basin Royalty Trust is the filer reporting its own financial results under Item 2.02.\nKey risk: The underlying filing could disclose declining natural gas revenues or higher operating costs that reduce distributions.\nNews: \"SAN JUAN BASIN ROYALTY TRUST: 8-K -- Results of Operations and Financial Condition; Financial Statements and Exhibits\" \u2014 https://www.sec.gov/Archives/edgar/data/319655/000119312526502461/0001193125-26-502461-index.htm",
-      "headline": "SAN JUAN BASIN ROYALTY TRUST: 8-K -- Results of Operations and Financial Condition; Financial Statements and Exhibits",
-      "url": "https://www.sec.gov/Archives/edgar/data/319655/000119312526502461/0001193125-26-502461-index.htm",
       "source": "SEC EDGAR"
     },
     {
@@ -835,18 +977,6 @@
     },
     {
       "date": "2026-12-17",
-      "symbol": "CSAI",
-      "sector": "technology",
-      "accepted": false,
-      "conviction": 0.25,
-      "rejection": "news is not bullish for this symbol",
-      "rationale": "A cloud security provider abruptly pivoting into helium exploration carries extreme promotional risk and heavy unregistered share dilution.\nSubject check: Cloudastructure agreed to acquire Paramount Helium via unregistered equity issuances.\nKey risk: Microcap speculative retail momentum could briefly push shares higher on promotional marketing.\nNews: \"Cloudastructure, Inc. Announces Agreement to Acquire Paramount Helium, LLC\" \u2014 https://www.globenewswire.com/news-release/2026/12/16/3422826/0/en/cloudastructure-to-acquire-independently-evaluated-helium-portfolio-to-supply-critical-technology-end-markets-including-semiconductor-manufacturing-ai-space-and-medical-technologie.html",
-      "headline": "Cloudastructure, Inc. Announces Agreement to Acquire Paramount Helium, LLC",
-      "url": "https://www.globenewswire.com/news-release/2026/12/16/3422826/0/en/cloudastructure-to-acquire-independently-evaluated-helium-portfolio-to-supply-critical-technology-end-markets-including-semiconductor-manufacturing-ai-space-and-medical-technologie.html",
-      "source": "GlobeNewswire"
-    },
-    {
-      "date": "2026-12-17",
       "symbol": "PANW",
       "sector": "technology",
       "accepted": false,
@@ -856,6 +986,18 @@
       "headline": "Palo Alto Networks Announces Intent to Acquire Clutch Security",
       "url": "https://www.prnewswire.com/news-releases/palo-alto-networks-to-acquire-clutch-security-to-discover-and-secure-all-ai-agent-identities-across-the-enterprise-302970246.html",
       "source": "PR Newswire"
+    },
+    {
+      "date": "2026-12-17",
+      "symbol": "CSAI",
+      "sector": "technology",
+      "accepted": false,
+      "conviction": 0.25,
+      "rejection": "news is not bullish for this symbol",
+      "rationale": "A cloud security provider abruptly pivoting into helium exploration carries extreme promotional risk and heavy unregistered share dilution.\nSubject check: Cloudastructure agreed to acquire Paramount Helium via unregistered equity issuances.\nKey risk: Microcap speculative retail momentum could briefly push shares higher on promotional marketing.\nNews: \"Cloudastructure, Inc. Announces Agreement to Acquire Paramount Helium, LLC\" \u2014 https://www.globenewswire.com/news-release/2026/12/16/3422826/0/en/cloudastructure-to-acquire-independently-evaluated-helium-portfolio-to-supply-critical-technology-end-markets-including-semiconductor-manufacturing-ai-space-and-medical-technologie.html",
+      "headline": "Cloudastructure, Inc. Announces Agreement to Acquire Paramount Helium, LLC",
+      "url": "https://www.globenewswire.com/news-release/2026/12/16/3422826/0/en/cloudastructure-to-acquire-independently-evaluated-helium-portfolio-to-supply-critical-technology-end-markets-including-semiconductor-manufacturing-ai-space-and-medical-technologie.html",
+      "source": "GlobeNewswire"
     },
     {
       "date": "2026-12-17",
@@ -871,18 +1013,6 @@
     },
     {
       "date": "2026-12-17",
-      "symbol": "IRDM",
-      "sector": "communication services",
-      "accepted": false,
-      "conviction": 0.1,
-      "rejection": "news is not bullish for this symbol",
-      "rationale": "The acquisition of Iridium by Rocket Lab has closed and the company is being delisted, eliminating public upside for common shares.\nSubject check: Iridium Communications has been acquired by Rocket Lab and its common stock is being delisted.\nKey risk: Trading has ceased or shares will convert into cash or acquirer equity under fixed merger terms.\nNews: \"Iridium Communications Inc.: 8-K -- Completion of Acquisition or Disposition of Assets; Notice of Delisting or Failure to Satisfy a Continued Listing Rule or Standard; Transfer of Listing; Material Modifications to Rights of Security Holders; Changes in Control of Registrant; Departure of Directors or Certain Officers; Election of Directors; Appointment of Certain Officers: Compensatory Arrangements of Certain Officers; Amendments to Articles of Incorporation or Bylaws; Change in Fiscal Year; Other Events; Financial Statements and Exhibits\" \u2014 https://www.sec.gov/Archives/edgar/data/1418819/000095010326019386/0000950103-26-019386-index.htm",
-      "headline": "Iridium Communications Inc.: 8-K -- Completion of Acquisition or Disposition of Assets; Notice of Delisting or Failure to Satisfy a Continued Listing Rule or Standard; Transfer of Listing; Material Modifications to Rights of Security Holders; Changes in Control of Registrant; Departure of Directors or Certain Officers; Election of Directors; Appointment of Certain Officers: Compensatory Arrangements of Certain Officers; Amendments to Articles of Incorporation or Bylaws; Change in Fiscal Year; Other Events; Financial Statements and Exhibits",
-      "url": "https://www.sec.gov/Archives/edgar/data/1418819/000095010326019386/0000950103-26-019386-index.htm",
-      "source": "SEC EDGAR"
-    },
-    {
-      "date": "2026-12-17",
       "symbol": "IA",
       "sector": "technology",
       "accepted": false,
@@ -891,6 +1021,18 @@
       "rationale": "The filing is a bare Item 2.02 notification with no operational figures, revenue, or earnings data provided to assess direction.\nSubject check: Innovative Solutions & Support filed an 8-K reporting operational results.\nKey risk: Financial results contained in the underlying exhibit could be sharply negative or positive.\nNews: \"INNOVATIVE SOLUTIONS & SUPPORT INC: 8-K -- Results of Operations and Financial Condition; Financial Statements and Exhibits\" \u2014 https://www.sec.gov/Archives/edgar/data/836690/000110465926138117/0001104659-26-138117-index.htm",
       "headline": "INNOVATIVE SOLUTIONS & SUPPORT INC: 8-K -- Results of Operations and Financial Condition; Financial Statements and Exhibits",
       "url": "https://www.sec.gov/Archives/edgar/data/836690/000110465926138117/0001104659-26-138117-index.htm",
+      "source": "SEC EDGAR"
+    },
+    {
+      "date": "2026-12-17",
+      "symbol": "IRDM",
+      "sector": "communication services",
+      "accepted": false,
+      "conviction": 0.1,
+      "rejection": "news is not bullish for this symbol",
+      "rationale": "The acquisition of Iridium by Rocket Lab has closed and the company is being delisted, eliminating public upside for common shares.\nSubject check: Iridium Communications has been acquired by Rocket Lab and its common stock is being delisted.\nKey risk: Trading has ceased or shares will convert into cash or acquirer equity under fixed merger terms.\nNews: \"Iridium Communications Inc.: 8-K -- Completion of Acquisition or Disposition of Assets; Notice of Delisting or Failure to Satisfy a Continued Listing Rule or Standard; Transfer of Listing; Material Modifications to Rights of Security Holders; Changes in Control of Registrant; Departure of Directors or Certain Officers; Election of Directors; Appointment of Certain Officers: Compensatory Arrangements of Certain Officers; Amendments to Articles of Incorporation or Bylaws; Change in Fiscal Year; Other Events; Financial Statements and Exhibits\" \u2014 https://www.sec.gov/Archives/edgar/data/1418819/000095010326019386/0000950103-26-019386-index.htm",
+      "headline": "Iridium Communications Inc.: 8-K -- Completion of Acquisition or Disposition of Assets; Notice of Delisting or Failure to Satisfy a Continued Listing Rule or Standard; Transfer of Listing; Material Modifications to Rights of Security Holders; Changes in Control of Registrant; Departure of Directors or Certain Officers; Election of Directors; Appointment of Certain Officers: Compensatory Arrangements of Certain Officers; Amendments to Articles of Incorporation or Bylaws; Change in Fiscal Year; Other Events; Financial Statements and Exhibits",
+      "url": "https://www.sec.gov/Archives/edgar/data/1418819/000095010326019386/0000950103-26-019386-index.htm",
       "source": "SEC EDGAR"
     },
     {
@@ -1518,8 +1660,8 @@
     }
   ],
   "costs": {
-    "today": 0,
-    "total": 0.3314,
+    "today": 0.0648,
+    "total": 0.3962,
     "byDay": [
       {
         "day": "2026-12-16",
@@ -1556,6 +1698,12 @@
         "amount": 0.0547,
         "inputTokens": 7549,
         "outputTokens": 5795
+      },
+      {
+        "day": "2026-12-25",
+        "amount": 0.0648,
+        "inputTokens": 7152,
+        "outputTokens": 7204
       }
     ]
   },

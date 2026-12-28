@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T21:28:58+00:00",
+  "generatedAt": "2026-12-28T23:40:42+00:00",
   "paperOnly": true,
   "account": {
     "broker": "Alpaca paper",
@@ -8,12 +8,12 @@
     "startingEquity": 100000.0,
     "pnl": 444.8099999999977,
     "pnlPct": 0.004448100000000066,
-    "realised": 459.71000000000004,
+    "realised": 455.32,
     "reachable": true
   },
   "counts": {
-    "openPositions": 1,
-    "completedTrades": 2,
+    "openPositions": 0,
+    "completedTrades": 3,
     "targetTrades": 20,
     "decisions": 96,
     "cycles": 8,
@@ -23,25 +23,17 @@
     "reportsSent": 8
   },
   "compliance": {
-    "largestPositionPct": 0.015026162128237387,
+    "largestPositionPct": 0.0,
     "positionCapPct": 0.05,
     "maxHoldingDays": 3,
-    "overdue": [
-      "KNOP"
-    ],
+    "overdue": [],
     "cashPct": 1.0,
     "cashFloorPct": 0.05,
     "tradingPaused": false,
     "sectorCapPct": 0.3,
     "bannedSectors": [],
-    "sectorExposure": [
-      {
-        "sector": "industrials",
-        "value": 1509.3,
-        "pct": 0.015026162128237387
-      }
-    ],
-    "largestSectorPct": 0.015026162128237387,
+    "sectorExposure": [],
+    "largestSectorPct": 0.0,
     "consideredMix": [
       {
         "sector": "health care",
@@ -112,25 +104,23 @@
       }
     ]
   },
-  "positions": [
+  "positions": [],
+  "closed": [
     {
       "symbol": "KNOP",
       "sector": "industrials",
       "qty": 129,
       "entryPrice": 11.7,
-      "entryValue": 1509.3,
-      "mustExitBy": "2026-12-24",
-      "takeProfit": 12.42,
-      "stopLoss": 11.25,
-      "conviction": 0.65,
-      "pctOfPortfolio": 0.05,
-      "rationale": "Sponsor Knutsen NYK submitted an unsolicited, non-binding $12.50 per unit cash offer for all publicly held common units. Cash buyout proposals from a controlling sponsor typically pull the trading price toward the offer level, though missing pre-offer price context and prior-day publication reduce certainty.\nSubject check: KNOT Offshore Partners is the target of an unsolicited all-cash buyout proposal from its sponsor.\nKey risk: The proposal is non-binding and could be withdrawn, rejected by the conflicts committee, or already priced in since the release date.\nNews: \"KNOT Offshore Partners Receives Unsolicited Buyout Proposal from Knutsen NYK\" \u2014 https://www.businesswire.com/newsroom/industry/energy/oil-gas\nSized at 426 shares (~$5,003, 5.0% of the book).",
+      "exitPrice": 11.6659,
+      "pnl": -4.39,
+      "pnlPct": -0.0029,
+      "reason": "max_holding_days",
+      "entryAt": null,
+      "exitAt": "2026-12-28T14:39:32.705183+00:00",
       "headline": "KNOT Offshore Partners Receives Unsolicited Buyout Proposal from Knutsen NYK",
       "url": "https://www.businesswire.com/newsroom/industry/energy/oil-gas",
       "source": "Business Wire"
-    }
-  ],
-  "closed": [
+    },
     {
       "symbol": "CMPS",
       "sector": "health care",
@@ -1321,9 +1311,9 @@
       "name": "Business Wire",
       "tier": "A",
       "baseWeight": 1.0,
-      "learned": 1.167,
-      "effective": 1.167,
-      "attributed": 1,
+      "learned": 0.987,
+      "effective": 0.987,
+      "attributed": 2,
       "won": 1
     },
     {

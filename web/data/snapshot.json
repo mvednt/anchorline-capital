@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-28T23:40:42+00:00",
+  "generatedAt": "2026-12-29T18:48:18+00:00",
   "paperOnly": true,
   "account": {
     "broker": "Alpaca paper",
-    "equity": 100444.81,
-    "cash": 100444.81,
+    "equity": 100444.69,
+    "cash": 100444.69,
     "startingEquity": 100000.0,
-    "pnl": 444.8099999999977,
-    "pnlPct": 0.004448100000000066,
+    "pnl": 444.6900000000023,
+    "pnlPct": 0.004446900000000031,
     "realised": 455.32,
     "reachable": true
   },
@@ -15,12 +15,12 @@
     "openPositions": 0,
     "completedTrades": 3,
     "targetTrades": 20,
-    "decisions": 96,
-    "cycles": 8,
-    "quietDays": 3,
-    "newsItems": 2882,
+    "decisions": 108,
+    "cycles": 9,
+    "quietDays": 4,
+    "newsItems": 3196,
     "emailsIn": 3,
-    "reportsSent": 8
+    "reportsSent": 9
   },
   "compliance": {
     "largestPositionPct": 0.0,
@@ -37,7 +37,7 @@
     "consideredMix": [
       {
         "sector": "health care",
-        "count": 5
+        "count": 4
       },
       {
         "sector": "consumer staples",
@@ -46,6 +46,10 @@
       {
         "sector": "technology",
         "count": 2
+      },
+      {
+        "sector": "communication services",
+        "count": 1
       },
       {
         "sector": "financials",
@@ -60,7 +64,7 @@
         "count": 1
       }
     ],
-    "consideredCycle": "2026-12-28"
+    "consideredCycle": "2026-12-29"
   },
   "mandate": {
     "version": 2,
@@ -154,15 +158,147 @@
   ],
   "decisions": [
     {
-      "date": "2026-12-28",
+      "date": "2026-12-29",
+      "symbol": "JNJ",
+      "sector": "health care",
+      "accepted": false,
+      "conviction": 0.25,
+      "rejection": "news is not bullish for this symbol",
+      "rationale": "Johnson & Johnson finalized its $2.2 billion upfront acquisition of clinical-stage Ollin Biosciences. Closing a previously expected deal of this size rarely creates an immediate upward re-rating for a mega-cap acquirer over one to three days.\nSubject check: Johnson & Johnson is the acquirer completing the purchase of Ollin Biosciences.\nKey risk: Deal completion was already priced in and the $2.2 billion cash outlay adds near-term R&D expense without immediate revenue.\nNews: \"Johnson & Johnson Completes Acquisition of Ollin Biosciences\" \u2014 https://www.businesswire.com/newsroom/industry/health/pharmaceutical",
+      "headline": "Johnson & Johnson Completes Acquisition of Ollin Biosciences",
+      "url": "https://www.businesswire.com/newsroom/industry/health/pharmaceutical",
+      "source": "Business Wire"
+    },
+    {
+      "date": "2026-12-29",
+      "symbol": "NTWOU",
+      "sector": "technology",
+      "accepted": false,
+      "conviction": 0.2,
+      "rejection": "news is not bullish for this symbol",
+      "rationale": "The filing only contains the generic Item 3.01 title without disclosing whether the event is a delisting notice, a rule deficiency, or a listing transfer. Without details or terms, the price impact is unclear.\nSubject check: Newbury Street II Acquisition Corp is the registrant filing an 8-K regarding its own listing status.\nKey risk: The underlying filing may reveal an involuntary delisting or listing deficiency that triggers immediate selling pressure.\nNews: \"Newbury Street II Acquisition Corp: 8-K -- Notice of Delisting or Failure to Satisfy a Continued Listing Rule or Standard; Transfer of Listing\" \u2014 https://www.sec.gov/Archives/edgar/data/2028027/000118518526006254/0001185185-26-006254-index.htm",
+      "headline": "Newbury Street II Acquisition Corp: 8-K -- Notice of Delisting or Failure to Satisfy a Continued Listing Rule or Standard; Transfer of Listing",
+      "url": "https://www.sec.gov/Archives/edgar/data/2028027/000118518526006254/0001185185-26-006254-index.htm",
+      "source": "SEC EDGAR"
+    },
+    {
+      "date": "2026-12-29",
+      "symbol": "JTAI",
+      "sector": "industrials",
+      "accepted": false,
+      "conviction": 0.2,
+      "rejection": "news is not bullish for this symbol",
+      "rationale": "Only the generic Item 3.01 and Item 5.07 headings are provided, giving no information on the listing matter or the outcome of the shareholder vote. Absent concrete details, no directional trade is justified.\nSubject check: Jet.AI Inc. is the registrant filing an 8-K regarding its listing status and a shareholder vote.\nKey risk: The underlying text may reveal a delisting warning or dilutive shareholder-approved financing measures.\nNews: \"Jet.AI Inc.: 8-K -- Notice of Delisting or Failure to Satisfy a Continued Listing Rule or Standard; Transfer of Listing; Submission of Matters to a Vote of Security Holders; Financial Statements and Exhibits\" \u2014 https://www.sec.gov/Archives/edgar/data/1861622/000149315226058404/0001493152-26-058404-index.htm",
+      "headline": "Jet.AI Inc.: 8-K -- Notice of Delisting or Failure to Satisfy a Continued Listing Rule or Standard; Transfer of Listing; Submission of Matters to a Vote of Security Holders; Financial Statements and Exhibits",
+      "url": "https://www.sec.gov/Archives/edgar/data/1861622/000149315226058404/0001493152-26-058404-index.htm",
+      "source": "SEC EDGAR"
+    },
+    {
+      "date": "2026-12-29",
       "symbol": "MSS",
       "sector": "consumer staples",
       "accepted": false,
-      "conviction": 0.3,
+      "conviction": 0.2,
       "rejection": "news is not bullish for this symbol",
-      "rationale": "Combining an Item 3.01 listing compliance notice with Item 5.02 executive or board changes suggests operational or governance stress, though no specific facts are disclosed in the text.\nSubject check: Maison Solutions Inc. is the filer reporting its own listing status and leadership changes.\nKey risk: The leadership change could be a well-received upgrade or the listing notice could be easily cured, causing shares to rebound.\nNews: \"Maison Solutions Inc.: 8-K -- Notice of Delisting or Failure to Satisfy a Continued Listing Rule or Standard; Transfer of Listing; Departure of Directors or Certain Officers; Election of Directors; Appointment of Certain Officers: Compensatory Arrangements of Certain Officers; Financial Statements and Exhibits\" \u2014 https://www.sec.gov/Archives/edgar/data/1892292/000121390026133097/0001213900-26-133097-index.htm",
+      "rationale": "The excerpt only lists generic Item 3.01 and Item 5.02 headers with no details on the listing issue or who departed or joined. Without the actual filing substance, there is no basis to expect an upward move.\nSubject check: Maison Solutions Inc. is the registrant filing an 8-K regarding its listing status and officer or director changes.\nKey risk: The full filing may disclose a Nasdaq deficiency notice alongside an unexpected executive departure.\nNews: \"Maison Solutions Inc.: 8-K -- Notice of Delisting or Failure to Satisfy a Continued Listing Rule or Standard; Transfer of Listing; Departure of Directors or Certain Officers; Election of Directors; Appointment of Certain Officers: Compensatory Arrangements of Certain Officers; Financial Statements and Exhibits\" \u2014 https://www.sec.gov/Archives/edgar/data/1892292/000121390026133097/0001213900-26-133097-index.htm",
       "headline": "Maison Solutions Inc.: 8-K -- Notice of Delisting or Failure to Satisfy a Continued Listing Rule or Standard; Transfer of Listing; Departure of Directors or Certain Officers; Election of Directors; Appointment of Certain Officers: Compensatory Arrangements of Certain Officers; Financial Statements and Exhibits",
       "url": "https://www.sec.gov/Archives/edgar/data/1892292/000121390026133097/0001213900-26-133097-index.htm",
+      "source": "SEC EDGAR"
+    },
+    {
+      "date": "2026-12-29",
+      "symbol": "GNLX",
+      "sector": "health care",
+      "accepted": false,
+      "conviction": 0.15,
+      "rejection": "news is not bullish for this symbol",
+      "rationale": "The 8-K index indicates Genelux entered a material agreement alongside creating a direct financial obligation and selling unregistered equity securities, but omits all pricing and terms. While financing and dilution events often pressure shares, the absence of actual numbers makes the immediate impact unclear.\nSubject check: Genelux Corp is the registrant reporting a material agreement, financial obligation, and unregistered equity sales.\nKey risk: Discounted unregistered share sales and new debt obligations could dilute existing shareholders and weigh on the stock.\nNews: \"GENELUX Corp: 8-K -- Entry into a Material Definitive Agreement; Creation of a Direct Financial Obligation or an Obligation under an Off-Balance Sheet Arrangement of a Registrant; Unregistered Sales of Equity Securities; Financial Statements and Exhibits\" \u2014 https://www.sec.gov/Archives/edgar/data/1231457/000149315226058414/0001493152-26-058414-index.htm",
+      "headline": "GENELUX Corp: 8-K -- Entry into a Material Definitive Agreement; Creation of a Direct Financial Obligation or an Obligation under an Off-Balance Sheet Arrangement of a Registrant; Unregistered Sales of Equity Securities; Financial Statements and Exhibits",
+      "url": "https://www.sec.gov/Archives/edgar/data/1231457/000149315226058414/0001493152-26-058414-index.htm",
+      "source": "SEC EDGAR"
+    },
+    {
+      "date": "2026-12-29",
+      "symbol": "BHM",
+      "sector": "real estate",
+      "accepted": false,
+      "conviction": 0.15,
+      "rejection": "news is not bullish for this symbol",
+      "rationale": "The item header states that an asset acquisition or disposition closed, but omits whether the company bought or sold assets, the valuation, and the financial impact. Without transaction specifics, the market reaction cannot be judged.\nSubject check: Bluerock Homes Trust, Inc. is the registrant reporting the completion of an asset acquisition or disposition.\nKey risk: The completed transaction may have occurred at an unfavorable valuation or dilutive terms relative to book value.\nNews: \"Bluerock Homes Trust, Inc.: 8-K -- Completion of Acquisition or Disposition of Assets; Financial Statements and Exhibits\" \u2014 https://www.sec.gov/Archives/edgar/data/1903382/000110465926140996/0001104659-26-140996-index.htm",
+      "headline": "Bluerock Homes Trust, Inc.: 8-K -- Completion of Acquisition or Disposition of Assets; Financial Statements and Exhibits",
+      "url": "https://www.sec.gov/Archives/edgar/data/1903382/000110465926140996/0001104659-26-140996-index.htm",
+      "source": "SEC EDGAR"
+    },
+    {
+      "date": "2026-12-29",
+      "symbol": "INUV",
+      "sector": "communication services",
+      "accepted": false,
+      "conviction": 0.1,
+      "rejection": "news is not bullish for this symbol",
+      "rationale": "The 8-K item listing notes a material definitive agreement without disclosing its nature, value, or counterparties, making any directional price expectation impossible.\nSubject check: Inuvo, Inc. is the registrant reporting entry into a material definitive agreement.\nKey risk: The undisclosed agreement could be a dilutive equity issuance or unfavorable commercial contract.\nNews: \"Inuvo, Inc.: 8-K -- Entry into a Material Definitive Agreement; Financial Statements and Exhibits\" \u2014 https://www.sec.gov/Archives/edgar/data/829323/000165495426010873/0001654954-26-010873-index.htm",
+      "headline": "Inuvo, Inc.: 8-K -- Entry into a Material Definitive Agreement; Financial Statements and Exhibits",
+      "url": "https://www.sec.gov/Archives/edgar/data/829323/000165495426010873/0001654954-26-010873-index.htm",
+      "source": "SEC EDGAR"
+    },
+    {
+      "date": "2026-12-29",
+      "symbol": "CYAB",
+      "sector": "technology",
+      "accepted": false,
+      "conviction": 0.1,
+      "rejection": "news is not bullish for this symbol",
+      "rationale": "Only the SEC Form 8-K item headings are provided, leaving the substance, size, and commercial impact of the agreement and financial obligation completely unknown.\nSubject check: Cyabra, Inc. is the registrant entering into a material agreement and financial obligation.\nKey risk: Without filing details, the obligation could reflect distressing financing terms or increased leverage.\nNews: \"CYABRA, INC.: 8-K -- Entry into a Material Definitive Agreement; Creation of a Direct Financial Obligation or an Obligation under an Off-Balance Sheet Arrangement of a Registrant; Financial Statements and Exhibits\" \u2014 https://www.sec.gov/Archives/edgar/data/2032341/000121390026133079/0001213900-26-133079-index.htm",
+      "headline": "CYABRA, INC.: 8-K -- Entry into a Material Definitive Agreement; Creation of a Direct Financial Obligation or an Obligation under an Off-Balance Sheet Arrangement of a Registrant; Financial Statements and Exhibits",
+      "url": "https://www.sec.gov/Archives/edgar/data/2032341/000121390026133079/0001213900-26-133079-index.htm",
+      "source": "SEC EDGAR"
+    },
+    {
+      "date": "2026-12-29",
+      "symbol": "AQB",
+      "sector": "consumer staples",
+      "accepted": false,
+      "conviction": 0.1,
+      "rejection": "news is not bullish for this symbol",
+      "rationale": "The SEC Form 8-K header reports entry into a material agreement and creation of a direct financial obligation, but provides no terms, amounts, or counterparty details to judge whether the event helps or hurts shareholders.\nSubject check: AquaBounty Technologies is the registrant entering into a material agreement and financial obligation.\nKey risk: The undisclosed agreement or financial obligation could involve unfavorable debt terms or shareholder dilution.\nNews: \"AQUABOUNTY TECHNOLOGIES INC: 8-K -- Entry into a Material Definitive Agreement; Creation of a Direct Financial Obligation or an Obligation under an Off-Balance Sheet Arrangement of a Registrant; Financial Statements and Exhibits\" \u2014 https://www.sec.gov/Archives/edgar/data/1603978/000160397826000123/0001603978-26-000123-index.htm",
+      "headline": "AQUABOUNTY TECHNOLOGIES INC: 8-K -- Entry into a Material Definitive Agreement; Creation of a Direct Financial Obligation or an Obligation under an Off-Balance Sheet Arrangement of a Registrant; Financial Statements and Exhibits",
+      "url": "https://www.sec.gov/Archives/edgar/data/1603978/000160397826000123/0001603978-26-000123-index.htm",
+      "source": "SEC EDGAR"
+    },
+    {
+      "date": "2026-12-29",
+      "symbol": "SXTPW",
+      "sector": "health care",
+      "accepted": false,
+      "conviction": 0.1,
+      "rejection": "news is not bullish for this symbol",
+      "rationale": "The filing notice only reveals Item 1.01, Item 8.01, and Item 9.01 headers without providing the actual text or financial figures of the agreement. No directional trade can be justified from index headers alone.\nSubject check: 60 Degrees Pharmaceuticals is the registrant filing the Form 8-K.\nKey risk: The undisclosed agreement could involve dilutive equity or warrant issuance common among micro-cap biotechs.\nNews: \"60 DEGREES PHARMACEUTICALS, INC.: 8-K -- Entry into a Material Definitive Agreement; Other Events; Financial Statements and Exhibits\" \u2014 https://www.sec.gov/Archives/edgar/data/1946563/000121390026133107/0001213900-26-133107-index.htm",
+      "headline": "60 DEGREES PHARMACEUTICALS, INC.: 8-K -- Entry into a Material Definitive Agreement; Other Events; Financial Statements and Exhibits",
+      "url": "https://www.sec.gov/Archives/edgar/data/1946563/000121390026133107/0001213900-26-133107-index.htm",
+      "source": "SEC EDGAR"
+    },
+    {
+      "date": "2026-12-29",
+      "symbol": "TWLVU",
+      "sector": "financials",
+      "accepted": false,
+      "conviction": 0.1,
+      "rejection": "news is not bullish for this symbol",
+      "rationale": "The SEC Form 8-K index only lists Item 1.01 and Item 9.01 without disclosing the counterparty, valuation, or terms of the agreement. Without substantive details, there is no basis to predict near-term price direction.\nSubject check: Twelve Seas Investment Co III is the registrant reporting entry into a material agreement.\nKey risk: The underlying agreement may involve unfavorable financing terms, dilution, or routine administrative arrangements.\nNews: \"Twelve Seas Investment Co III/Cayman: 8-K -- Entry into a Material Definitive Agreement; Financial Statements and Exhibits\" \u2014 https://www.sec.gov/Archives/edgar/data/2052243/000121390026133113/0001213900-26-133113-index.htm",
+      "headline": "Twelve Seas Investment Co III/Cayman: 8-K -- Entry into a Material Definitive Agreement; Financial Statements and Exhibits",
+      "url": "https://www.sec.gov/Archives/edgar/data/2052243/000121390026133113/0001213900-26-133113-index.htm",
+      "source": "SEC EDGAR"
+    },
+    {
+      "date": "2026-12-29",
+      "symbol": "MDXG",
+      "sector": "health care",
+      "accepted": false,
+      "conviction": 0.1,
+      "rejection": "news is not bullish for this symbol",
+      "rationale": "Although the 8-K covers major corporate actions including an asset acquisition or disposition and financing changes, no financial figures or deal terms are included in the text to assess valuation impact.\nSubject check: MiMedx Group, Inc. is the registrant reporting an acquisition or disposition, agreements, and a financial obligation.\nKey risk: The undisclosed transaction and new financial obligation could be value-destructive or poorly received once the full filing details are read.\nNews: \"MIMEDX GROUP, INC.: 8-K -- Entry into a Material Definitive Agreement; Termination of a Material Definitive Agreement; Completion of Acquisition or Disposition of Assets; Creation of a Direct Financial Obligation or an Obligation under an Off-Balance Sheet Arrangement of a Registrant; Regulation FD Disclosure; Other Events; Financial Statements and Exhibits\" \u2014 https://www.sec.gov/Archives/edgar/data/1376339/000137633926000099/0001376339-26-000099-index.htm",
+      "headline": "MIMEDX GROUP, INC.: 8-K -- Entry into a Material Definitive Agreement; Termination of a Material Definitive Agreement; Completion of Acquisition or Disposition of Assets; Creation of a Direct Financial Obligation or an Obligation under an Off-Balance Sheet Arrangement of a Registrant; Regulation FD Disclosure; Other Events; Financial Statements and Exhibits",
+      "url": "https://www.sec.gov/Archives/edgar/data/1376339/000137633926000099/0001376339-26-000099-index.htm",
       "source": "SEC EDGAR"
     },
     {
@@ -179,14 +315,26 @@
     },
     {
       "date": "2026-12-28",
-      "symbol": "NTWOU",
-      "sector": "technology",
+      "symbol": "MSS",
+      "sector": "consumer staples",
+      "accepted": false,
+      "conviction": 0.3,
+      "rejection": "news is not bullish for this symbol",
+      "rationale": "Combining an Item 3.01 listing compliance notice with Item 5.02 executive or board changes suggests operational or governance stress, though no specific facts are disclosed in the text.\nSubject check: Maison Solutions Inc. is the filer reporting its own listing status and leadership changes.\nKey risk: The leadership change could be a well-received upgrade or the listing notice could be easily cured, causing shares to rebound.\nNews: \"Maison Solutions Inc.: 8-K -- Notice of Delisting or Failure to Satisfy a Continued Listing Rule or Standard; Transfer of Listing; Departure of Directors or Certain Officers; Election of Directors; Appointment of Certain Officers: Compensatory Arrangements of Certain Officers; Financial Statements and Exhibits\" \u2014 https://www.sec.gov/Archives/edgar/data/1892292/000121390026133097/0001213900-26-133097-index.htm",
+      "headline": "Maison Solutions Inc.: 8-K -- Notice of Delisting or Failure to Satisfy a Continued Listing Rule or Standard; Transfer of Listing; Departure of Directors or Certain Officers; Election of Directors; Appointment of Certain Officers: Compensatory Arrangements of Certain Officers; Financial Statements and Exhibits",
+      "url": "https://www.sec.gov/Archives/edgar/data/1892292/000121390026133097/0001213900-26-133097-index.htm",
+      "source": "SEC EDGAR"
+    },
+    {
+      "date": "2026-12-28",
+      "symbol": "JTAI",
+      "sector": "industrials",
       "accepted": false,
       "conviction": 0.25,
       "rejection": "news is not bullish for this symbol",
-      "rationale": "An Item 3.01 filing typically signals a Nasdaq listing deficiency or delisting notice, which hurts investor confidence and liquidity, though the bare filing header provides no details.\nSubject check: Newbury Street II Acquisition Corp is the issuer reporting its own Item 3.01 listing status event.\nKey risk: The filing could relate to a routine voluntary listing transfer or a minor remediable notice rather than an imminent delisting.\nNews: \"Newbury Street II Acquisition Corp: 8-K -- Notice of Delisting or Failure to Satisfy a Continued Listing Rule or Standard; Transfer of Listing\" \u2014 https://www.sec.gov/Archives/edgar/data/2028027/000118518526006254/0001185185-26-006254-index.htm",
-      "headline": "Newbury Street II Acquisition Corp: 8-K -- Notice of Delisting or Failure to Satisfy a Continued Listing Rule or Standard; Transfer of Listing",
-      "url": "https://www.sec.gov/Archives/edgar/data/2028027/000118518526006254/0001185185-26-006254-index.htm",
+      "rationale": "An Item 3.01 filing alongside a shareholder vote typically reflects listing rule non-compliance or a reverse split approval process, but the summary omits all specific terms and outcomes.\nSubject check: Jet.AI Inc. is the issuer filing an 8-K on its own listing status and shareholder vote results.\nKey risk: The filing could report regained compliance or a favorable listing transfer that pushes the stock higher.\nNews: \"Jet.AI Inc.: 8-K -- Notice of Delisting or Failure to Satisfy a Continued Listing Rule or Standard; Transfer of Listing; Submission of Matters to a Vote of Security Holders; Financial Statements and Exhibits\" \u2014 https://www.sec.gov/Archives/edgar/data/1861622/000149315226058404/0001493152-26-058404-index.htm",
+      "headline": "Jet.AI Inc.: 8-K -- Notice of Delisting or Failure to Satisfy a Continued Listing Rule or Standard; Transfer of Listing; Submission of Matters to a Vote of Security Holders; Financial Statements and Exhibits",
+      "url": "https://www.sec.gov/Archives/edgar/data/1861622/000149315226058404/0001493152-26-058404-index.htm",
       "source": "SEC EDGAR"
     },
     {
@@ -203,14 +351,14 @@
     },
     {
       "date": "2026-12-28",
-      "symbol": "JTAI",
-      "sector": "industrials",
+      "symbol": "NTWOU",
+      "sector": "technology",
       "accepted": false,
       "conviction": 0.25,
       "rejection": "news is not bullish for this symbol",
-      "rationale": "An Item 3.01 filing alongside a shareholder vote typically reflects listing rule non-compliance or a reverse split approval process, but the summary omits all specific terms and outcomes.\nSubject check: Jet.AI Inc. is the issuer filing an 8-K on its own listing status and shareholder vote results.\nKey risk: The filing could report regained compliance or a favorable listing transfer that pushes the stock higher.\nNews: \"Jet.AI Inc.: 8-K -- Notice of Delisting or Failure to Satisfy a Continued Listing Rule or Standard; Transfer of Listing; Submission of Matters to a Vote of Security Holders; Financial Statements and Exhibits\" \u2014 https://www.sec.gov/Archives/edgar/data/1861622/000149315226058404/0001493152-26-058404-index.htm",
-      "headline": "Jet.AI Inc.: 8-K -- Notice of Delisting or Failure to Satisfy a Continued Listing Rule or Standard; Transfer of Listing; Submission of Matters to a Vote of Security Holders; Financial Statements and Exhibits",
-      "url": "https://www.sec.gov/Archives/edgar/data/1861622/000149315226058404/0001493152-26-058404-index.htm",
+      "rationale": "An Item 3.01 filing typically signals a Nasdaq listing deficiency or delisting notice, which hurts investor confidence and liquidity, though the bare filing header provides no details.\nSubject check: Newbury Street II Acquisition Corp is the issuer reporting its own Item 3.01 listing status event.\nKey risk: The filing could relate to a routine voluntary listing transfer or a minor remediable notice rather than an imminent delisting.\nNews: \"Newbury Street II Acquisition Corp: 8-K -- Notice of Delisting or Failure to Satisfy a Continued Listing Rule or Standard; Transfer of Listing\" \u2014 https://www.sec.gov/Archives/edgar/data/2028027/000118518526006254/0001185185-26-006254-index.htm",
+      "headline": "Newbury Street II Acquisition Corp: 8-K -- Notice of Delisting or Failure to Satisfy a Continued Listing Rule or Standard; Transfer of Listing",
+      "url": "https://www.sec.gov/Archives/edgar/data/2028027/000118518526006254/0001185185-26-006254-index.htm",
       "source": "SEC EDGAR"
     },
     {
@@ -275,18 +423,6 @@
     },
     {
       "date": "2026-12-28",
-      "symbol": "SXTPW",
-      "sector": "health care",
-      "accepted": false,
-      "conviction": 0.05,
-      "rejection": "news is not bullish for this symbol",
-      "rationale": "No substantive details, numbers, or agreement terms are provided beyond the generic Form 8-K item headers, offering no basis for a directional move.\nSubject check: 60 Degrees Pharmaceuticals is the registrant filing the Form 8-K for a material agreement and other events.\nKey risk: The underlying agreement could be a dilutive capital raise or warrant modification that impairs warrant value.\nNews: \"60 DEGREES PHARMACEUTICALS, INC.: 8-K -- Entry into a Material Definitive Agreement; Other Events; Financial Statements and Exhibits\" \u2014 https://www.sec.gov/Archives/edgar/data/1946563/000121390026133107/0001213900-26-133107-index.htm",
-      "headline": "60 DEGREES PHARMACEUTICALS, INC.: 8-K -- Entry into a Material Definitive Agreement; Other Events; Financial Statements and Exhibits",
-      "url": "https://www.sec.gov/Archives/edgar/data/1946563/000121390026133107/0001213900-26-133107-index.htm",
-      "source": "SEC EDGAR"
-    },
-    {
-      "date": "2026-12-28",
       "symbol": "TWLVU",
       "sector": "financials",
       "accepted": false,
@@ -295,6 +431,18 @@
       "rationale": "The SEC filing summary lists only an Item 1.01 header without disclosing the counterparty, deal terms, or financial figures needed to assess value.\nSubject check: Twelve Seas Investment Co III is the registrant reporting entry into a material definitive agreement.\nKey risk: The undisclosed agreement could involve unfavorable financing terms, dilution, or routine administrative updates with no positive catalyst.\nNews: \"Twelve Seas Investment Co III/Cayman: 8-K -- Entry into a Material Definitive Agreement; Financial Statements and Exhibits\" \u2014 https://www.sec.gov/Archives/edgar/data/2052243/000121390026133113/0001213900-26-133113-index.htm",
       "headline": "Twelve Seas Investment Co III/Cayman: 8-K -- Entry into a Material Definitive Agreement; Financial Statements and Exhibits",
       "url": "https://www.sec.gov/Archives/edgar/data/2052243/000121390026133113/0001213900-26-133113-index.htm",
+      "source": "SEC EDGAR"
+    },
+    {
+      "date": "2026-12-28",
+      "symbol": "SXTPW",
+      "sector": "health care",
+      "accepted": false,
+      "conviction": 0.05,
+      "rejection": "news is not bullish for this symbol",
+      "rationale": "No substantive details, numbers, or agreement terms are provided beyond the generic Form 8-K item headers, offering no basis for a directional move.\nSubject check: 60 Degrees Pharmaceuticals is the registrant filing the Form 8-K for a material agreement and other events.\nKey risk: The underlying agreement could be a dilutive capital raise or warrant modification that impairs warrant value.\nNews: \"60 DEGREES PHARMACEUTICALS, INC.: 8-K -- Entry into a Material Definitive Agreement; Other Events; Financial Statements and Exhibits\" \u2014 https://www.sec.gov/Archives/edgar/data/1946563/000121390026133107/0001213900-26-133107-index.htm",
+      "headline": "60 DEGREES PHARMACEUTICALS, INC.: 8-K -- Entry into a Material Definitive Agreement; Other Events; Financial Statements and Exhibits",
+      "url": "https://www.sec.gov/Archives/edgar/data/1946563/000121390026133107/0001213900-26-133107-index.htm",
       "source": "SEC EDGAR"
     },
     {
@@ -359,15 +507,15 @@
     },
     {
       "date": "2026-12-25",
-      "symbol": "PRME",
-      "sector": "health care",
+      "symbol": "NEE",
+      "sector": "utilities",
       "accepted": false,
       "conviction": 0.25,
       "rejection": "news is not bullish for this symbol",
-      "rationale": "Extending an acquisition closing deadline to February 28, 2027 indicates a delay in completing the deal with no new financial terms or catalysts provided.\nSubject check: Prime Drink Group Corp. agreed to extend the closing deadline for its acquisition of Prime Capital Investments Inc.\nKey risk: Continued delays or eventual termination of the acquisition if closing conditions cannot be met.\nNews: \"Prime Drink Group Agrees to Extension of Deadline to Acquire Prime Capital Investments Inc.\" \u2014 https://www.businesswire.com/newsroom/subject/merger-acquisition",
-      "headline": "Prime Drink Group Agrees to Extension of Deadline to Acquire Prime Capital Investments Inc.",
-      "url": "https://www.businesswire.com/newsroom/subject/merger-acquisition",
-      "source": "Business Wire"
+      "rationale": "Retaining a minority stake in the XPLR operating partnership clarifies the restructuring of NextEra's affiliate, but the announcement omits financial terms and is unlikely to be material to NextEra Energy's overall valuation.\nSubject check: NextEra Energy's subsidiary is retaining a 30% ownership interest in XPLR Infrastructure's operating partnership as part of the Ares buyout.\nKey risk: Unfavorable implied valuation or ongoing capital commitments tied to the retained 30% operating partnership stake could weigh on sentiment.\nNews: \"Ares Management to Acquire XPLR Infrastructure in Partnership with NextEra Energy\" \u2014 https://www.prnewswire.com/news-releases/xplr-infrastructure-to-be-acquired-by-ares-for-11-00-per-common-unit-in-cash-302974781.html",
+      "headline": "Ares Management to Acquire XPLR Infrastructure in Partnership with NextEra Energy",
+      "url": "https://www.prnewswire.com/news-releases/xplr-infrastructure-to-be-acquired-by-ares-for-11-00-per-common-unit-in-cash-302974781.html",
+      "source": "PR Newswire"
     },
     {
       "date": "2026-12-25",
@@ -383,15 +531,15 @@
     },
     {
       "date": "2026-12-25",
-      "symbol": "NEE",
-      "sector": "utilities",
+      "symbol": "PRME",
+      "sector": "health care",
       "accepted": false,
       "conviction": 0.25,
       "rejection": "news is not bullish for this symbol",
-      "rationale": "Retaining a minority stake in the XPLR operating partnership clarifies the restructuring of NextEra's affiliate, but the announcement omits financial terms and is unlikely to be material to NextEra Energy's overall valuation.\nSubject check: NextEra Energy's subsidiary is retaining a 30% ownership interest in XPLR Infrastructure's operating partnership as part of the Ares buyout.\nKey risk: Unfavorable implied valuation or ongoing capital commitments tied to the retained 30% operating partnership stake could weigh on sentiment.\nNews: \"Ares Management to Acquire XPLR Infrastructure in Partnership with NextEra Energy\" \u2014 https://www.prnewswire.com/news-releases/xplr-infrastructure-to-be-acquired-by-ares-for-11-00-per-common-unit-in-cash-302974781.html",
-      "headline": "Ares Management to Acquire XPLR Infrastructure in Partnership with NextEra Energy",
-      "url": "https://www.prnewswire.com/news-releases/xplr-infrastructure-to-be-acquired-by-ares-for-11-00-per-common-unit-in-cash-302974781.html",
-      "source": "PR Newswire"
+      "rationale": "Extending an acquisition closing deadline to February 28, 2027 indicates a delay in completing the deal with no new financial terms or catalysts provided.\nSubject check: Prime Drink Group Corp. agreed to extend the closing deadline for its acquisition of Prime Capital Investments Inc.\nKey risk: Continued delays or eventual termination of the acquisition if closing conditions cannot be met.\nNews: \"Prime Drink Group Agrees to Extension of Deadline to Acquire Prime Capital Investments Inc.\" \u2014 https://www.businesswire.com/newsroom/subject/merger-acquisition",
+      "headline": "Prime Drink Group Agrees to Extension of Deadline to Acquire Prime Capital Investments Inc.",
+      "url": "https://www.businesswire.com/newsroom/subject/merger-acquisition",
+      "source": "Business Wire"
     },
     {
       "date": "2026-12-25",
@@ -635,6 +783,18 @@
     },
     {
       "date": "2026-12-22",
+      "symbol": "VSNT",
+      "sector": "communication services",
+      "accepted": false,
+      "conviction": 0.3,
+      "rejection": "news is not bullish for this symbol",
+      "rationale": "AI Media Investments agreed to acquire all of Versant Media Group's Class B shares, signaling a significant ownership shift. Because no purchase price, premium, or operational impact is disclosed, the near-term directional effect on publicly traded shares is unclear.\nSubject check: Versant Media Group is the company whose issued and outstanding Class B shares are being acquired.\nKey risk: The private Class B block transaction may occur at a discount or reflect an exiting holder without benefiting common shareholders.\nNews: \"AI Media Investments to Acquire Significant Stake in Versant Media Group, Inc.\" \u2014 https://www.prnewswire.com/news-releases/access-industries-affiliate-to-buy-brccs-versant-stake-302973614.html",
+      "headline": "AI Media Investments to Acquire Significant Stake in Versant Media Group, Inc.",
+      "url": "https://www.prnewswire.com/news-releases/access-industries-affiliate-to-buy-brccs-versant-stake-302973614.html",
+      "source": "PR Newswire"
+    },
+    {
+      "date": "2026-12-22",
       "symbol": "NTWO",
       "sector": "technology",
       "accepted": false,
@@ -647,15 +807,15 @@
     },
     {
       "date": "2026-12-22",
-      "symbol": "VSNT",
-      "sector": "communication services",
+      "symbol": "OTLY",
+      "sector": "consumer staples",
       "accepted": false,
-      "conviction": 0.3,
+      "conviction": 0.25,
       "rejection": "news is not bullish for this symbol",
-      "rationale": "AI Media Investments agreed to acquire all of Versant Media Group's Class B shares, signaling a significant ownership shift. Because no purchase price, premium, or operational impact is disclosed, the near-term directional effect on publicly traded shares is unclear.\nSubject check: Versant Media Group is the company whose issued and outstanding Class B shares are being acquired.\nKey risk: The private Class B block transaction may occur at a discount or reflect an exiting holder without benefiting common shareholders.\nNews: \"AI Media Investments to Acquire Significant Stake in Versant Media Group, Inc.\" \u2014 https://www.prnewswire.com/news-releases/access-industries-affiliate-to-buy-brccs-versant-stake-302973614.html",
-      "headline": "AI Media Investments to Acquire Significant Stake in Versant Media Group, Inc.",
-      "url": "https://www.prnewswire.com/news-releases/access-industries-affiliate-to-buy-brccs-versant-stake-302973614.html",
-      "source": "PR Newswire"
+      "rationale": "Oatly agreed to divest its Greater China business following a strategic review, but no deal price or financial terms are disclosed. With Verlinvest also extending its existing tender offer for Oatly shares to January 2027, upside over the next one to three days is unclear.\nSubject check: Oatly Group AB is selling its Greater China business and licensing its brand and IP to a local consortium.\nKey risk: Deal proceeds disappoint expectations or regulatory approvals for the broader Verlinvest tender offer face delays.\nNews: \"Oatly Announces Sale of Greater China Business to Local Consortium\" \u2014 https://www.globenewswire.com/news-release/2026/12/22/3425798/0/en/oatly-concludes-strategic-review-with-agreement-to-sell-greater-china-business-and-license-brand-and-ip.html",
+      "headline": "Oatly Announces Sale of Greater China Business to Local Consortium",
+      "url": "https://www.globenewswire.com/news-release/2026/12/22/3425798/0/en/oatly-concludes-strategic-review-with-agreement-to-sell-greater-china-business-and-license-brand-and-ip.html",
+      "source": "GlobeNewswire"
     },
     {
       "date": "2026-12-22",
@@ -671,18 +831,6 @@
     },
     {
       "date": "2026-12-22",
-      "symbol": "MLCI",
-      "sector": "financials",
-      "accepted": false,
-      "conviction": 0.25,
-      "rejection": "news is not bullish for this symbol",
-      "rationale": "Mount Logan Capital and affiliates initiated a $7.00 per share cash tender offer for up to 1,975,000 shares of RWAY, a modest $13.8 million maximum commitment shared across multiple purchasers. Buying a minority stake at a fixed cash price offers no clear near-term upside catalyst for MLCI itself.\nSubject check: Mount Logan Capital Inc. is one of the buyers launching a partial cash tender offer for Runway Growth Finance Corp. shares.\nKey risk: MLCI ties up capital in RWAY shares that could decline below the $7.00 tender price.\nNews: \"Mount Logan Capital Inc. and Affiliates Commence Tender Offer for Runway Growth Finance Corp. Shares\" \u2014 https://www.prnewswire.com/news-releases/runway-growth-capital-bc-partners-credit-mount-logan-and-affiliated-purchasers-commence-tender-offer-for-initially-up-to-1-975-000-shares-of-runway-growth-finance-corp-nasdaq-rway-at-7-00-per-share-in-cash-302972822.html",
-      "headline": "Mount Logan Capital Inc. and Affiliates Commence Tender Offer for Runway Growth Finance Corp. Shares",
-      "url": "https://www.prnewswire.com/news-releases/runway-growth-capital-bc-partners-credit-mount-logan-and-affiliated-purchasers-commence-tender-offer-for-initially-up-to-1-975-000-shares-of-runway-growth-finance-corp-nasdaq-rway-at-7-00-per-share-in-cash-302972822.html",
-      "source": "PR Newswire"
-    },
-    {
-      "date": "2026-12-22",
       "symbol": "RIO",
       "sector": "materials",
       "accepted": false,
@@ -695,15 +843,15 @@
     },
     {
       "date": "2026-12-22",
-      "symbol": "OTLY",
-      "sector": "consumer staples",
+      "symbol": "MLCI",
+      "sector": "financials",
       "accepted": false,
       "conviction": 0.25,
       "rejection": "news is not bullish for this symbol",
-      "rationale": "Oatly agreed to divest its Greater China business following a strategic review, but no deal price or financial terms are disclosed. With Verlinvest also extending its existing tender offer for Oatly shares to January 2027, upside over the next one to three days is unclear.\nSubject check: Oatly Group AB is selling its Greater China business and licensing its brand and IP to a local consortium.\nKey risk: Deal proceeds disappoint expectations or regulatory approvals for the broader Verlinvest tender offer face delays.\nNews: \"Oatly Announces Sale of Greater China Business to Local Consortium\" \u2014 https://www.globenewswire.com/news-release/2026/12/22/3425798/0/en/oatly-concludes-strategic-review-with-agreement-to-sell-greater-china-business-and-license-brand-and-ip.html",
-      "headline": "Oatly Announces Sale of Greater China Business to Local Consortium",
-      "url": "https://www.globenewswire.com/news-release/2026/12/22/3425798/0/en/oatly-concludes-strategic-review-with-agreement-to-sell-greater-china-business-and-license-brand-and-ip.html",
-      "source": "GlobeNewswire"
+      "rationale": "Mount Logan Capital and affiliates initiated a $7.00 per share cash tender offer for up to 1,975,000 shares of RWAY, a modest $13.8 million maximum commitment shared across multiple purchasers. Buying a minority stake at a fixed cash price offers no clear near-term upside catalyst for MLCI itself.\nSubject check: Mount Logan Capital Inc. is one of the buyers launching a partial cash tender offer for Runway Growth Finance Corp. shares.\nKey risk: MLCI ties up capital in RWAY shares that could decline below the $7.00 tender price.\nNews: \"Mount Logan Capital Inc. and Affiliates Commence Tender Offer for Runway Growth Finance Corp. Shares\" \u2014 https://www.prnewswire.com/news-releases/runway-growth-capital-bc-partners-credit-mount-logan-and-affiliated-purchasers-commence-tender-offer-for-initially-up-to-1-975-000-shares-of-runway-growth-finance-corp-nasdaq-rway-at-7-00-per-share-in-cash-302972822.html",
+      "headline": "Mount Logan Capital Inc. and Affiliates Commence Tender Offer for Runway Growth Finance Corp. Shares",
+      "url": "https://www.prnewswire.com/news-releases/runway-growth-capital-bc-partners-credit-mount-logan-and-affiliated-purchasers-commence-tender-offer-for-initially-up-to-1-975-000-shares-of-runway-growth-finance-corp-nasdaq-rway-at-7-00-per-share-in-cash-302972822.html",
+      "source": "PR Newswire"
     },
     {
       "date": "2026-12-22",
@@ -839,18 +987,6 @@
     },
     {
       "date": "2026-12-21",
-      "symbol": "APO",
-      "sector": "financials",
-      "accepted": false,
-      "conviction": 0.1,
-      "rejection": "news is not about this company",
-      "rationale": "A plaintiff law firm is investigating potential conflicts involving Apollo's role as a financier in Thrive Holdings' proposed acquisition of ADT. Apollo is acting as a lender on another company's transaction, and boilerplate pre-vote law firm notices rarely affect a financier's share price.\nSubject check: Apollo Global Management is named only as a financier on ADT's proposed sale in a shareholder law firm inquiry.\nKey risk: The inquiry escalates into formal litigation against Apollo that delays financing fees or creates reputational headwinds.\nNews: \"Law Firm Investigates Apollo Global Management's Role in ADT Inc. Acquisition\" \u2014 https://www.globenewswire.com/news-release/2026/12/21/3425297/0/en/adt-update-julie-holleman-investigates-proposed-15-3-billion-sale-ahead-of-upcoming-stockholder-vote.html",
-      "headline": "Law Firm Investigates Apollo Global Management's Role in ADT Inc. Acquisition",
-      "url": "https://www.globenewswire.com/news-release/2026/12/21/3425297/0/en/adt-update-julie-holleman-investigates-proposed-15-3-billion-sale-ahead-of-upcoming-stockholder-vote.html",
-      "source": "GlobeNewswire"
-    },
-    {
-      "date": "2026-12-21",
       "symbol": "BX",
       "sector": "financials",
       "accepted": false,
@@ -860,6 +996,18 @@
       "headline": "Blackstone Digital Infrastructure Trust Completes $5 Billion Acquisition of Data Center Portfolio",
       "url": "https://www.businesswire.com/newsroom/subject/merger-acquisition",
       "source": "Business Wire"
+    },
+    {
+      "date": "2026-12-21",
+      "symbol": "APO",
+      "sector": "financials",
+      "accepted": false,
+      "conviction": 0.1,
+      "rejection": "news is not about this company",
+      "rationale": "A plaintiff law firm is investigating potential conflicts involving Apollo's role as a financier in Thrive Holdings' proposed acquisition of ADT. Apollo is acting as a lender on another company's transaction, and boilerplate pre-vote law firm notices rarely affect a financier's share price.\nSubject check: Apollo Global Management is named only as a financier on ADT's proposed sale in a shareholder law firm inquiry.\nKey risk: The inquiry escalates into formal litigation against Apollo that delays financing fees or creates reputational headwinds.\nNews: \"Law Firm Investigates Apollo Global Management's Role in ADT Inc. Acquisition\" \u2014 https://www.globenewswire.com/news-release/2026/12/21/3425297/0/en/adt-update-julie-holleman-investigates-proposed-15-3-billion-sale-ahead-of-upcoming-stockholder-vote.html",
+      "headline": "Law Firm Investigates Apollo Global Management's Role in ADT Inc. Acquisition",
+      "url": "https://www.globenewswire.com/news-release/2026/12/21/3425297/0/en/adt-update-julie-holleman-investigates-proposed-15-3-billion-sale-ahead-of-upcoming-stockholder-vote.html",
+      "source": "GlobeNewswire"
     },
     {
       "date": "2026-12-21",
@@ -1786,8 +1934,8 @@
     }
   ],
   "costs": {
-    "today": 0.0441,
-    "total": 0.44029999999999997,
+    "today": 0.0496,
+    "total": 0.4899,
     "byDay": [
       {
         "day": "2026-12-16",
@@ -1836,6 +1984,12 @@
         "amount": 0.0441,
         "inputTokens": 7486,
         "outputTokens": 4384
+      },
+      {
+        "day": "2026-12-29",
+        "amount": 0.0496,
+        "inputTokens": 7442,
+        "outputTokens": 5128
       }
     ]
   },

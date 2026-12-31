@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T01:30:55+00:00",
+  "generatedAt": "2026-12-31T18:42:57+00:00",
   "paperOnly": true,
   "account": {
     "broker": "Alpaca paper",
@@ -15,12 +15,12 @@
     "openPositions": 0,
     "completedTrades": 3,
     "targetTrades": 20,
-    "decisions": 120,
-    "cycles": 10,
-    "quietDays": 5,
-    "newsItems": 3492,
+    "decisions": 132,
+    "cycles": 11,
+    "quietDays": 6,
+    "newsItems": 3818,
     "emailsIn": 3,
-    "reportsSent": 10
+    "reportsSent": 11
   },
   "compliance": {
     "largestPositionPct": 0.0,
@@ -36,15 +36,15 @@
     "largestSectorPct": 0.0,
     "consideredMix": [
       {
-        "sector": "consumer discretionary",
-        "count": 2
-      },
-      {
         "sector": "financials",
+        "count": 4
+      },
+      {
+        "sector": "industrials",
         "count": 2
       },
       {
-        "sector": "health care",
+        "sector": "technology",
         "count": 2
       },
       {
@@ -52,23 +52,15 @@
         "count": 2
       },
       {
-        "sector": "communication services",
-        "count": 1
-      },
-      {
-        "sector": "industrials",
+        "sector": "health care",
         "count": 1
       },
       {
         "sector": "materials",
         "count": 1
-      },
-      {
-        "sector": "technology",
-        "count": 1
       }
     ],
-    "consideredCycle": "2026-12-30"
+    "consideredCycle": "2026-12-31"
   },
   "mandate": {
     "version": 2,
@@ -162,6 +154,150 @@
   ],
   "decisions": [
     {
+      "date": "2026-12-31",
+      "symbol": "RMBI",
+      "sector": "financials",
+      "accepted": false,
+      "conviction": 0.75,
+      "rejection": "news is not bullish for this symbol",
+      "rationale": "An Item 2.06 filing denotes material non-cash impairment charges on company assets, directly reducing book value and likely impacting upcoming earnings.\nSubject check: Richmond Mutual Bancorporation filed an 8-K disclosing material asset impairments.\nKey risk: Impairments may already be anticipated by the market or minor relative to overall tangible equity.\nNews: \"Richmond Mutual Bancorporation, Inc.: 8-K -- Material Impairments; Regulation FD Disclosure\" \u2014 https://www.sec.gov/Archives/edgar/data/1767837/000162828026081545/0001628280-26-081545-index.htm",
+      "headline": "Richmond Mutual Bancorporation, Inc.: 8-K -- Material Impairments; Regulation FD Disclosure",
+      "url": "https://www.sec.gov/Archives/edgar/data/1767837/000162828026081545/0001628280-26-081545-index.htm",
+      "source": "SEC EDGAR"
+    },
+    {
+      "date": "2026-12-31",
+      "symbol": "EFOI",
+      "sector": "technology",
+      "accepted": false,
+      "conviction": 0.65,
+      "rejection": "news is not bullish for this symbol",
+      "rationale": "Unregistered sales of equity securities (Item 3.02) typically signal shareholder dilution or discounted private financing, exerting downward pressure on the stock.\nSubject check: Energy Focus filed an 8-K disclosing unregistered sales of equity securities alongside a definitive agreement.\nKey risk: Proceeds could fund highly accretive growth or an acquisition that investors view favorably.\nNews: \"ENERGY FOCUS, INC/DE: 8-K -- Entry into a Material Definitive Agreement; Unregistered Sales of Equity Securities; Financial Statements and Exhibits\" \u2014 https://www.sec.gov/Archives/edgar/data/924168/000162828026081478/0001628280-26-081478-index.htm",
+      "headline": "ENERGY FOCUS, INC/DE: 8-K -- Entry into a Material Definitive Agreement; Unregistered Sales of Equity Securities; Financial Statements and Exhibits",
+      "url": "https://www.sec.gov/Archives/edgar/data/924168/000162828026081478/0001628280-26-081478-index.htm",
+      "source": "SEC EDGAR"
+    },
+    {
+      "date": "2026-12-31",
+      "symbol": "RZLV",
+      "sector": "technology",
+      "accepted": false,
+      "conviction": 0.55,
+      "rejection": "conviction below the mandate floor",
+      "rationale": "The company guided to roughly $500 million in exit ARR and over sixfold revenue growth, showing substantial commercial scaling. However, preliminary forward-looking statements released on New Year's Eve lack audited depth and require caution.\nSubject check: Rezolve AI released preliminary full-year 2026 financial metrics and forward guidance.\nKey risk: Preliminary ARR figures may fail to translate into GAAP earnings or cash flow, leading to skepticism.\nNews: \"Rezolve AI Announces Preliminary 2026 Financial Results and Strategic Growth Outlook\" \u2014 https://www.globenewswire.com/news-release/2026/12/31/3428861/0/en/rezolve-ai-expects-exit-arr-of-approximately-500-million-as-2026-revenue-grows-more-than-sixfold-positioning-company-for-profitable-growth-in-2027.html",
+      "headline": "Rezolve AI Announces Preliminary 2026 Financial Results and Strategic Growth Outlook",
+      "url": "https://www.globenewswire.com/news-release/2026/12/31/3428861/0/en/rezolve-ai-expects-exit-arr-of-approximately-500-million-as-2026-revenue-grows-more-than-sixfold-positioning-company-for-profitable-growth-in-2027.html",
+      "source": "GlobeNewswire"
+    },
+    {
+      "date": "2026-12-31",
+      "symbol": "DIV",
+      "sector": "unclassified",
+      "accepted": false,
+      "conviction": 0.5,
+      "rejection": "news is not bullish for this symbol",
+      "rationale": "Trading halts and delisting of debt securities point to capital restructuring or debt maturity rather than an equity buying opportunity.\nSubject check: Diversified Royalty Corp.'s listed debentures were halted pending delisting.\nKey risk: Debenture delisting could signal broader balance sheet distress, and this strategy only takes long positions.\nNews: \"CIRO Implements Trading Halt on Diversified Royalty Corp. Debentures\" \u2014 https://www.globenewswire.com/news-release/2026/12/30/3428501/0/en/canadian-investment-regulatory-organization-trading-halt-div-db-a.html",
+      "headline": "CIRO Implements Trading Halt on Diversified Royalty Corp. Debentures",
+      "url": "https://www.globenewswire.com/news-release/2026/12/30/3428501/0/en/canadian-investment-regulatory-organization-trading-halt-div-db-a.html",
+      "source": "GlobeNewswire"
+    },
+    {
+      "date": "2026-12-31",
+      "symbol": "OPFI",
+      "sector": "financials",
+      "accepted": false,
+      "conviction": 0.45,
+      "rejection": "news is not bullish for this symbol",
+      "rationale": "The planned acquisition has fallen through and OppFi must pay a $1.46 million termination settlement.\nSubject check: OppFi mutually terminated its planned acquisition and agreed to pay a termination settlement.\nKey risk: Investors may welcome the preservation of capital from an abandoned bank acquisition, dampening the negative price reaction.\nNews: \"OppFi and BNCCORP Mutually Terminate Acquisition Agreement\" \u2014 https://www.prnewswire.com/news-releases/bnccorp-and-oppfi-mutually-terminate-acquisition-agreement-302976697.html",
+      "headline": "OppFi and BNCCORP Mutually Terminate Acquisition Agreement",
+      "url": "https://www.prnewswire.com/news-releases/bnccorp-and-oppfi-mutually-terminate-acquisition-agreement-302976697.html",
+      "source": "PR Newswire"
+    },
+    {
+      "date": "2026-12-31",
+      "symbol": "AIDX",
+      "sector": "industrials",
+      "accepted": false,
+      "conviction": 0.45,
+      "rejection": "conviction below the mandate floor",
+      "rationale": "Customer orders exceeding $1.0 million and showing over 150% growth represent strong top-line demand for a micro-cap company.\nSubject check: 20/20 Biolabs announced fourth quarter order intake figures.\nKey risk: Orders are not yet recognized revenue, and the absolute dollar amount remains very small.\nNews: \"20/20 Biolabs, Inc. Reports Over $1.0 Million in Fourth Quarter 2026 Orders\" \u2014 https://www.globenewswire.com/news-release/2026/12/30/3428521/0/en/20-20-biolabs-reports-more-than-1-0-million-in-fourth-quarter-2026-orders-more-than-150-growth-over-the-prior-year-period.html",
+      "headline": "20/20 Biolabs, Inc. Reports Over $1.0 Million in Fourth Quarter 2026 Orders",
+      "url": "https://www.globenewswire.com/news-release/2026/12/30/3428521/0/en/20-20-biolabs-reports-more-than-1-0-million-in-fourth-quarter-2026-orders-more-than-150-growth-over-the-prior-year-period.html",
+      "source": "GlobeNewswire"
+    },
+    {
+      "date": "2026-12-31",
+      "symbol": "INBS",
+      "sector": "health care",
+      "accepted": false,
+      "conviction": 0.3,
+      "rejection": "news is not bullish for this symbol",
+      "rationale": "While the acquisition expands commercial footprint in drug testing, no transaction terms, purchase price, or financing structure were disclosed.\nSubject check: Intelligent Bio Solutions is the acquirer entering a definitive agreement to purchase SMARTOX.\nKey risk: Financing terms could reveal significant shareholder dilution given microcap acquisition practices.\nNews: \"Intelligent Bio Solutions Inc. to Acquire Smart Sales, LLC (d/b/a SMARTOX)\" \u2014 https://www.globenewswire.com/news-release/2026/12/31/3428837/0/en/intelligent-bio-solutions-signs-definitive-agreement-to-acquire-smartox-strengthening-u-s-foothold-in-non-invasive-drug-testing.html",
+      "headline": "Intelligent Bio Solutions Inc. to Acquire Smart Sales, LLC (d/b/a SMARTOX)",
+      "url": "https://www.globenewswire.com/news-release/2026/12/31/3428837/0/en/intelligent-bio-solutions-signs-definitive-agreement-to-acquire-smartox-strengthening-u-s-foothold-in-non-invasive-drug-testing.html",
+      "source": "GlobeNewswire"
+    },
+    {
+      "date": "2026-12-31",
+      "symbol": "BPAC",
+      "sector": "financials",
+      "accepted": false,
+      "conviction": 0.25,
+      "rejection": "news is not bullish for this symbol",
+      "rationale": "Shareholder approval of a SPAC merger is an expected procedural milestone that rarely drives sustained upside.\nSubject check: Blueport Acquisition Ltd is the SPAC entity whose shareholders approved the business combination.\nKey risk: High redemptions and subsequent post-merger dilution typically put downward pressure on de-SPAC equities.\nNews: \"Blueport Acquisition Ltd Shareholders Approve Business Combination with SINGAUTO Inc.\" \u2014 https://www.prnewswire.com/news-releases/blueport-acquisition-ltd-and-singauto-inc-announce-shareholder-approval-of-business-combination-302976778.html",
+      "headline": "Blueport Acquisition Ltd Shareholders Approve Business Combination with SINGAUTO Inc.",
+      "url": "https://www.prnewswire.com/news-releases/blueport-acquisition-ltd-and-singauto-inc-announce-shareholder-approval-of-business-combination-302976778.html",
+      "source": "PR Newswire"
+    },
+    {
+      "date": "2026-12-31",
+      "symbol": "MAGN",
+      "sector": "materials",
+      "accepted": false,
+      "conviction": 0.2,
+      "rejection": "news is not bullish for this symbol",
+      "rationale": "The filing covers routine governance, executive compensation, or leadership changes without disclosed terms or financial details.\nSubject check: Magnera Corp filed an 8-K concerning executive/director changes and material definitive agreements.\nKey risk: Underlying leadership changes could be due to unexpected turmoil or a strategic pivot.\nNews: \"Magnera Corp: 8-K -- Entry into a Material Definitive Agreement; Departure of Directors or Certain Officers; Election of Directors; Appointment of Certain Officers: Compensatory Arrangements of Certain Officers; Regulation FD Disclosure; Financial Statements and Exhibits\" \u2014 https://www.sec.gov/Archives/edgar/data/41719/000004171926000096/0000041719-26-000096-index.htm",
+      "headline": "Magnera Corp: 8-K -- Entry into a Material Definitive Agreement; Departure of Directors or Certain Officers; Election of Directors; Appointment of Certain Officers: Compensatory Arrangements of Certain Officers; Regulation FD Disclosure; Financial Statements and Exhibits",
+      "url": "https://www.sec.gov/Archives/edgar/data/41719/000004171926000096/0000041719-26-000096-index.htm",
+      "source": "SEC EDGAR"
+    },
+    {
+      "date": "2026-12-31",
+      "symbol": "CAML",
+      "sector": "unclassified",
+      "accepted": false,
+      "conviction": 0.2,
+      "rejection": "news is not bullish for this symbol",
+      "rationale": "A standard TR-1 notification disclosing a 3.66% stake does not represent a control bid or unexpected accumulation.\nSubject check: Central Asia Metals PLC is the issuer in which a holder crossed a standard regulatory shareholding threshold.\nKey risk: Routine regulatory holding disclosure provides no economic catalyst for equity appreciation.\nNews: \"Ocean Partners Holdings Limited Discloses Major Holding in Central Asia Metals PLC\" \u2014 https://www.investegate.co.uk/announcement/rns/central-asia-metals--caml/tr-1-notification-of-major-holdings-/9948872",
+      "headline": "Ocean Partners Holdings Limited Discloses Major Holding in Central Asia Metals PLC",
+      "url": "https://www.investegate.co.uk/announcement/rns/central-asia-metals--caml/tr-1-notification-of-major-holdings-/9948872",
+      "source": "Investegate"
+    },
+    {
+      "date": "2026-12-31",
+      "symbol": "CETX",
+      "sector": "industrials",
+      "accepted": false,
+      "conviction": 0.2,
+      "rejection": "news is not bullish for this symbol",
+      "rationale": "The company reported $75.0 million in revenue but provides no comparative figures or earnings metrics to evaluate whether this represents an improvement or beat.\nSubject check: Cemtrex is reporting its own audited full-year financial results.\nKey risk: Lack of profitability and growth context could result in an adverse market reaction once detailed filings are digested.\nNews: \"Cemtrex Reports Audited Fiscal Year 2026 Results\" \u2014 https://www.globenewswire.com/news-release/2026/12/30/3428662/0/en/cemtrex-reports-fiscal-year-2026-results.html",
+      "headline": "Cemtrex Reports Audited Fiscal Year 2026 Results",
+      "url": "https://www.globenewswire.com/news-release/2026/12/30/3428662/0/en/cemtrex-reports-fiscal-year-2026-results.html",
+      "source": "GlobeNewswire"
+    },
+    {
+      "date": "2026-12-31",
+      "symbol": "SAN",
+      "sector": "financials",
+      "accepted": false,
+      "conviction": 0.1,
+      "rejection": "news is not about this company",
+      "rationale": "Santander is merely handling debt instruments connected to a third-party corporate transaction.\nSubject check: Santander is acting as the financing branch/creditor handling a hybrid redemption tied to an acquisition of Mobico.\nKey risk: Not the primary subject of the event.\nNews: \"Banco Santander, S.A. Confirms Hybrid Instrument Redemption Following Mobico Acquisition\" \u2014 https://www.investegate.co.uk/announcement/rns/mobico-group--mcg/hybrid-election/9951493",
+      "headline": "Banco Santander, S.A. Confirms Hybrid Instrument Redemption Following Mobico Acquisition",
+      "url": "https://www.investegate.co.uk/announcement/rns/mobico-group--mcg/hybrid-election/9951493",
+      "source": "Investegate"
+    },
+    {
       "date": "2026-12-30",
       "symbol": "AIDX",
       "sector": "industrials",
@@ -199,14 +335,26 @@
     },
     {
       "date": "2026-12-30",
-      "symbol": "VECA",
-      "sector": "financials",
+      "symbol": "EFOI",
+      "sector": "technology",
       "accepted": false,
       "conviction": 0.15,
       "rejection": "news is not bullish for this symbol",
-      "rationale": "Allowing sponsors to transfer 325,000 founder shares for $3.25 million is a governance and ownership arrangement that creates no new operating value for public shareholders.\nSubject check: Vernal Capital Acquisition Corp. is the SPAC amending its letter agreement for sponsor shares.\nKey risk: Sponsor share transfers may signal insider restructuring or reduced sponsor alignment without improving redemption or deal prospects.\nNews: \"Vernal Capital Acquisition Corp. Enters Into Amendment to Letter Agreement\" \u2014 https://www.globenewswire.com/news-release/2026/12/28/3427874/0/en/vernal-capital-acquisition-corp-announces-entry-into-amendment-no-1-to-letter-agreement.html",
-      "headline": "Vernal Capital Acquisition Corp. Enters Into Amendment to Letter Agreement",
-      "url": "https://www.globenewswire.com/news-release/2026/12/28/3427874/0/en/vernal-capital-acquisition-corp-announces-entry-into-amendment-no-1-to-letter-agreement.html",
+      "rationale": "The filing excerpt lists only generic Form 8-K item headers for a material agreement and an unregistered sale of equity securities without disclosing terms, dollar amounts, or counterparties.\nSubject check: Energy Focus, Inc. is the registrant reporting an agreement and equity sale on Form 8-K.\nKey risk: Unregistered equity issuances frequently involve discounted pricing or warrants that dilute existing shareholders and pressure the stock.\nNews: \"ENERGY FOCUS, INC/DE: 8-K -- Entry into a Material Definitive Agreement; Unregistered Sales of Equity Securities; Financial Statements and Exhibits\" \u2014 https://www.sec.gov/Archives/edgar/data/924168/000162828026081478/0001628280-26-081478-index.htm",
+      "headline": "ENERGY FOCUS, INC/DE: 8-K -- Entry into a Material Definitive Agreement; Unregistered Sales of Equity Securities; Financial Statements and Exhibits",
+      "url": "https://www.sec.gov/Archives/edgar/data/924168/000162828026081478/0001628280-26-081478-index.htm",
+      "source": "SEC EDGAR"
+    },
+    {
+      "date": "2026-12-30",
+      "symbol": "AZIO",
+      "sector": "consumer discretionary",
+      "accepted": false,
+      "conviction": 0.15,
+      "rejection": "news is not bullish for this symbol",
+      "rationale": "A non-binding letter of intent to buy a 5% minority stake using $10 million in stock is both tentative and potentially dilutive to existing shareholders. Promotional framing around AI and energy infrastructure without binding commitments or disclosed cash flows does not justify a trade.\nSubject check: AZIO AI Holdings is the prospective buyer under the non-binding letter of intent.\nKey risk: Share dilution from issuing stock for an illiquid minority stake, or the non-binding deal falling through.\nNews: \"AZIO AI Holdings, Inc. Announces Letter of Intent to Acquire 5% Stake in TexOil Holdings Inc.\" \u2014 https://www.globenewswire.com/news-release/2026/12/28/3427693/0/en/azio-ai-holdings-enters-letter-of-intent-to-acquire-5-of-texoil-holdings-inc-at-a-200-million-third-party-valuation-advancing-its-gas-to-compute-strategy-land-power-then-ai.html",
+      "headline": "AZIO AI Holdings, Inc. Announces Letter of Intent to Acquire 5% Stake in TexOil Holdings Inc.",
+      "url": "https://www.globenewswire.com/news-release/2026/12/28/3427693/0/en/azio-ai-holdings-enters-letter-of-intent-to-acquire-5-of-texoil-holdings-inc-at-a-200-million-third-party-valuation-advancing-its-gas-to-compute-strategy-land-power-then-ai.html",
       "source": "GlobeNewswire"
     },
     {
@@ -223,38 +371,14 @@
     },
     {
       "date": "2026-12-30",
-      "symbol": "AZIO",
-      "sector": "consumer discretionary",
+      "symbol": "VECA",
+      "sector": "financials",
       "accepted": false,
       "conviction": 0.15,
       "rejection": "news is not bullish for this symbol",
-      "rationale": "A non-binding letter of intent to buy a 5% minority stake using $10 million in stock is both tentative and potentially dilutive to existing shareholders. Promotional framing around AI and energy infrastructure without binding commitments or disclosed cash flows does not justify a trade.\nSubject check: AZIO AI Holdings is the prospective buyer under the non-binding letter of intent.\nKey risk: Share dilution from issuing stock for an illiquid minority stake, or the non-binding deal falling through.\nNews: \"AZIO AI Holdings, Inc. Announces Letter of Intent to Acquire 5% Stake in TexOil Holdings Inc.\" \u2014 https://www.globenewswire.com/news-release/2026/12/28/3427693/0/en/azio-ai-holdings-enters-letter-of-intent-to-acquire-5-of-texoil-holdings-inc-at-a-200-million-third-party-valuation-advancing-its-gas-to-compute-strategy-land-power-then-ai.html",
-      "headline": "AZIO AI Holdings, Inc. Announces Letter of Intent to Acquire 5% Stake in TexOil Holdings Inc.",
-      "url": "https://www.globenewswire.com/news-release/2026/12/28/3427693/0/en/azio-ai-holdings-enters-letter-of-intent-to-acquire-5-of-texoil-holdings-inc-at-a-200-million-third-party-valuation-advancing-its-gas-to-compute-strategy-land-power-then-ai.html",
-      "source": "GlobeNewswire"
-    },
-    {
-      "date": "2026-12-30",
-      "symbol": "EFOI",
-      "sector": "technology",
-      "accepted": false,
-      "conviction": 0.15,
-      "rejection": "news is not bullish for this symbol",
-      "rationale": "The filing excerpt lists only generic Form 8-K item headers for a material agreement and an unregistered sale of equity securities without disclosing terms, dollar amounts, or counterparties.\nSubject check: Energy Focus, Inc. is the registrant reporting an agreement and equity sale on Form 8-K.\nKey risk: Unregistered equity issuances frequently involve discounted pricing or warrants that dilute existing shareholders and pressure the stock.\nNews: \"ENERGY FOCUS, INC/DE: 8-K -- Entry into a Material Definitive Agreement; Unregistered Sales of Equity Securities; Financial Statements and Exhibits\" \u2014 https://www.sec.gov/Archives/edgar/data/924168/000162828026081478/0001628280-26-081478-index.htm",
-      "headline": "ENERGY FOCUS, INC/DE: 8-K -- Entry into a Material Definitive Agreement; Unregistered Sales of Equity Securities; Financial Statements and Exhibits",
-      "url": "https://www.sec.gov/Archives/edgar/data/924168/000162828026081478/0001628280-26-081478-index.htm",
-      "source": "SEC EDGAR"
-    },
-    {
-      "date": "2026-12-30",
-      "symbol": "DIV",
-      "sector": "unclassified",
-      "accepted": false,
-      "conviction": 0.1,
-      "rejection": "news is not bullish for this symbol",
-      "rationale": "The regulatory notice announces a trading halt pending delisting of Diversified Royalty Corp.'s debentures without stating whether this stems from a routine redemption, maturity, or financial distress. Absent the underlying reason, there is no actionable bullish catalyst for the stock.\nSubject check: Diversified Royalty Corp. is the issuer of the 6.00% debentures being halted pending delisting.\nKey risk: If the debenture delisting reflects credit distress or covenant issues rather than a routine redemption, common equity could sell off.\nNews: \"CIRO Implements Trading Halt on Diversified Royalty Corp. Debentures\" \u2014 https://www.globenewswire.com/news-release/2026/12/30/3428501/0/en/canadian-investment-regulatory-organization-trading-halt-div-db-a.html",
-      "headline": "CIRO Implements Trading Halt on Diversified Royalty Corp. Debentures",
-      "url": "https://www.globenewswire.com/news-release/2026/12/30/3428501/0/en/canadian-investment-regulatory-organization-trading-halt-div-db-a.html",
+      "rationale": "Allowing sponsors to transfer 325,000 founder shares for $3.25 million is a governance and ownership arrangement that creates no new operating value for public shareholders.\nSubject check: Vernal Capital Acquisition Corp. is the SPAC amending its letter agreement for sponsor shares.\nKey risk: Sponsor share transfers may signal insider restructuring or reduced sponsor alignment without improving redemption or deal prospects.\nNews: \"Vernal Capital Acquisition Corp. Enters Into Amendment to Letter Agreement\" \u2014 https://www.globenewswire.com/news-release/2026/12/28/3427874/0/en/vernal-capital-acquisition-corp-announces-entry-into-amendment-no-1-to-letter-agreement.html",
+      "headline": "Vernal Capital Acquisition Corp. Enters Into Amendment to Letter Agreement",
+      "url": "https://www.globenewswire.com/news-release/2026/12/28/3427874/0/en/vernal-capital-acquisition-corp-announces-entry-into-amendment-no-1-to-letter-agreement.html",
       "source": "GlobeNewswire"
     },
     {
@@ -292,6 +416,18 @@
       "headline": "Teucrium Commodity Trust: 8-K -- Entry into a Material Definitive Agreement; Notice of Delisting or Failure to Satisfy a Continued Listing Rule or Standard; Transfer of Listing; Departure of Directors or Certain Officers; Election of Directors; Appointment of Certain Officers: Compensatory Arrangements of Certain Officers; Regulation FD Disclosure; Financial Statements and Exhibits",
       "url": "https://www.sec.gov/Archives/edgar/data/1471824/000199937126028663/0001999371-26-028663-index.htm",
       "source": "SEC EDGAR"
+    },
+    {
+      "date": "2026-12-30",
+      "symbol": "DIV",
+      "sector": "unclassified",
+      "accepted": false,
+      "conviction": 0.1,
+      "rejection": "news is not bullish for this symbol",
+      "rationale": "The regulatory notice announces a trading halt pending delisting of Diversified Royalty Corp.'s debentures without stating whether this stems from a routine redemption, maturity, or financial distress. Absent the underlying reason, there is no actionable bullish catalyst for the stock.\nSubject check: Diversified Royalty Corp. is the issuer of the 6.00% debentures being halted pending delisting.\nKey risk: If the debenture delisting reflects credit distress or covenant issues rather than a routine redemption, common equity could sell off.\nNews: \"CIRO Implements Trading Halt on Diversified Royalty Corp. Debentures\" \u2014 https://www.globenewswire.com/news-release/2026/12/30/3428501/0/en/canadian-investment-regulatory-organization-trading-halt-div-db-a.html",
+      "headline": "CIRO Implements Trading Halt on Diversified Royalty Corp. Debentures",
+      "url": "https://www.globenewswire.com/news-release/2026/12/30/3428501/0/en/canadian-investment-regulatory-organization-trading-halt-div-db-a.html",
+      "source": "GlobeNewswire"
     },
     {
       "date": "2026-12-30",
@@ -355,18 +491,6 @@
     },
     {
       "date": "2026-12-29",
-      "symbol": "GNLX",
-      "sector": "health care",
-      "accepted": false,
-      "conviction": 0.15,
-      "rejection": "news is not bullish for this symbol",
-      "rationale": "The 8-K index indicates Genelux entered a material agreement alongside creating a direct financial obligation and selling unregistered equity securities, but omits all pricing and terms. While financing and dilution events often pressure shares, the absence of actual numbers makes the immediate impact unclear.\nSubject check: Genelux Corp is the registrant reporting a material agreement, financial obligation, and unregistered equity sales.\nKey risk: Discounted unregistered share sales and new debt obligations could dilute existing shareholders and weigh on the stock.\nNews: \"GENELUX Corp: 8-K -- Entry into a Material Definitive Agreement; Creation of a Direct Financial Obligation or an Obligation under an Off-Balance Sheet Arrangement of a Registrant; Unregistered Sales of Equity Securities; Financial Statements and Exhibits\" \u2014 https://www.sec.gov/Archives/edgar/data/1231457/000149315226058414/0001493152-26-058414-index.htm",
-      "headline": "GENELUX Corp: 8-K -- Entry into a Material Definitive Agreement; Creation of a Direct Financial Obligation or an Obligation under an Off-Balance Sheet Arrangement of a Registrant; Unregistered Sales of Equity Securities; Financial Statements and Exhibits",
-      "url": "https://www.sec.gov/Archives/edgar/data/1231457/000149315226058414/0001493152-26-058414-index.htm",
-      "source": "SEC EDGAR"
-    },
-    {
-      "date": "2026-12-29",
       "symbol": "BHM",
       "sector": "real estate",
       "accepted": false,
@@ -375,6 +499,18 @@
       "rationale": "The item header states that an asset acquisition or disposition closed, but omits whether the company bought or sold assets, the valuation, and the financial impact. Without transaction specifics, the market reaction cannot be judged.\nSubject check: Bluerock Homes Trust, Inc. is the registrant reporting the completion of an asset acquisition or disposition.\nKey risk: The completed transaction may have occurred at an unfavorable valuation or dilutive terms relative to book value.\nNews: \"Bluerock Homes Trust, Inc.: 8-K -- Completion of Acquisition or Disposition of Assets; Financial Statements and Exhibits\" \u2014 https://www.sec.gov/Archives/edgar/data/1903382/000110465926140996/0001104659-26-140996-index.htm",
       "headline": "Bluerock Homes Trust, Inc.: 8-K -- Completion of Acquisition or Disposition of Assets; Financial Statements and Exhibits",
       "url": "https://www.sec.gov/Archives/edgar/data/1903382/000110465926140996/0001104659-26-140996-index.htm",
+      "source": "SEC EDGAR"
+    },
+    {
+      "date": "2026-12-29",
+      "symbol": "GNLX",
+      "sector": "health care",
+      "accepted": false,
+      "conviction": 0.15,
+      "rejection": "news is not bullish for this symbol",
+      "rationale": "The 8-K index indicates Genelux entered a material agreement alongside creating a direct financial obligation and selling unregistered equity securities, but omits all pricing and terms. While financing and dilution events often pressure shares, the absence of actual numbers makes the immediate impact unclear.\nSubject check: Genelux Corp is the registrant reporting a material agreement, financial obligation, and unregistered equity sales.\nKey risk: Discounted unregistered share sales and new debt obligations could dilute existing shareholders and weigh on the stock.\nNews: \"GENELUX Corp: 8-K -- Entry into a Material Definitive Agreement; Creation of a Direct Financial Obligation or an Obligation under an Off-Balance Sheet Arrangement of a Registrant; Unregistered Sales of Equity Securities; Financial Statements and Exhibits\" \u2014 https://www.sec.gov/Archives/edgar/data/1231457/000149315226058414/0001493152-26-058414-index.htm",
+      "headline": "GENELUX Corp: 8-K -- Entry into a Material Definitive Agreement; Creation of a Direct Financial Obligation or an Obligation under an Off-Balance Sheet Arrangement of a Registrant; Unregistered Sales of Equity Securities; Financial Statements and Exhibits",
+      "url": "https://www.sec.gov/Archives/edgar/data/1231457/000149315226058414/0001493152-26-058414-index.htm",
       "source": "SEC EDGAR"
     },
     {
@@ -391,26 +527,14 @@
     },
     {
       "date": "2026-12-29",
-      "symbol": "MDXG",
-      "sector": "health care",
+      "symbol": "AQB",
+      "sector": "consumer staples",
       "accepted": false,
       "conviction": 0.1,
       "rejection": "news is not bullish for this symbol",
-      "rationale": "Although the 8-K covers major corporate actions including an asset acquisition or disposition and financing changes, no financial figures or deal terms are included in the text to assess valuation impact.\nSubject check: MiMedx Group, Inc. is the registrant reporting an acquisition or disposition, agreements, and a financial obligation.\nKey risk: The undisclosed transaction and new financial obligation could be value-destructive or poorly received once the full filing details are read.\nNews: \"MIMEDX GROUP, INC.: 8-K -- Entry into a Material Definitive Agreement; Termination of a Material Definitive Agreement; Completion of Acquisition or Disposition of Assets; Creation of a Direct Financial Obligation or an Obligation under an Off-Balance Sheet Arrangement of a Registrant; Regulation FD Disclosure; Other Events; Financial Statements and Exhibits\" \u2014 https://www.sec.gov/Archives/edgar/data/1376339/000137633926000099/0001376339-26-000099-index.htm",
-      "headline": "MIMEDX GROUP, INC.: 8-K -- Entry into a Material Definitive Agreement; Termination of a Material Definitive Agreement; Completion of Acquisition or Disposition of Assets; Creation of a Direct Financial Obligation or an Obligation under an Off-Balance Sheet Arrangement of a Registrant; Regulation FD Disclosure; Other Events; Financial Statements and Exhibits",
-      "url": "https://www.sec.gov/Archives/edgar/data/1376339/000137633926000099/0001376339-26-000099-index.htm",
-      "source": "SEC EDGAR"
-    },
-    {
-      "date": "2026-12-29",
-      "symbol": "INUV",
-      "sector": "communication services",
-      "accepted": false,
-      "conviction": 0.1,
-      "rejection": "news is not bullish for this symbol",
-      "rationale": "The 8-K item listing notes a material definitive agreement without disclosing its nature, value, or counterparties, making any directional price expectation impossible.\nSubject check: Inuvo, Inc. is the registrant reporting entry into a material definitive agreement.\nKey risk: The undisclosed agreement could be a dilutive equity issuance or unfavorable commercial contract.\nNews: \"Inuvo, Inc.: 8-K -- Entry into a Material Definitive Agreement; Financial Statements and Exhibits\" \u2014 https://www.sec.gov/Archives/edgar/data/829323/000165495426010873/0001654954-26-010873-index.htm",
-      "headline": "Inuvo, Inc.: 8-K -- Entry into a Material Definitive Agreement; Financial Statements and Exhibits",
-      "url": "https://www.sec.gov/Archives/edgar/data/829323/000165495426010873/0001654954-26-010873-index.htm",
+      "rationale": "The SEC Form 8-K header reports entry into a material agreement and creation of a direct financial obligation, but provides no terms, amounts, or counterparty details to judge whether the event helps or hurts shareholders.\nSubject check: AquaBounty Technologies is the registrant entering into a material agreement and financial obligation.\nKey risk: The undisclosed agreement or financial obligation could involve unfavorable debt terms or shareholder dilution.\nNews: \"AQUABOUNTY TECHNOLOGIES INC: 8-K -- Entry into a Material Definitive Agreement; Creation of a Direct Financial Obligation or an Obligation under an Off-Balance Sheet Arrangement of a Registrant; Financial Statements and Exhibits\" \u2014 https://www.sec.gov/Archives/edgar/data/1603978/000160397826000123/0001603978-26-000123-index.htm",
+      "headline": "AQUABOUNTY TECHNOLOGIES INC: 8-K -- Entry into a Material Definitive Agreement; Creation of a Direct Financial Obligation or an Obligation under an Off-Balance Sheet Arrangement of a Registrant; Financial Statements and Exhibits",
+      "url": "https://www.sec.gov/Archives/edgar/data/1603978/000160397826000123/0001603978-26-000123-index.htm",
       "source": "SEC EDGAR"
     },
     {
@@ -427,14 +551,26 @@
     },
     {
       "date": "2026-12-29",
-      "symbol": "AQB",
-      "sector": "consumer staples",
+      "symbol": "INUV",
+      "sector": "communication services",
       "accepted": false,
       "conviction": 0.1,
       "rejection": "news is not bullish for this symbol",
-      "rationale": "The SEC Form 8-K header reports entry into a material agreement and creation of a direct financial obligation, but provides no terms, amounts, or counterparty details to judge whether the event helps or hurts shareholders.\nSubject check: AquaBounty Technologies is the registrant entering into a material agreement and financial obligation.\nKey risk: The undisclosed agreement or financial obligation could involve unfavorable debt terms or shareholder dilution.\nNews: \"AQUABOUNTY TECHNOLOGIES INC: 8-K -- Entry into a Material Definitive Agreement; Creation of a Direct Financial Obligation or an Obligation under an Off-Balance Sheet Arrangement of a Registrant; Financial Statements and Exhibits\" \u2014 https://www.sec.gov/Archives/edgar/data/1603978/000160397826000123/0001603978-26-000123-index.htm",
-      "headline": "AQUABOUNTY TECHNOLOGIES INC: 8-K -- Entry into a Material Definitive Agreement; Creation of a Direct Financial Obligation or an Obligation under an Off-Balance Sheet Arrangement of a Registrant; Financial Statements and Exhibits",
-      "url": "https://www.sec.gov/Archives/edgar/data/1603978/000160397826000123/0001603978-26-000123-index.htm",
+      "rationale": "The 8-K item listing notes a material definitive agreement without disclosing its nature, value, or counterparties, making any directional price expectation impossible.\nSubject check: Inuvo, Inc. is the registrant reporting entry into a material definitive agreement.\nKey risk: The undisclosed agreement could be a dilutive equity issuance or unfavorable commercial contract.\nNews: \"Inuvo, Inc.: 8-K -- Entry into a Material Definitive Agreement; Financial Statements and Exhibits\" \u2014 https://www.sec.gov/Archives/edgar/data/829323/000165495426010873/0001654954-26-010873-index.htm",
+      "headline": "Inuvo, Inc.: 8-K -- Entry into a Material Definitive Agreement; Financial Statements and Exhibits",
+      "url": "https://www.sec.gov/Archives/edgar/data/829323/000165495426010873/0001654954-26-010873-index.htm",
+      "source": "SEC EDGAR"
+    },
+    {
+      "date": "2026-12-29",
+      "symbol": "MDXG",
+      "sector": "health care",
+      "accepted": false,
+      "conviction": 0.1,
+      "rejection": "news is not bullish for this symbol",
+      "rationale": "Although the 8-K covers major corporate actions including an asset acquisition or disposition and financing changes, no financial figures or deal terms are included in the text to assess valuation impact.\nSubject check: MiMedx Group, Inc. is the registrant reporting an acquisition or disposition, agreements, and a financial obligation.\nKey risk: The undisclosed transaction and new financial obligation could be value-destructive or poorly received once the full filing details are read.\nNews: \"MIMEDX GROUP, INC.: 8-K -- Entry into a Material Definitive Agreement; Termination of a Material Definitive Agreement; Completion of Acquisition or Disposition of Assets; Creation of a Direct Financial Obligation or an Obligation under an Off-Balance Sheet Arrangement of a Registrant; Regulation FD Disclosure; Other Events; Financial Statements and Exhibits\" \u2014 https://www.sec.gov/Archives/edgar/data/1376339/000137633926000099/0001376339-26-000099-index.htm",
+      "headline": "MIMEDX GROUP, INC.: 8-K -- Entry into a Material Definitive Agreement; Termination of a Material Definitive Agreement; Completion of Acquisition or Disposition of Assets; Creation of a Direct Financial Obligation or an Obligation under an Off-Balance Sheet Arrangement of a Registrant; Regulation FD Disclosure; Other Events; Financial Statements and Exhibits",
+      "url": "https://www.sec.gov/Archives/edgar/data/1376339/000137633926000099/0001376339-26-000099-index.htm",
       "source": "SEC EDGAR"
     },
     {
@@ -655,18 +791,6 @@
     },
     {
       "date": "2026-12-25",
-      "symbol": "PRME",
-      "sector": "health care",
-      "accepted": false,
-      "conviction": 0.25,
-      "rejection": "news is not bullish for this symbol",
-      "rationale": "Extending an acquisition closing deadline to February 28, 2027 indicates a delay in completing the deal with no new financial terms or catalysts provided.\nSubject check: Prime Drink Group Corp. agreed to extend the closing deadline for its acquisition of Prime Capital Investments Inc.\nKey risk: Continued delays or eventual termination of the acquisition if closing conditions cannot be met.\nNews: \"Prime Drink Group Agrees to Extension of Deadline to Acquire Prime Capital Investments Inc.\" \u2014 https://www.businesswire.com/newsroom/subject/merger-acquisition",
-      "headline": "Prime Drink Group Agrees to Extension of Deadline to Acquire Prime Capital Investments Inc.",
-      "url": "https://www.businesswire.com/newsroom/subject/merger-acquisition",
-      "source": "Business Wire"
-    },
-    {
-      "date": "2026-12-25",
       "symbol": "SPEG",
       "sector": "financials",
       "accepted": false,
@@ -676,6 +800,18 @@
       "headline": "Silver Pegasus Acquisition Corp. Announces $600 Million Business Combination with International Battery Company",
       "url": "https://www.globenewswire.com/news-release/2026/12/23/3427145/0/en/international-battery-company-inc-and-silver-pegasus-acquisition-corp-announce-600-million-business-combination-to-accelerate-turnkey-gigafactory-solutions-and-advanced-battery-tec.html",
       "source": "GlobeNewswire"
+    },
+    {
+      "date": "2026-12-25",
+      "symbol": "PRME",
+      "sector": "health care",
+      "accepted": false,
+      "conviction": 0.25,
+      "rejection": "news is not bullish for this symbol",
+      "rationale": "Extending an acquisition closing deadline to February 28, 2027 indicates a delay in completing the deal with no new financial terms or catalysts provided.\nSubject check: Prime Drink Group Corp. agreed to extend the closing deadline for its acquisition of Prime Capital Investments Inc.\nKey risk: Continued delays or eventual termination of the acquisition if closing conditions cannot be met.\nNews: \"Prime Drink Group Agrees to Extension of Deadline to Acquire Prime Capital Investments Inc.\" \u2014 https://www.businesswire.com/newsroom/subject/merger-acquisition",
+      "headline": "Prime Drink Group Agrees to Extension of Deadline to Acquire Prime Capital Investments Inc.",
+      "url": "https://www.businesswire.com/newsroom/subject/merger-acquisition",
+      "source": "Business Wire"
     },
     {
       "date": "2026-12-25",
@@ -691,15 +827,15 @@
     },
     {
       "date": "2026-12-25",
-      "symbol": "SUNE",
+      "symbol": "SVAQ",
       "sector": "technology",
       "accepted": false,
       "conviction": 0.2,
       "rejection": "news is not bullish for this symbol",
-      "rationale": "Closing a small dilutive registered direct offering with participation from a merger partner's major shareholder signals deal alignment, but the financing closing is routine follow-through on an already disclosed, dated event.\nSubject check: SUNation Energy is the issuer closing a $1.974 million registered direct equity offering.\nKey risk: Share dilution from the newly issued equity and potential risk around completing the pending Suniva merger could drive the stock lower.\nNews: \"SUNation Energy Closes $1.974 Million Registered Direct Offering\" \u2014 https://www.globenewswire.com/news-release/2026/12/23/3427104/0/en/sunation-energy-closes-registered-direct-offering-with-institutional-investment-from-key-pending-merger-partner-stockholder-lion-point-capital.html",
-      "headline": "SUNation Energy Closes $1.974 Million Registered Direct Offering",
-      "url": "https://www.globenewswire.com/news-release/2026/12/23/3427104/0/en/sunation-energy-closes-registered-direct-offering-with-institutional-investment-from-key-pending-merger-partner-stockholder-lion-point-capital.html",
-      "source": "GlobeNewswire"
+      "rationale": "Receiving shareholder approval is a routine procedural milestone with no disclosed redemption rates or new financial data to attract fresh buyers over the next three days.\nSubject check: Silicon Valley Acquisition Corp. is the SPAC whose shareholders voted to approve its merger with EigenQ.\nKey risk: Once the redemption floor falls away after the vote, low-float volatility and post-approval selling frequently push de-SPAC shares lower.\nNews: \"Silicon Valley Acquisition Corp. Shareholders Approve Business Combination with EigenQ\" \u2014 https://www.prnewswire.com/news-releases/silicon-valley-acquisition-corp-shareholders-approve-business-combination-with-eigenq-302974544.html",
+      "headline": "Silicon Valley Acquisition Corp. Shareholders Approve Business Combination with EigenQ",
+      "url": "https://www.prnewswire.com/news-releases/silicon-valley-acquisition-corp-shareholders-approve-business-combination-with-eigenq-302974544.html",
+      "source": "PR Newswire"
     },
     {
       "date": "2026-12-25",
@@ -715,15 +851,15 @@
     },
     {
       "date": "2026-12-25",
-      "symbol": "SVAQ",
+      "symbol": "SUNE",
       "sector": "technology",
       "accepted": false,
       "conviction": 0.2,
       "rejection": "news is not bullish for this symbol",
-      "rationale": "Receiving shareholder approval is a routine procedural milestone with no disclosed redemption rates or new financial data to attract fresh buyers over the next three days.\nSubject check: Silicon Valley Acquisition Corp. is the SPAC whose shareholders voted to approve its merger with EigenQ.\nKey risk: Once the redemption floor falls away after the vote, low-float volatility and post-approval selling frequently push de-SPAC shares lower.\nNews: \"Silicon Valley Acquisition Corp. Shareholders Approve Business Combination with EigenQ\" \u2014 https://www.prnewswire.com/news-releases/silicon-valley-acquisition-corp-shareholders-approve-business-combination-with-eigenq-302974544.html",
-      "headline": "Silicon Valley Acquisition Corp. Shareholders Approve Business Combination with EigenQ",
-      "url": "https://www.prnewswire.com/news-releases/silicon-valley-acquisition-corp-shareholders-approve-business-combination-with-eigenq-302974544.html",
-      "source": "PR Newswire"
+      "rationale": "Closing a small dilutive registered direct offering with participation from a merger partner's major shareholder signals deal alignment, but the financing closing is routine follow-through on an already disclosed, dated event.\nSubject check: SUNation Energy is the issuer closing a $1.974 million registered direct equity offering.\nKey risk: Share dilution from the newly issued equity and potential risk around completing the pending Suniva merger could drive the stock lower.\nNews: \"SUNation Energy Closes $1.974 Million Registered Direct Offering\" \u2014 https://www.globenewswire.com/news-release/2026/12/23/3427104/0/en/sunation-energy-closes-registered-direct-offering-with-institutional-investment-from-key-pending-merger-partner-stockholder-lion-point-capital.html",
+      "headline": "SUNation Energy Closes $1.974 Million Registered Direct Offering",
+      "url": "https://www.globenewswire.com/news-release/2026/12/23/3427104/0/en/sunation-energy-closes-registered-direct-offering-with-institutional-investment-from-key-pending-merger-partner-stockholder-lion-point-capital.html",
+      "source": "GlobeNewswire"
     },
     {
       "date": "2026-12-25",
@@ -751,18 +887,6 @@
     },
     {
       "date": "2026-12-23",
-      "symbol": "AIR",
-      "sector": "industrials",
-      "accepted": false,
-      "conviction": 0.6,
-      "rejection": "conviction below the mandate floor",
-      "rationale": "AAR CORP. closed the acquisition of a controlling interest in MRO Holdings alongside an 8-K filing, projecting $75 million in cost synergies. The defined synergy target provides a tangible earnings catalyst if the deal terms are well received.\nSubject check: AAR CORP. is the acquirer finalizing a controlling interest in MRO Holdings.\nKey risk: Purchase price details are omitted from the release and the accompanying 8-K discloses unregistered equity sales, creating dilution or overpaying risk.\nNews: \"AAR CORP. Completes Acquisition of Controlling Interest in MRO Holdings\" \u2014 https://www.prnewswire.com/news-releases/automotive-transportation-latest-news/airlines-aviation-list/",
-      "headline": "AAR CORP. Completes Acquisition of Controlling Interest in MRO Holdings",
-      "url": "https://www.prnewswire.com/news-releases/automotive-transportation-latest-news/airlines-aviation-list/",
-      "source": "PR Newswire"
-    },
-    {
-      "date": "2026-12-23",
       "symbol": "CCAQW",
       "sector": "financials",
       "accepted": false,
@@ -772,6 +896,18 @@
       "headline": "COLLECTIVE ACQUISITION CORP.: 8-K -- Notice of Delisting or Failure to Satisfy a Continued Listing Rule or Standard; Transfer of Listing",
       "url": "https://www.sec.gov/Archives/edgar/data/2041047/000121390026131716/0001213900-26-131716-index.htm",
       "source": "SEC EDGAR"
+    },
+    {
+      "date": "2026-12-23",
+      "symbol": "AIR",
+      "sector": "industrials",
+      "accepted": false,
+      "conviction": 0.6,
+      "rejection": "conviction below the mandate floor",
+      "rationale": "AAR CORP. closed the acquisition of a controlling interest in MRO Holdings alongside an 8-K filing, projecting $75 million in cost synergies. The defined synergy target provides a tangible earnings catalyst if the deal terms are well received.\nSubject check: AAR CORP. is the acquirer finalizing a controlling interest in MRO Holdings.\nKey risk: Purchase price details are omitted from the release and the accompanying 8-K discloses unregistered equity sales, creating dilution or overpaying risk.\nNews: \"AAR CORP. Completes Acquisition of Controlling Interest in MRO Holdings\" \u2014 https://www.prnewswire.com/news-releases/automotive-transportation-latest-news/airlines-aviation-list/",
+      "headline": "AAR CORP. Completes Acquisition of Controlling Interest in MRO Holdings",
+      "url": "https://www.prnewswire.com/news-releases/automotive-transportation-latest-news/airlines-aviation-list/",
+      "source": "PR Newswire"
     },
     {
       "date": "2026-12-23",
@@ -799,18 +935,6 @@
     },
     {
       "date": "2026-12-23",
-      "symbol": "OTLY",
-      "sector": "consumer staples",
-      "accepted": false,
-      "conviction": 0.25,
-      "rejection": "news is not bullish for this symbol",
-      "rationale": "Oatly agreed to sell its Greater China unit on the same day Verlinvest extended its tender offer for all Oatly shares to January 13, 2027 for regulatory approvals, but no sale price or financial terms were disclosed. Without valuation figures and with the stock likely anchored by the pending buyout, the near-term price impact is unclear.\nSubject check: Oatly is the seller divesting its Greater China business while also the target of an extended tender offer.\nKey risk: Regulatory delays or failure of the Verlinvest tender offer alongside unfavorable undisclosed divestiture terms.\nNews: \"Oatly Announces Sale of Greater China Business to Local Consortium\" \u2014 https://www.globenewswire.com/news-release/2026/12/22/3425798/0/en/oatly-concludes-strategic-review-with-agreement-to-sell-greater-china-business-and-license-brand-and-ip.html",
-      "headline": "Oatly Announces Sale of Greater China Business to Local Consortium",
-      "url": "https://www.globenewswire.com/news-release/2026/12/22/3425798/0/en/oatly-concludes-strategic-review-with-agreement-to-sell-greater-china-business-and-license-brand-and-ip.html",
-      "source": "GlobeNewswire"
-    },
-    {
-      "date": "2026-12-23",
       "symbol": "PULM",
       "sector": "health care",
       "accepted": false,
@@ -823,14 +947,14 @@
     },
     {
       "date": "2026-12-23",
-      "symbol": "SMTK",
-      "sector": "technology",
+      "symbol": "OTLY",
+      "sector": "consumer staples",
       "accepted": false,
-      "conviction": 0.15,
+      "conviction": 0.25,
       "rejection": "news is not bullish for this symbol",
-      "rationale": "Ferrox completed pit optimization and hired a FEED contractor, which is an early-stage step for SmartKem's proposed merger target with no financial metrics disclosed and an unclosed deal.\nSubject check: SmartKem is the proposed merger partner of Ferrox Critical Minerals, whose mining project achieved an early engineering milestone.\nKey risk: The proposed merger may fail to close or the early mining milestone may fail to translate into near-term shareholder value.\nNews: \"SmartKem, Inc. Merger Partner Ferrox Completes Pit Optimization and Engages FEED Contractor at the Tivani Critical Minerals Project\" \u2014 https://www.globenewswire.com/news-release/2026/12/22/3425837/0/en/smartkem-inc-merger-partner-ferrox-completes-pit-optimization-and-engages-feed-contractor-at-the-tivani-critical-minerals-project.html",
-      "headline": "SmartKem, Inc. Merger Partner Ferrox Completes Pit Optimization and Engages FEED Contractor at the Tivani Critical Minerals Project",
-      "url": "https://www.globenewswire.com/news-release/2026/12/22/3425837/0/en/smartkem-inc-merger-partner-ferrox-completes-pit-optimization-and-engages-feed-contractor-at-the-tivani-critical-minerals-project.html",
+      "rationale": "Oatly agreed to sell its Greater China unit on the same day Verlinvest extended its tender offer for all Oatly shares to January 13, 2027 for regulatory approvals, but no sale price or financial terms were disclosed. Without valuation figures and with the stock likely anchored by the pending buyout, the near-term price impact is unclear.\nSubject check: Oatly is the seller divesting its Greater China business while also the target of an extended tender offer.\nKey risk: Regulatory delays or failure of the Verlinvest tender offer alongside unfavorable undisclosed divestiture terms.\nNews: \"Oatly Announces Sale of Greater China Business to Local Consortium\" \u2014 https://www.globenewswire.com/news-release/2026/12/22/3425798/0/en/oatly-concludes-strategic-review-with-agreement-to-sell-greater-china-business-and-license-brand-and-ip.html",
+      "headline": "Oatly Announces Sale of Greater China Business to Local Consortium",
+      "url": "https://www.globenewswire.com/news-release/2026/12/22/3425798/0/en/oatly-concludes-strategic-review-with-agreement-to-sell-greater-china-business-and-license-brand-and-ip.html",
       "source": "GlobeNewswire"
     },
     {
@@ -844,6 +968,18 @@
       "headline": "Kier Group plc Announces PDMR Share Dealings",
       "url": "https://www.investegate.co.uk/announcement/rns/kier-group--kie/director-pdmr-shareholding/9937455",
       "source": "Investegate"
+    },
+    {
+      "date": "2026-12-23",
+      "symbol": "SMTK",
+      "sector": "technology",
+      "accepted": false,
+      "conviction": 0.15,
+      "rejection": "news is not bullish for this symbol",
+      "rationale": "Ferrox completed pit optimization and hired a FEED contractor, which is an early-stage step for SmartKem's proposed merger target with no financial metrics disclosed and an unclosed deal.\nSubject check: SmartKem is the proposed merger partner of Ferrox Critical Minerals, whose mining project achieved an early engineering milestone.\nKey risk: The proposed merger may fail to close or the early mining milestone may fail to translate into near-term shareholder value.\nNews: \"SmartKem, Inc. Merger Partner Ferrox Completes Pit Optimization and Engages FEED Contractor at the Tivani Critical Minerals Project\" \u2014 https://www.globenewswire.com/news-release/2026/12/22/3425837/0/en/smartkem-inc-merger-partner-ferrox-completes-pit-optimization-and-engages-feed-contractor-at-the-tivani-critical-minerals-project.html",
+      "headline": "SmartKem, Inc. Merger Partner Ferrox Completes Pit Optimization and Engages FEED Contractor at the Tivani Critical Minerals Project",
+      "url": "https://www.globenewswire.com/news-release/2026/12/22/3425837/0/en/smartkem-inc-merger-partner-ferrox-completes-pit-optimization-and-engages-feed-contractor-at-the-tivani-critical-minerals-project.html",
+      "source": "GlobeNewswire"
     },
     {
       "date": "2026-12-23",
@@ -919,18 +1055,6 @@
     },
     {
       "date": "2026-12-22",
-      "symbol": "CB",
-      "sector": "financials",
-      "accepted": false,
-      "conviction": 0.3,
-      "rejection": "news is not bullish for this symbol",
-      "rationale": "Chubb agreed to buy Central American insurer ASSA Seguros for $1.2 billion in cash, expanding its regional footprint. Because no earnings accretion or valuation multiples are disclosed and bolt-on cash acquisitions rarely lift a mega-cap acquirer's stock immediately, near-term price direction is unclear.\nSubject check: Chubb Limited is the acquirer buying Grupo ASSA's insurance business for approximately $1.2 billion in cash.\nKey risk: Investors view the $1.2 billion cash outlay as overpriced or dilutive to near-term capital returns.\nNews: \"Chubb to Acquire Grupo ASSA's Insurance Business for $1.2 Billion\" \u2014 https://www.prnewswire.com/news-releases/chubb-to-acquire-assa-seguros-grupo-assas-insurance-business-and-the-1-privately-held-insurer-in-central-america-for-1-2-billion-302973666.html",
-      "headline": "Chubb to Acquire Grupo ASSA's Insurance Business for $1.2 Billion",
-      "url": "https://www.prnewswire.com/news-releases/chubb-to-acquire-assa-seguros-grupo-assas-insurance-business-and-the-1-privately-held-insurer-in-central-america-for-1-2-billion-302973666.html",
-      "source": "PR Newswire"
-    },
-    {
-      "date": "2026-12-22",
       "symbol": "NTWO",
       "sector": "technology",
       "accepted": false,
@@ -952,6 +1076,30 @@
       "headline": "AI Media Investments to Acquire Significant Stake in Versant Media Group, Inc.",
       "url": "https://www.prnewswire.com/news-releases/access-industries-affiliate-to-buy-brccs-versant-stake-302973614.html",
       "source": "PR Newswire"
+    },
+    {
+      "date": "2026-12-22",
+      "symbol": "CB",
+      "sector": "financials",
+      "accepted": false,
+      "conviction": 0.3,
+      "rejection": "news is not bullish for this symbol",
+      "rationale": "Chubb agreed to buy Central American insurer ASSA Seguros for $1.2 billion in cash, expanding its regional footprint. Because no earnings accretion or valuation multiples are disclosed and bolt-on cash acquisitions rarely lift a mega-cap acquirer's stock immediately, near-term price direction is unclear.\nSubject check: Chubb Limited is the acquirer buying Grupo ASSA's insurance business for approximately $1.2 billion in cash.\nKey risk: Investors view the $1.2 billion cash outlay as overpriced or dilutive to near-term capital returns.\nNews: \"Chubb to Acquire Grupo ASSA's Insurance Business for $1.2 Billion\" \u2014 https://www.prnewswire.com/news-releases/chubb-to-acquire-assa-seguros-grupo-assas-insurance-business-and-the-1-privately-held-insurer-in-central-america-for-1-2-billion-302973666.html",
+      "headline": "Chubb to Acquire Grupo ASSA's Insurance Business for $1.2 Billion",
+      "url": "https://www.prnewswire.com/news-releases/chubb-to-acquire-assa-seguros-grupo-assas-insurance-business-and-the-1-privately-held-insurer-in-central-america-for-1-2-billion-302973666.html",
+      "source": "PR Newswire"
+    },
+    {
+      "date": "2026-12-22",
+      "symbol": "OTLY",
+      "sector": "consumer staples",
+      "accepted": false,
+      "conviction": 0.25,
+      "rejection": "news is not bullish for this symbol",
+      "rationale": "Oatly agreed to divest its Greater China business following a strategic review, but no deal price or financial terms are disclosed. With Verlinvest also extending its existing tender offer for Oatly shares to January 2027, upside over the next one to three days is unclear.\nSubject check: Oatly Group AB is selling its Greater China business and licensing its brand and IP to a local consortium.\nKey risk: Deal proceeds disappoint expectations or regulatory approvals for the broader Verlinvest tender offer face delays.\nNews: \"Oatly Announces Sale of Greater China Business to Local Consortium\" \u2014 https://www.globenewswire.com/news-release/2026/12/22/3425798/0/en/oatly-concludes-strategic-review-with-agreement-to-sell-greater-china-business-and-license-brand-and-ip.html",
+      "headline": "Oatly Announces Sale of Greater China Business to Local Consortium",
+      "url": "https://www.globenewswire.com/news-release/2026/12/22/3425798/0/en/oatly-concludes-strategic-review-with-agreement-to-sell-greater-china-business-and-license-brand-and-ip.html",
+      "source": "GlobeNewswire"
     },
     {
       "date": "2026-12-22",
@@ -987,18 +1135,6 @@
       "rationale": "The company appointed Evangelos Perros as CFO effective January 1, 2027, and reaffirmed Q4 2026 guidance without providing updated financial figures. Reaffirmation offers stability around the leadership transition, but there is no earnings beat or new positive catalyst to drive shares higher.\nSubject check: Figure Technology Solutions is announcing its own CFO appointment and reaffirming its Q4 2026 guidance.\nKey risk: Investors may view an unscheduled or sudden CFO transition skeptically, or the market may already expect in-line Q4 results.\nNews: \"Figure Technology Solutions, Inc. Announces CFO Transition and Reaffirms Q4 2026 Guidance\" \u2014 https://www.globenewswire.com/news-release/2026/12/21/3425139/0/en/figure-technology-solutions-appoints-evangelos-perros-as-chief-financial-officer.html",
       "headline": "Figure Technology Solutions, Inc. Announces CFO Transition and Reaffirms Q4 2026 Guidance",
       "url": "https://www.globenewswire.com/news-release/2026/12/21/3425139/0/en/figure-technology-solutions-appoints-evangelos-perros-as-chief-financial-officer.html",
-      "source": "GlobeNewswire"
-    },
-    {
-      "date": "2026-12-22",
-      "symbol": "OTLY",
-      "sector": "consumer staples",
-      "accepted": false,
-      "conviction": 0.25,
-      "rejection": "news is not bullish for this symbol",
-      "rationale": "Oatly agreed to divest its Greater China business following a strategic review, but no deal price or financial terms are disclosed. With Verlinvest also extending its existing tender offer for Oatly shares to January 2027, upside over the next one to three days is unclear.\nSubject check: Oatly Group AB is selling its Greater China business and licensing its brand and IP to a local consortium.\nKey risk: Deal proceeds disappoint expectations or regulatory approvals for the broader Verlinvest tender offer face delays.\nNews: \"Oatly Announces Sale of Greater China Business to Local Consortium\" \u2014 https://www.globenewswire.com/news-release/2026/12/22/3425798/0/en/oatly-concludes-strategic-review-with-agreement-to-sell-greater-china-business-and-license-brand-and-ip.html",
-      "headline": "Oatly Announces Sale of Greater China Business to Local Consortium",
-      "url": "https://www.globenewswire.com/news-release/2026/12/22/3425798/0/en/oatly-concludes-strategic-review-with-agreement-to-sell-greater-china-business-and-license-brand-and-ip.html",
       "source": "GlobeNewswire"
     },
     {
@@ -1135,18 +1271,6 @@
     },
     {
       "date": "2026-12-21",
-      "symbol": "APO",
-      "sector": "financials",
-      "accepted": false,
-      "conviction": 0.1,
-      "rejection": "news is not about this company",
-      "rationale": "A plaintiff law firm is investigating potential conflicts involving Apollo's role as a financier in Thrive Holdings' proposed acquisition of ADT. Apollo is acting as a lender on another company's transaction, and boilerplate pre-vote law firm notices rarely affect a financier's share price.\nSubject check: Apollo Global Management is named only as a financier on ADT's proposed sale in a shareholder law firm inquiry.\nKey risk: The inquiry escalates into formal litigation against Apollo that delays financing fees or creates reputational headwinds.\nNews: \"Law Firm Investigates Apollo Global Management's Role in ADT Inc. Acquisition\" \u2014 https://www.globenewswire.com/news-release/2026/12/21/3425297/0/en/adt-update-julie-holleman-investigates-proposed-15-3-billion-sale-ahead-of-upcoming-stockholder-vote.html",
-      "headline": "Law Firm Investigates Apollo Global Management's Role in ADT Inc. Acquisition",
-      "url": "https://www.globenewswire.com/news-release/2026/12/21/3425297/0/en/adt-update-julie-holleman-investigates-proposed-15-3-billion-sale-ahead-of-upcoming-stockholder-vote.html",
-      "source": "GlobeNewswire"
-    },
-    {
-      "date": "2026-12-21",
       "symbol": "BX",
       "sector": "financials",
       "accepted": false,
@@ -1156,6 +1280,18 @@
       "headline": "Blackstone Digital Infrastructure Trust Completes $5 Billion Acquisition of Data Center Portfolio",
       "url": "https://www.businesswire.com/newsroom/subject/merger-acquisition",
       "source": "Business Wire"
+    },
+    {
+      "date": "2026-12-21",
+      "symbol": "APO",
+      "sector": "financials",
+      "accepted": false,
+      "conviction": 0.1,
+      "rejection": "news is not about this company",
+      "rationale": "A plaintiff law firm is investigating potential conflicts involving Apollo's role as a financier in Thrive Holdings' proposed acquisition of ADT. Apollo is acting as a lender on another company's transaction, and boilerplate pre-vote law firm notices rarely affect a financier's share price.\nSubject check: Apollo Global Management is named only as a financier on ADT's proposed sale in a shareholder law firm inquiry.\nKey risk: The inquiry escalates into formal litigation against Apollo that delays financing fees or creates reputational headwinds.\nNews: \"Law Firm Investigates Apollo Global Management's Role in ADT Inc. Acquisition\" \u2014 https://www.globenewswire.com/news-release/2026/12/21/3425297/0/en/adt-update-julie-holleman-investigates-proposed-15-3-billion-sale-ahead-of-upcoming-stockholder-vote.html",
+      "headline": "Law Firm Investigates Apollo Global Management's Role in ADT Inc. Acquisition",
+      "url": "https://www.globenewswire.com/news-release/2026/12/21/3425297/0/en/adt-update-julie-holleman-investigates-proposed-15-3-billion-sale-ahead-of-upcoming-stockholder-vote.html",
+      "source": "GlobeNewswire"
     },
     {
       "date": "2026-12-21",
@@ -1267,14 +1403,14 @@
     },
     {
       "date": "2026-12-18",
-      "symbol": "CRT",
+      "symbol": "SJT",
       "sector": "financials",
       "accepted": false,
       "conviction": 0.1,
       "rejection": "news is not bullish for this symbol",
-      "rationale": "The trust filed an Item 2.02 Form 8-K regarding results of operations, but no actual financial or distribution figures are included in the text. Without seeing the underlying numbers, there is no basis to judge whether the results are positive or negative.\nSubject check: Cross Timbers Royalty Trust is the filer reporting its own financial results under Item 2.02.\nKey risk: The undisclosed exhibit could report lower oil and gas production or a reduced monthly distribution.\nNews: \"CROSS TIMBERS ROYALTY TRUST: 8-K -- Results of Operations and Financial Condition; Financial Statements and Exhibits\" \u2014 https://www.sec.gov/Archives/edgar/data/881787/000119312526502649/0001193125-26-502649-index.htm",
-      "headline": "CROSS TIMBERS ROYALTY TRUST: 8-K -- Results of Operations and Financial Condition; Financial Statements and Exhibits",
-      "url": "https://www.sec.gov/Archives/edgar/data/881787/000119312526502649/0001193125-26-502649-index.htm",
+      "rationale": "The trust filed an Item 2.02 Form 8-K on its results of operations, but no figures or commentary are provided in the text. Because the actual performance and distribution amounts are absent, the filing gives no actionable signal.\nSubject check: San Juan Basin Royalty Trust is the filer reporting its own financial results under Item 2.02.\nKey risk: The underlying filing could disclose declining natural gas revenues or higher operating costs that reduce distributions.\nNews: \"SAN JUAN BASIN ROYALTY TRUST: 8-K -- Results of Operations and Financial Condition; Financial Statements and Exhibits\" \u2014 https://www.sec.gov/Archives/edgar/data/319655/000119312526502461/0001193125-26-502461-index.htm",
+      "headline": "SAN JUAN BASIN ROYALTY TRUST: 8-K -- Results of Operations and Financial Condition; Financial Statements and Exhibits",
+      "url": "https://www.sec.gov/Archives/edgar/data/319655/000119312526502461/0001193125-26-502461-index.htm",
       "source": "SEC EDGAR"
     },
     {
@@ -1291,14 +1427,14 @@
     },
     {
       "date": "2026-12-18",
-      "symbol": "SJT",
+      "symbol": "CRT",
       "sector": "financials",
       "accepted": false,
       "conviction": 0.1,
       "rejection": "news is not bullish for this symbol",
-      "rationale": "The trust filed an Item 2.02 Form 8-K on its results of operations, but no figures or commentary are provided in the text. Because the actual performance and distribution amounts are absent, the filing gives no actionable signal.\nSubject check: San Juan Basin Royalty Trust is the filer reporting its own financial results under Item 2.02.\nKey risk: The underlying filing could disclose declining natural gas revenues or higher operating costs that reduce distributions.\nNews: \"SAN JUAN BASIN ROYALTY TRUST: 8-K -- Results of Operations and Financial Condition; Financial Statements and Exhibits\" \u2014 https://www.sec.gov/Archives/edgar/data/319655/000119312526502461/0001193125-26-502461-index.htm",
-      "headline": "SAN JUAN BASIN ROYALTY TRUST: 8-K -- Results of Operations and Financial Condition; Financial Statements and Exhibits",
-      "url": "https://www.sec.gov/Archives/edgar/data/319655/000119312526502461/0001193125-26-502461-index.htm",
+      "rationale": "The trust filed an Item 2.02 Form 8-K regarding results of operations, but no actual financial or distribution figures are included in the text. Without seeing the underlying numbers, there is no basis to judge whether the results are positive or negative.\nSubject check: Cross Timbers Royalty Trust is the filer reporting its own financial results under Item 2.02.\nKey risk: The undisclosed exhibit could report lower oil and gas production or a reduced monthly distribution.\nNews: \"CROSS TIMBERS ROYALTY TRUST: 8-K -- Results of Operations and Financial Condition; Financial Statements and Exhibits\" \u2014 https://www.sec.gov/Archives/edgar/data/881787/000119312526502649/0001193125-26-502649-index.htm",
+      "headline": "CROSS TIMBERS ROYALTY TRUST: 8-K -- Results of Operations and Financial Condition; Financial Statements and Exhibits",
+      "url": "https://www.sec.gov/Archives/edgar/data/881787/000119312526502649/0001193125-26-502649-index.htm",
       "source": "SEC EDGAR"
     },
     {
@@ -1399,18 +1535,6 @@
     },
     {
       "date": "2026-12-17",
-      "symbol": "CSAI",
-      "sector": "technology",
-      "accepted": false,
-      "conviction": 0.25,
-      "rejection": "news is not bullish for this symbol",
-      "rationale": "A cloud security provider abruptly pivoting into helium exploration carries extreme promotional risk and heavy unregistered share dilution.\nSubject check: Cloudastructure agreed to acquire Paramount Helium via unregistered equity issuances.\nKey risk: Microcap speculative retail momentum could briefly push shares higher on promotional marketing.\nNews: \"Cloudastructure, Inc. Announces Agreement to Acquire Paramount Helium, LLC\" \u2014 https://www.globenewswire.com/news-release/2026/12/16/3422826/0/en/cloudastructure-to-acquire-independently-evaluated-helium-portfolio-to-supply-critical-technology-end-markets-including-semiconductor-manufacturing-ai-space-and-medical-technologie.html",
-      "headline": "Cloudastructure, Inc. Announces Agreement to Acquire Paramount Helium, LLC",
-      "url": "https://www.globenewswire.com/news-release/2026/12/16/3422826/0/en/cloudastructure-to-acquire-independently-evaluated-helium-portfolio-to-supply-critical-technology-end-markets-including-semiconductor-manufacturing-ai-space-and-medical-technologie.html",
-      "source": "GlobeNewswire"
-    },
-    {
-      "date": "2026-12-17",
       "symbol": "PANW",
       "sector": "technology",
       "accepted": false,
@@ -1420,6 +1544,18 @@
       "headline": "Palo Alto Networks Announces Intent to Acquire Clutch Security",
       "url": "https://www.prnewswire.com/news-releases/palo-alto-networks-to-acquire-clutch-security-to-discover-and-secure-all-ai-agent-identities-across-the-enterprise-302970246.html",
       "source": "PR Newswire"
+    },
+    {
+      "date": "2026-12-17",
+      "symbol": "CSAI",
+      "sector": "technology",
+      "accepted": false,
+      "conviction": 0.25,
+      "rejection": "news is not bullish for this symbol",
+      "rationale": "A cloud security provider abruptly pivoting into helium exploration carries extreme promotional risk and heavy unregistered share dilution.\nSubject check: Cloudastructure agreed to acquire Paramount Helium via unregistered equity issuances.\nKey risk: Microcap speculative retail momentum could briefly push shares higher on promotional marketing.\nNews: \"Cloudastructure, Inc. Announces Agreement to Acquire Paramount Helium, LLC\" \u2014 https://www.globenewswire.com/news-release/2026/12/16/3422826/0/en/cloudastructure-to-acquire-independently-evaluated-helium-portfolio-to-supply-critical-technology-end-markets-including-semiconductor-manufacturing-ai-space-and-medical-technologie.html",
+      "headline": "Cloudastructure, Inc. Announces Agreement to Acquire Paramount Helium, LLC",
+      "url": "https://www.globenewswire.com/news-release/2026/12/16/3422826/0/en/cloudastructure-to-acquire-independently-evaluated-helium-portfolio-to-supply-critical-technology-end-markets-including-semiconductor-manufacturing-ai-space-and-medical-technologie.html",
+      "source": "GlobeNewswire"
     },
     {
       "date": "2026-12-17",
@@ -2082,8 +2218,8 @@
     }
   ],
   "costs": {
-    "today": 0,
-    "total": 0.5418,
+    "today": 0.025,
+    "total": 0.5668,
     "byDay": [
       {
         "day": "2026-12-16",
@@ -2144,6 +2280,12 @@
         "amount": 0.0519,
         "inputTokens": 7263,
         "outputTokens": 5471
+      },
+      {
+        "day": "2026-12-31",
+        "amount": 0.025,
+        "inputTokens": 5997,
+        "outputTokens": 2137
       }
     ]
   },

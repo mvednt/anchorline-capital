@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T01:48:38+00:00",
+  "generatedAt": "2027-01-01T18:55:22+00:00",
   "paperOnly": true,
   "account": {
     "broker": "Alpaca paper",
@@ -15,12 +15,12 @@
     "openPositions": 0,
     "completedTrades": 3,
     "targetTrades": 20,
-    "decisions": 132,
-    "cycles": 11,
-    "quietDays": 6,
-    "newsItems": 3818,
+    "decisions": 136,
+    "cycles": 12,
+    "quietDays": 7,
+    "newsItems": 4067,
     "emailsIn": 3,
-    "reportsSent": 11
+    "reportsSent": 12
   },
   "compliance": {
     "largestPositionPct": 0.0,
@@ -36,31 +36,15 @@
     "largestSectorPct": 0.0,
     "consideredMix": [
       {
-        "sector": "financials",
-        "count": 4
+        "sector": "health care",
+        "count": 3
       },
       {
         "sector": "industrials",
-        "count": 2
-      },
-      {
-        "sector": "technology",
-        "count": 2
-      },
-      {
-        "sector": "unclassified",
-        "count": 2
-      },
-      {
-        "sector": "health care",
-        "count": 1
-      },
-      {
-        "sector": "materials",
         "count": 1
       }
     ],
-    "consideredCycle": "2026-12-31"
+    "consideredCycle": "2027-01-01"
   },
   "mandate": {
     "version": 2,
@@ -153,6 +137,54 @@
     }
   ],
   "decisions": [
+    {
+      "date": "2027-01-01",
+      "symbol": "TAYD",
+      "sector": "industrials",
+      "accepted": false,
+      "conviction": 0.65,
+      "rejection": "news is not bullish for this symbol",
+      "rationale": "The company reported lower sales and net earnings year-over-year, which outweighs the offsetting note about increased backlog.\nSubject check: Taylor Devices reported its Q2 and H1 FY2027 financial results.\nKey risk: Investors may focus on the growing order backlog as a sign of future revenue rebound rather than the current drop in earnings.\nNews: \"Taylor Devices, Inc. Announces Fiscal Year 2027 Second Quarter and First Half Results\" \u2014 https://www.prnewswire.com/news-releases/taylor-devices-announces-fiscal-year-2027-second-quarter-and-first-half-results-302977005.html",
+      "headline": "Taylor Devices, Inc. Announces Fiscal Year 2027 Second Quarter and First Half Results",
+      "url": "https://www.prnewswire.com/news-releases/taylor-devices-announces-fiscal-year-2027-second-quarter-and-first-half-results-302977005.html",
+      "source": "PR Newswire"
+    },
+    {
+      "date": "2027-01-01",
+      "symbol": "VANI",
+      "sector": "health care",
+      "accepted": false,
+      "conviction": 0.45,
+      "rejection": "conviction below the mandate floor",
+      "rationale": "Nasdaq listing approval clears a procedural hurdle for the spin-off/merger of subsidiary Cortigent, which may unlock value for Vivani shareholders. However, the merger was previously announced and listing approval is largely administrative.\nSubject check: Vivani's subsidiary Cortigent received Nasdaq approval for initial listing upon its merger with ClearOne.\nKey risk: Listing approval is procedural rather than an unexpected fundamental catalyst, meaning positive price momentum could be muted or short-lived.\nNews: \"Nasdaq Approves Initial Listing for Combined ClearOne-Cortigent Company\" \u2014 https://www.businesswire.com/newsroom/industry/health/medical-devices",
+      "headline": "Nasdaq Approves Initial Listing for Combined ClearOne-Cortigent Company",
+      "url": "https://www.businesswire.com/newsroom/industry/health/medical-devices",
+      "source": "Business Wire"
+    },
+    {
+      "date": "2027-01-01",
+      "symbol": "SXTP",
+      "sector": "health care",
+      "accepted": false,
+      "conviction": 0.35,
+      "rejection": "news is not bullish for this symbol",
+      "rationale": "Securing a presubmission conference with the FDA CVM is an early procedural step rather than an approval or positive clinical data release.\nSubject check: 60 Degrees Pharmaceuticals secured an FDA presubmission meeting for canine babesiosis treatment.\nKey risk: A presubmission meeting carries no guarantee of conditional approval or near-term commercial viability.\nNews: \"60 Degrees Pharmaceuticals Announces FDA Meeting to Discuss Potential Conditional Approval of Tafenoquine for Canine Babesiosis\" \u2014 https://www.globenewswire.com/news-release/2026/12/30/3428499/0/en/60-degrees-pharmaceuticals-announces-fda-meeting-to-discuss-potential-conditional-approval-of-tafenoquine-for-canine-babesiosis.html",
+      "headline": "60 Degrees Pharmaceuticals Announces FDA Meeting to Discuss Potential Conditional Approval of Tafenoquine for Canine Babesiosis",
+      "url": "https://www.globenewswire.com/news-release/2026/12/30/3428499/0/en/60-degrees-pharmaceuticals-announces-fda-meeting-to-discuss-potential-conditional-approval-of-tafenoquine-for-canine-babesiosis.html",
+      "source": "GlobeNewswire"
+    },
+    {
+      "date": "2027-01-01",
+      "symbol": "RKTO",
+      "sector": "health care",
+      "accepted": false,
+      "conviction": 0.3,
+      "rejection": "news is not bullish for this symbol",
+      "rationale": "Preclinical data in a humanized liver model is early-stage animal research that carries low predictive validity for commercial drug success.\nSubject check: Rocket One's subsidiary reported positive preclinical data for GDNF.\nKey risk: Preclinical results frequently fail to generate durable market gains due to the long and uncertain path to human trials.\nNews: \"Rocket One's Subsidiary Hoth Therapeutics Reports Positive Preclinical Results for GDNF\" \u2014 https://www.prnewswire.com/news-releases/beyond-weight-loss-rocket-ones-subsidiary-hoth-therapeutics-reports-gdnf-significantly-reduces-both-body-weight-and-liver-fat-in-humanized-liver-preclinical-study-302975628.html",
+      "headline": "Rocket One's Subsidiary Hoth Therapeutics Reports Positive Preclinical Results for GDNF",
+      "url": "https://www.prnewswire.com/news-releases/beyond-weight-loss-rocket-ones-subsidiary-hoth-therapeutics-reports-gdnf-significantly-reduces-both-body-weight-and-liver-fat-in-humanized-liver-preclinical-study-302975628.html",
+      "source": "PR Newswire"
+    },
     {
       "date": "2026-12-31",
       "symbol": "RMBI",
@@ -263,18 +295,6 @@
     },
     {
       "date": "2026-12-31",
-      "symbol": "CAML",
-      "sector": "unclassified",
-      "accepted": false,
-      "conviction": 0.2,
-      "rejection": "news is not bullish for this symbol",
-      "rationale": "A standard TR-1 notification disclosing a 3.66% stake does not represent a control bid or unexpected accumulation.\nSubject check: Central Asia Metals PLC is the issuer in which a holder crossed a standard regulatory shareholding threshold.\nKey risk: Routine regulatory holding disclosure provides no economic catalyst for equity appreciation.\nNews: \"Ocean Partners Holdings Limited Discloses Major Holding in Central Asia Metals PLC\" \u2014 https://www.investegate.co.uk/announcement/rns/central-asia-metals--caml/tr-1-notification-of-major-holdings-/9948872",
-      "headline": "Ocean Partners Holdings Limited Discloses Major Holding in Central Asia Metals PLC",
-      "url": "https://www.investegate.co.uk/announcement/rns/central-asia-metals--caml/tr-1-notification-of-major-holdings-/9948872",
-      "source": "Investegate"
-    },
-    {
-      "date": "2026-12-31",
       "symbol": "CETX",
       "sector": "industrials",
       "accepted": false,
@@ -284,6 +304,18 @@
       "headline": "Cemtrex Reports Audited Fiscal Year 2026 Results",
       "url": "https://www.globenewswire.com/news-release/2026/12/30/3428662/0/en/cemtrex-reports-fiscal-year-2026-results.html",
       "source": "GlobeNewswire"
+    },
+    {
+      "date": "2026-12-31",
+      "symbol": "CAML",
+      "sector": "unclassified",
+      "accepted": false,
+      "conviction": 0.2,
+      "rejection": "news is not bullish for this symbol",
+      "rationale": "A standard TR-1 notification disclosing a 3.66% stake does not represent a control bid or unexpected accumulation.\nSubject check: Central Asia Metals PLC is the issuer in which a holder crossed a standard regulatory shareholding threshold.\nKey risk: Routine regulatory holding disclosure provides no economic catalyst for equity appreciation.\nNews: \"Ocean Partners Holdings Limited Discloses Major Holding in Central Asia Metals PLC\" \u2014 https://www.investegate.co.uk/announcement/rns/central-asia-metals--caml/tr-1-notification-of-major-holdings-/9948872",
+      "headline": "Ocean Partners Holdings Limited Discloses Major Holding in Central Asia Metals PLC",
+      "url": "https://www.investegate.co.uk/announcement/rns/central-asia-metals--caml/tr-1-notification-of-major-holdings-/9948872",
+      "source": "Investegate"
     },
     {
       "date": "2026-12-31",
@@ -335,15 +367,15 @@
     },
     {
       "date": "2026-12-30",
-      "symbol": "EFOI",
-      "sector": "technology",
+      "symbol": "VECA",
+      "sector": "financials",
       "accepted": false,
       "conviction": 0.15,
       "rejection": "news is not bullish for this symbol",
-      "rationale": "The filing excerpt lists only generic Form 8-K item headers for a material agreement and an unregistered sale of equity securities without disclosing terms, dollar amounts, or counterparties.\nSubject check: Energy Focus, Inc. is the registrant reporting an agreement and equity sale on Form 8-K.\nKey risk: Unregistered equity issuances frequently involve discounted pricing or warrants that dilute existing shareholders and pressure the stock.\nNews: \"ENERGY FOCUS, INC/DE: 8-K -- Entry into a Material Definitive Agreement; Unregistered Sales of Equity Securities; Financial Statements and Exhibits\" \u2014 https://www.sec.gov/Archives/edgar/data/924168/000162828026081478/0001628280-26-081478-index.htm",
-      "headline": "ENERGY FOCUS, INC/DE: 8-K -- Entry into a Material Definitive Agreement; Unregistered Sales of Equity Securities; Financial Statements and Exhibits",
-      "url": "https://www.sec.gov/Archives/edgar/data/924168/000162828026081478/0001628280-26-081478-index.htm",
-      "source": "SEC EDGAR"
+      "rationale": "Allowing sponsors to transfer 325,000 founder shares for $3.25 million is a governance and ownership arrangement that creates no new operating value for public shareholders.\nSubject check: Vernal Capital Acquisition Corp. is the SPAC amending its letter agreement for sponsor shares.\nKey risk: Sponsor share transfers may signal insider restructuring or reduced sponsor alignment without improving redemption or deal prospects.\nNews: \"Vernal Capital Acquisition Corp. Enters Into Amendment to Letter Agreement\" \u2014 https://www.globenewswire.com/news-release/2026/12/28/3427874/0/en/vernal-capital-acquisition-corp-announces-entry-into-amendment-no-1-to-letter-agreement.html",
+      "headline": "Vernal Capital Acquisition Corp. Enters Into Amendment to Letter Agreement",
+      "url": "https://www.globenewswire.com/news-release/2026/12/28/3427874/0/en/vernal-capital-acquisition-corp-announces-entry-into-amendment-no-1-to-letter-agreement.html",
+      "source": "GlobeNewswire"
     },
     {
       "date": "2026-12-30",
@@ -371,15 +403,15 @@
     },
     {
       "date": "2026-12-30",
-      "symbol": "VECA",
-      "sector": "financials",
+      "symbol": "EFOI",
+      "sector": "technology",
       "accepted": false,
       "conviction": 0.15,
       "rejection": "news is not bullish for this symbol",
-      "rationale": "Allowing sponsors to transfer 325,000 founder shares for $3.25 million is a governance and ownership arrangement that creates no new operating value for public shareholders.\nSubject check: Vernal Capital Acquisition Corp. is the SPAC amending its letter agreement for sponsor shares.\nKey risk: Sponsor share transfers may signal insider restructuring or reduced sponsor alignment without improving redemption or deal prospects.\nNews: \"Vernal Capital Acquisition Corp. Enters Into Amendment to Letter Agreement\" \u2014 https://www.globenewswire.com/news-release/2026/12/28/3427874/0/en/vernal-capital-acquisition-corp-announces-entry-into-amendment-no-1-to-letter-agreement.html",
-      "headline": "Vernal Capital Acquisition Corp. Enters Into Amendment to Letter Agreement",
-      "url": "https://www.globenewswire.com/news-release/2026/12/28/3427874/0/en/vernal-capital-acquisition-corp-announces-entry-into-amendment-no-1-to-letter-agreement.html",
-      "source": "GlobeNewswire"
+      "rationale": "The filing excerpt lists only generic Form 8-K item headers for a material agreement and an unregistered sale of equity securities without disclosing terms, dollar amounts, or counterparties.\nSubject check: Energy Focus, Inc. is the registrant reporting an agreement and equity sale on Form 8-K.\nKey risk: Unregistered equity issuances frequently involve discounted pricing or warrants that dilute existing shareholders and pressure the stock.\nNews: \"ENERGY FOCUS, INC/DE: 8-K -- Entry into a Material Definitive Agreement; Unregistered Sales of Equity Securities; Financial Statements and Exhibits\" \u2014 https://www.sec.gov/Archives/edgar/data/924168/000162828026081478/0001628280-26-081478-index.htm",
+      "headline": "ENERGY FOCUS, INC/DE: 8-K -- Entry into a Material Definitive Agreement; Unregistered Sales of Equity Securities; Financial Statements and Exhibits",
+      "url": "https://www.sec.gov/Archives/edgar/data/924168/000162828026081478/0001628280-26-081478-index.htm",
+      "source": "SEC EDGAR"
     },
     {
       "date": "2026-12-30",
@@ -392,18 +424,6 @@
       "headline": "Anavex Life Sciences Reports Fiscal Fourth Quarter and Full Year 2026 Financial Results",
       "url": "https://www.globenewswire.com/news-release/2026/12/29/3428218/29248/en/anavex-life-sciences-reports-fiscal-fourth-quarter-and-full-year-2026-financial-results-and-provides-business-update.html",
       "source": "GlobeNewswire"
-    },
-    {
-      "date": "2026-12-30",
-      "symbol": "MAGN",
-      "sector": "materials",
-      "accepted": false,
-      "conviction": 0.1,
-      "rejection": "news is not bullish for this symbol",
-      "rationale": "Only generic Form 8-K item descriptions for a material agreement and officer changes are provided, with no figures, counterparties, or personnel details disclosed. Without knowing what changed or the financial terms, the directional price impact cannot be assessed.\nSubject check: Magnera Corp is the filer of the Form 8-K regarding its own agreements and executive changes.\nKey risk: Undisclosed agreement terms or leadership departures may be viewed unfavorably by the market once read in full.\nNews: \"Magnera Corp: 8-K -- Entry into a Material Definitive Agreement; Departure of Directors or Certain Officers; Election of Directors; Appointment of Certain Officers: Compensatory Arrangements of Certain Officers; Regulation FD Disclosure; Financial Statements and Exhibits\" \u2014 https://www.sec.gov/Archives/edgar/data/41719/000004171926000096/0000041719-26-000096-index.htm",
-      "headline": "Magnera Corp: 8-K -- Entry into a Material Definitive Agreement; Departure of Directors or Certain Officers; Election of Directors; Appointment of Certain Officers: Compensatory Arrangements of Certain Officers; Regulation FD Disclosure; Financial Statements and Exhibits",
-      "url": "https://www.sec.gov/Archives/edgar/data/41719/000004171926000096/0000041719-26-000096-index.htm",
-      "source": "SEC EDGAR"
     },
     {
       "date": "2026-12-30",
@@ -431,6 +451,18 @@
     },
     {
       "date": "2026-12-30",
+      "symbol": "MAGN",
+      "sector": "materials",
+      "accepted": false,
+      "conviction": 0.1,
+      "rejection": "news is not bullish for this symbol",
+      "rationale": "Only generic Form 8-K item descriptions for a material agreement and officer changes are provided, with no figures, counterparties, or personnel details disclosed. Without knowing what changed or the financial terms, the directional price impact cannot be assessed.\nSubject check: Magnera Corp is the filer of the Form 8-K regarding its own agreements and executive changes.\nKey risk: Undisclosed agreement terms or leadership departures may be viewed unfavorably by the market once read in full.\nNews: \"Magnera Corp: 8-K -- Entry into a Material Definitive Agreement; Departure of Directors or Certain Officers; Election of Directors; Appointment of Certain Officers: Compensatory Arrangements of Certain Officers; Regulation FD Disclosure; Financial Statements and Exhibits\" \u2014 https://www.sec.gov/Archives/edgar/data/41719/000004171926000096/0000041719-26-000096-index.htm",
+      "headline": "Magnera Corp: 8-K -- Entry into a Material Definitive Agreement; Departure of Directors or Certain Officers; Election of Directors; Appointment of Certain Officers: Compensatory Arrangements of Certain Officers; Regulation FD Disclosure; Financial Statements and Exhibits",
+      "url": "https://www.sec.gov/Archives/edgar/data/41719/000004171926000096/0000041719-26-000096-index.htm",
+      "source": "SEC EDGAR"
+    },
+    {
+      "date": "2026-12-30",
       "symbol": "INUV",
       "sector": "communication services",
       "accepted": false,
@@ -455,18 +487,6 @@
     },
     {
       "date": "2026-12-29",
-      "symbol": "NTWOU",
-      "sector": "technology",
-      "accepted": false,
-      "conviction": 0.2,
-      "rejection": "news is not bullish for this symbol",
-      "rationale": "The filing only contains the generic Item 3.01 title without disclosing whether the event is a delisting notice, a rule deficiency, or a listing transfer. Without details or terms, the price impact is unclear.\nSubject check: Newbury Street II Acquisition Corp is the registrant filing an 8-K regarding its own listing status.\nKey risk: The underlying filing may reveal an involuntary delisting or listing deficiency that triggers immediate selling pressure.\nNews: \"Newbury Street II Acquisition Corp: 8-K -- Notice of Delisting or Failure to Satisfy a Continued Listing Rule or Standard; Transfer of Listing\" \u2014 https://www.sec.gov/Archives/edgar/data/2028027/000118518526006254/0001185185-26-006254-index.htm",
-      "headline": "Newbury Street II Acquisition Corp: 8-K -- Notice of Delisting or Failure to Satisfy a Continued Listing Rule or Standard; Transfer of Listing",
-      "url": "https://www.sec.gov/Archives/edgar/data/2028027/000118518526006254/0001185185-26-006254-index.htm",
-      "source": "SEC EDGAR"
-    },
-    {
-      "date": "2026-12-29",
       "symbol": "MSS",
       "sector": "consumer staples",
       "accepted": false,
@@ -475,6 +495,18 @@
       "rationale": "The excerpt only lists generic Item 3.01 and Item 5.02 headers with no details on the listing issue or who departed or joined. Without the actual filing substance, there is no basis to expect an upward move.\nSubject check: Maison Solutions Inc. is the registrant filing an 8-K regarding its listing status and officer or director changes.\nKey risk: The full filing may disclose a Nasdaq deficiency notice alongside an unexpected executive departure.\nNews: \"Maison Solutions Inc.: 8-K -- Notice of Delisting or Failure to Satisfy a Continued Listing Rule or Standard; Transfer of Listing; Departure of Directors or Certain Officers; Election of Directors; Appointment of Certain Officers: Compensatory Arrangements of Certain Officers; Financial Statements and Exhibits\" \u2014 https://www.sec.gov/Archives/edgar/data/1892292/000121390026133097/0001213900-26-133097-index.htm",
       "headline": "Maison Solutions Inc.: 8-K -- Notice of Delisting or Failure to Satisfy a Continued Listing Rule or Standard; Transfer of Listing; Departure of Directors or Certain Officers; Election of Directors; Appointment of Certain Officers: Compensatory Arrangements of Certain Officers; Financial Statements and Exhibits",
       "url": "https://www.sec.gov/Archives/edgar/data/1892292/000121390026133097/0001213900-26-133097-index.htm",
+      "source": "SEC EDGAR"
+    },
+    {
+      "date": "2026-12-29",
+      "symbol": "NTWOU",
+      "sector": "technology",
+      "accepted": false,
+      "conviction": 0.2,
+      "rejection": "news is not bullish for this symbol",
+      "rationale": "The filing only contains the generic Item 3.01 title without disclosing whether the event is a delisting notice, a rule deficiency, or a listing transfer. Without details or terms, the price impact is unclear.\nSubject check: Newbury Street II Acquisition Corp is the registrant filing an 8-K regarding its own listing status.\nKey risk: The underlying filing may reveal an involuntary delisting or listing deficiency that triggers immediate selling pressure.\nNews: \"Newbury Street II Acquisition Corp: 8-K -- Notice of Delisting or Failure to Satisfy a Continued Listing Rule or Standard; Transfer of Listing\" \u2014 https://www.sec.gov/Archives/edgar/data/2028027/000118518526006254/0001185185-26-006254-index.htm",
+      "headline": "Newbury Street II Acquisition Corp: 8-K -- Notice of Delisting or Failure to Satisfy a Continued Listing Rule or Standard; Transfer of Listing",
+      "url": "https://www.sec.gov/Archives/edgar/data/2028027/000118518526006254/0001185185-26-006254-index.htm",
       "source": "SEC EDGAR"
     },
     {
@@ -491,18 +523,6 @@
     },
     {
       "date": "2026-12-29",
-      "symbol": "BHM",
-      "sector": "real estate",
-      "accepted": false,
-      "conviction": 0.15,
-      "rejection": "news is not bullish for this symbol",
-      "rationale": "The item header states that an asset acquisition or disposition closed, but omits whether the company bought or sold assets, the valuation, and the financial impact. Without transaction specifics, the market reaction cannot be judged.\nSubject check: Bluerock Homes Trust, Inc. is the registrant reporting the completion of an asset acquisition or disposition.\nKey risk: The completed transaction may have occurred at an unfavorable valuation or dilutive terms relative to book value.\nNews: \"Bluerock Homes Trust, Inc.: 8-K -- Completion of Acquisition or Disposition of Assets; Financial Statements and Exhibits\" \u2014 https://www.sec.gov/Archives/edgar/data/1903382/000110465926140996/0001104659-26-140996-index.htm",
-      "headline": "Bluerock Homes Trust, Inc.: 8-K -- Completion of Acquisition or Disposition of Assets; Financial Statements and Exhibits",
-      "url": "https://www.sec.gov/Archives/edgar/data/1903382/000110465926140996/0001104659-26-140996-index.htm",
-      "source": "SEC EDGAR"
-    },
-    {
-      "date": "2026-12-29",
       "symbol": "GNLX",
       "sector": "health care",
       "accepted": false,
@@ -511,6 +531,18 @@
       "rationale": "The 8-K index indicates Genelux entered a material agreement alongside creating a direct financial obligation and selling unregistered equity securities, but omits all pricing and terms. While financing and dilution events often pressure shares, the absence of actual numbers makes the immediate impact unclear.\nSubject check: Genelux Corp is the registrant reporting a material agreement, financial obligation, and unregistered equity sales.\nKey risk: Discounted unregistered share sales and new debt obligations could dilute existing shareholders and weigh on the stock.\nNews: \"GENELUX Corp: 8-K -- Entry into a Material Definitive Agreement; Creation of a Direct Financial Obligation or an Obligation under an Off-Balance Sheet Arrangement of a Registrant; Unregistered Sales of Equity Securities; Financial Statements and Exhibits\" \u2014 https://www.sec.gov/Archives/edgar/data/1231457/000149315226058414/0001493152-26-058414-index.htm",
       "headline": "GENELUX Corp: 8-K -- Entry into a Material Definitive Agreement; Creation of a Direct Financial Obligation or an Obligation under an Off-Balance Sheet Arrangement of a Registrant; Unregistered Sales of Equity Securities; Financial Statements and Exhibits",
       "url": "https://www.sec.gov/Archives/edgar/data/1231457/000149315226058414/0001493152-26-058414-index.htm",
+      "source": "SEC EDGAR"
+    },
+    {
+      "date": "2026-12-29",
+      "symbol": "BHM",
+      "sector": "real estate",
+      "accepted": false,
+      "conviction": 0.15,
+      "rejection": "news is not bullish for this symbol",
+      "rationale": "The item header states that an asset acquisition or disposition closed, but omits whether the company bought or sold assets, the valuation, and the financial impact. Without transaction specifics, the market reaction cannot be judged.\nSubject check: Bluerock Homes Trust, Inc. is the registrant reporting the completion of an asset acquisition or disposition.\nKey risk: The completed transaction may have occurred at an unfavorable valuation or dilutive terms relative to book value.\nNews: \"Bluerock Homes Trust, Inc.: 8-K -- Completion of Acquisition or Disposition of Assets; Financial Statements and Exhibits\" \u2014 https://www.sec.gov/Archives/edgar/data/1903382/000110465926140996/0001104659-26-140996-index.htm",
+      "headline": "Bluerock Homes Trust, Inc.: 8-K -- Completion of Acquisition or Disposition of Assets; Financial Statements and Exhibits",
+      "url": "https://www.sec.gov/Archives/edgar/data/1903382/000110465926140996/0001104659-26-140996-index.htm",
       "source": "SEC EDGAR"
     },
     {
@@ -587,18 +619,6 @@
     },
     {
       "date": "2026-12-28",
-      "symbol": "MSS",
-      "sector": "consumer staples",
-      "accepted": false,
-      "conviction": 0.3,
-      "rejection": "news is not bullish for this symbol",
-      "rationale": "Combining an Item 3.01 listing compliance notice with Item 5.02 executive or board changes suggests operational or governance stress, though no specific facts are disclosed in the text.\nSubject check: Maison Solutions Inc. is the filer reporting its own listing status and leadership changes.\nKey risk: The leadership change could be a well-received upgrade or the listing notice could be easily cured, causing shares to rebound.\nNews: \"Maison Solutions Inc.: 8-K -- Notice of Delisting or Failure to Satisfy a Continued Listing Rule or Standard; Transfer of Listing; Departure of Directors or Certain Officers; Election of Directors; Appointment of Certain Officers: Compensatory Arrangements of Certain Officers; Financial Statements and Exhibits\" \u2014 https://www.sec.gov/Archives/edgar/data/1892292/000121390026133097/0001213900-26-133097-index.htm",
-      "headline": "Maison Solutions Inc.: 8-K -- Notice of Delisting or Failure to Satisfy a Continued Listing Rule or Standard; Transfer of Listing; Departure of Directors or Certain Officers; Election of Directors; Appointment of Certain Officers: Compensatory Arrangements of Certain Officers; Financial Statements and Exhibits",
-      "url": "https://www.sec.gov/Archives/edgar/data/1892292/000121390026133097/0001213900-26-133097-index.htm",
-      "source": "SEC EDGAR"
-    },
-    {
-      "date": "2026-12-28",
       "symbol": "GNLX",
       "sector": "health care",
       "accepted": false,
@@ -607,6 +627,18 @@
       "rationale": "Taking on a direct financial obligation alongside unregistered equity sales typically signals dilutive debt or warrant-linked financing, though specific terms and amounts are not disclosed.\nSubject check: Genelux Corp is the registrant incurring a financial obligation and issuing unregistered equity securities.\nKey risk: If the undisclosed financing terms are at a premium or paired with a positive strategic catalyst, the stock could rally rather than sell off.\nNews: \"GENELUX Corp: 8-K -- Entry into a Material Definitive Agreement; Creation of a Direct Financial Obligation or an Obligation under an Off-Balance Sheet Arrangement of a Registrant; Unregistered Sales of Equity Securities; Financial Statements and Exhibits\" \u2014 https://www.sec.gov/Archives/edgar/data/1231457/000149315226058414/0001493152-26-058414-index.htm",
       "headline": "GENELUX Corp: 8-K -- Entry into a Material Definitive Agreement; Creation of a Direct Financial Obligation or an Obligation under an Off-Balance Sheet Arrangement of a Registrant; Unregistered Sales of Equity Securities; Financial Statements and Exhibits",
       "url": "https://www.sec.gov/Archives/edgar/data/1231457/000149315226058414/0001493152-26-058414-index.htm",
+      "source": "SEC EDGAR"
+    },
+    {
+      "date": "2026-12-28",
+      "symbol": "MSS",
+      "sector": "consumer staples",
+      "accepted": false,
+      "conviction": 0.3,
+      "rejection": "news is not bullish for this symbol",
+      "rationale": "Combining an Item 3.01 listing compliance notice with Item 5.02 executive or board changes suggests operational or governance stress, though no specific facts are disclosed in the text.\nSubject check: Maison Solutions Inc. is the filer reporting its own listing status and leadership changes.\nKey risk: The leadership change could be a well-received upgrade or the listing notice could be easily cured, causing shares to rebound.\nNews: \"Maison Solutions Inc.: 8-K -- Notice of Delisting or Failure to Satisfy a Continued Listing Rule or Standard; Transfer of Listing; Departure of Directors or Certain Officers; Election of Directors; Appointment of Certain Officers: Compensatory Arrangements of Certain Officers; Financial Statements and Exhibits\" \u2014 https://www.sec.gov/Archives/edgar/data/1892292/000121390026133097/0001213900-26-133097-index.htm",
+      "headline": "Maison Solutions Inc.: 8-K -- Notice of Delisting or Failure to Satisfy a Continued Listing Rule or Standard; Transfer of Listing; Departure of Directors or Certain Officers; Election of Directors; Appointment of Certain Officers: Compensatory Arrangements of Certain Officers; Financial Statements and Exhibits",
+      "url": "https://www.sec.gov/Archives/edgar/data/1892292/000121390026133097/0001213900-26-133097-index.htm",
       "source": "SEC EDGAR"
     },
     {
@@ -659,18 +691,6 @@
     },
     {
       "date": "2026-12-28",
-      "symbol": "FBLG",
-      "sector": "health care",
-      "accepted": false,
-      "conviction": 0.1,
-      "rejection": "news is not bullish for this symbol",
-      "rationale": "This entry provides only Form 8-K/A item headers for an amended filing involving a material agreement and unregistered equity sales, with no pricing, share counts, or context disclosed. An amendment alone without substance gives no actionable reason to buy.\nSubject check: FibroBiologics is the registrant filing an amended Form 8-K covering an agreement and unregistered equity sales.\nKey risk: Unregistered equity sales typically dilute existing shareholders and can weigh on the share price if issued at a discount.\nNews: \"FibroBiologics, Inc.: 8-K/A -- Entry into a Material Definitive Agreement; Unregistered Sales of Equity Securities; Regulation FD Disclosure; Financial Statements and Exhibits\" \u2014 https://www.sec.gov/Archives/edgar/data/1958777/000119312526510697/0001193125-26-510697-index.htm",
-      "headline": "FibroBiologics, Inc.: 8-K/A -- Entry into a Material Definitive Agreement; Unregistered Sales of Equity Securities; Regulation FD Disclosure; Financial Statements and Exhibits",
-      "url": "https://www.sec.gov/Archives/edgar/data/1958777/000119312526510697/0001193125-26-510697-index.htm",
-      "source": "SEC EDGAR"
-    },
-    {
-      "date": "2026-12-28",
       "symbol": "AQB",
       "sector": "consumer staples",
       "accepted": false,
@@ -707,14 +727,14 @@
     },
     {
       "date": "2026-12-28",
-      "symbol": "SXTPW",
+      "symbol": "FBLG",
       "sector": "health care",
       "accepted": false,
-      "conviction": 0.05,
+      "conviction": 0.1,
       "rejection": "news is not bullish for this symbol",
-      "rationale": "No substantive details, numbers, or agreement terms are provided beyond the generic Form 8-K item headers, offering no basis for a directional move.\nSubject check: 60 Degrees Pharmaceuticals is the registrant filing the Form 8-K for a material agreement and other events.\nKey risk: The underlying agreement could be a dilutive capital raise or warrant modification that impairs warrant value.\nNews: \"60 DEGREES PHARMACEUTICALS, INC.: 8-K -- Entry into a Material Definitive Agreement; Other Events; Financial Statements and Exhibits\" \u2014 https://www.sec.gov/Archives/edgar/data/1946563/000121390026133107/0001213900-26-133107-index.htm",
-      "headline": "60 DEGREES PHARMACEUTICALS, INC.: 8-K -- Entry into a Material Definitive Agreement; Other Events; Financial Statements and Exhibits",
-      "url": "https://www.sec.gov/Archives/edgar/data/1946563/000121390026133107/0001213900-26-133107-index.htm",
+      "rationale": "This entry provides only Form 8-K/A item headers for an amended filing involving a material agreement and unregistered equity sales, with no pricing, share counts, or context disclosed. An amendment alone without substance gives no actionable reason to buy.\nSubject check: FibroBiologics is the registrant filing an amended Form 8-K covering an agreement and unregistered equity sales.\nKey risk: Unregistered equity sales typically dilute existing shareholders and can weigh on the share price if issued at a discount.\nNews: \"FibroBiologics, Inc.: 8-K/A -- Entry into a Material Definitive Agreement; Unregistered Sales of Equity Securities; Regulation FD Disclosure; Financial Statements and Exhibits\" \u2014 https://www.sec.gov/Archives/edgar/data/1958777/000119312526510697/0001193125-26-510697-index.htm",
+      "headline": "FibroBiologics, Inc.: 8-K/A -- Entry into a Material Definitive Agreement; Unregistered Sales of Equity Securities; Regulation FD Disclosure; Financial Statements and Exhibits",
+      "url": "https://www.sec.gov/Archives/edgar/data/1958777/000119312526510697/0001193125-26-510697-index.htm",
       "source": "SEC EDGAR"
     },
     {
@@ -727,6 +747,18 @@
       "rationale": "The SEC filing summary lists only an Item 1.01 header without disclosing the counterparty, deal terms, or financial figures needed to assess value.\nSubject check: Twelve Seas Investment Co III is the registrant reporting entry into a material definitive agreement.\nKey risk: The undisclosed agreement could involve unfavorable financing terms, dilution, or routine administrative updates with no positive catalyst.\nNews: \"Twelve Seas Investment Co III/Cayman: 8-K -- Entry into a Material Definitive Agreement; Financial Statements and Exhibits\" \u2014 https://www.sec.gov/Archives/edgar/data/2052243/000121390026133113/0001213900-26-133113-index.htm",
       "headline": "Twelve Seas Investment Co III/Cayman: 8-K -- Entry into a Material Definitive Agreement; Financial Statements and Exhibits",
       "url": "https://www.sec.gov/Archives/edgar/data/2052243/000121390026133113/0001213900-26-133113-index.htm",
+      "source": "SEC EDGAR"
+    },
+    {
+      "date": "2026-12-28",
+      "symbol": "SXTPW",
+      "sector": "health care",
+      "accepted": false,
+      "conviction": 0.05,
+      "rejection": "news is not bullish for this symbol",
+      "rationale": "No substantive details, numbers, or agreement terms are provided beyond the generic Form 8-K item headers, offering no basis for a directional move.\nSubject check: 60 Degrees Pharmaceuticals is the registrant filing the Form 8-K for a material agreement and other events.\nKey risk: The underlying agreement could be a dilutive capital raise or warrant modification that impairs warrant value.\nNews: \"60 DEGREES PHARMACEUTICALS, INC.: 8-K -- Entry into a Material Definitive Agreement; Other Events; Financial Statements and Exhibits\" \u2014 https://www.sec.gov/Archives/edgar/data/1946563/000121390026133107/0001213900-26-133107-index.htm",
+      "headline": "60 DEGREES PHARMACEUTICALS, INC.: 8-K -- Entry into a Material Definitive Agreement; Other Events; Financial Statements and Exhibits",
+      "url": "https://www.sec.gov/Archives/edgar/data/1946563/000121390026133107/0001213900-26-133107-index.htm",
       "source": "SEC EDGAR"
     },
     {
@@ -827,15 +859,15 @@
     },
     {
       "date": "2026-12-25",
-      "symbol": "SVAQ",
+      "symbol": "SUNE",
       "sector": "technology",
       "accepted": false,
       "conviction": 0.2,
       "rejection": "news is not bullish for this symbol",
-      "rationale": "Receiving shareholder approval is a routine procedural milestone with no disclosed redemption rates or new financial data to attract fresh buyers over the next three days.\nSubject check: Silicon Valley Acquisition Corp. is the SPAC whose shareholders voted to approve its merger with EigenQ.\nKey risk: Once the redemption floor falls away after the vote, low-float volatility and post-approval selling frequently push de-SPAC shares lower.\nNews: \"Silicon Valley Acquisition Corp. Shareholders Approve Business Combination with EigenQ\" \u2014 https://www.prnewswire.com/news-releases/silicon-valley-acquisition-corp-shareholders-approve-business-combination-with-eigenq-302974544.html",
-      "headline": "Silicon Valley Acquisition Corp. Shareholders Approve Business Combination with EigenQ",
-      "url": "https://www.prnewswire.com/news-releases/silicon-valley-acquisition-corp-shareholders-approve-business-combination-with-eigenq-302974544.html",
-      "source": "PR Newswire"
+      "rationale": "Closing a small dilutive registered direct offering with participation from a merger partner's major shareholder signals deal alignment, but the financing closing is routine follow-through on an already disclosed, dated event.\nSubject check: SUNation Energy is the issuer closing a $1.974 million registered direct equity offering.\nKey risk: Share dilution from the newly issued equity and potential risk around completing the pending Suniva merger could drive the stock lower.\nNews: \"SUNation Energy Closes $1.974 Million Registered Direct Offering\" \u2014 https://www.globenewswire.com/news-release/2026/12/23/3427104/0/en/sunation-energy-closes-registered-direct-offering-with-institutional-investment-from-key-pending-merger-partner-stockholder-lion-point-capital.html",
+      "headline": "SUNation Energy Closes $1.974 Million Registered Direct Offering",
+      "url": "https://www.globenewswire.com/news-release/2026/12/23/3427104/0/en/sunation-energy-closes-registered-direct-offering-with-institutional-investment-from-key-pending-merger-partner-stockholder-lion-point-capital.html",
+      "source": "GlobeNewswire"
     },
     {
       "date": "2026-12-25",
@@ -851,15 +883,15 @@
     },
     {
       "date": "2026-12-25",
-      "symbol": "SUNE",
+      "symbol": "SVAQ",
       "sector": "technology",
       "accepted": false,
       "conviction": 0.2,
       "rejection": "news is not bullish for this symbol",
-      "rationale": "Closing a small dilutive registered direct offering with participation from a merger partner's major shareholder signals deal alignment, but the financing closing is routine follow-through on an already disclosed, dated event.\nSubject check: SUNation Energy is the issuer closing a $1.974 million registered direct equity offering.\nKey risk: Share dilution from the newly issued equity and potential risk around completing the pending Suniva merger could drive the stock lower.\nNews: \"SUNation Energy Closes $1.974 Million Registered Direct Offering\" \u2014 https://www.globenewswire.com/news-release/2026/12/23/3427104/0/en/sunation-energy-closes-registered-direct-offering-with-institutional-investment-from-key-pending-merger-partner-stockholder-lion-point-capital.html",
-      "headline": "SUNation Energy Closes $1.974 Million Registered Direct Offering",
-      "url": "https://www.globenewswire.com/news-release/2026/12/23/3427104/0/en/sunation-energy-closes-registered-direct-offering-with-institutional-investment-from-key-pending-merger-partner-stockholder-lion-point-capital.html",
-      "source": "GlobeNewswire"
+      "rationale": "Receiving shareholder approval is a routine procedural milestone with no disclosed redemption rates or new financial data to attract fresh buyers over the next three days.\nSubject check: Silicon Valley Acquisition Corp. is the SPAC whose shareholders voted to approve its merger with EigenQ.\nKey risk: Once the redemption floor falls away after the vote, low-float volatility and post-approval selling frequently push de-SPAC shares lower.\nNews: \"Silicon Valley Acquisition Corp. Shareholders Approve Business Combination with EigenQ\" \u2014 https://www.prnewswire.com/news-releases/silicon-valley-acquisition-corp-shareholders-approve-business-combination-with-eigenq-302974544.html",
+      "headline": "Silicon Valley Acquisition Corp. Shareholders Approve Business Combination with EigenQ",
+      "url": "https://www.prnewswire.com/news-releases/silicon-valley-acquisition-corp-shareholders-approve-business-combination-with-eigenq-302974544.html",
+      "source": "PR Newswire"
     },
     {
       "date": "2026-12-25",
@@ -887,18 +919,6 @@
     },
     {
       "date": "2026-12-23",
-      "symbol": "CCAQW",
-      "sector": "financials",
-      "accepted": false,
-      "conviction": 0.6,
-      "rejection": "news is not bullish for this symbol",
-      "rationale": "Receiving a notice of delisting or failure to satisfy continued listing standards signals compliance distress and potential loss of exchange liquidity. Even if a transfer of listing is involved, the absence of reassuring details in the filing creates downward pressure on the securities.\nSubject check: Collective Acquisition Corp. is the issuer receiving an SEC Form 8-K Item 3.01 listing notice.\nKey risk: The Item 3.01 filing could reflect a routine voluntary listing transfer rather than forced delisting, causing a relief bounce.\nNews: \"COLLECTIVE ACQUISITION CORP.: 8-K -- Notice of Delisting or Failure to Satisfy a Continued Listing Rule or Standard; Transfer of Listing\" \u2014 https://www.sec.gov/Archives/edgar/data/2041047/000121390026131716/0001213900-26-131716-index.htm",
-      "headline": "COLLECTIVE ACQUISITION CORP.: 8-K -- Notice of Delisting or Failure to Satisfy a Continued Listing Rule or Standard; Transfer of Listing",
-      "url": "https://www.sec.gov/Archives/edgar/data/2041047/000121390026131716/0001213900-26-131716-index.htm",
-      "source": "SEC EDGAR"
-    },
-    {
-      "date": "2026-12-23",
       "symbol": "AIR",
       "sector": "industrials",
       "accepted": false,
@@ -908,6 +928,18 @@
       "headline": "AAR CORP. Completes Acquisition of Controlling Interest in MRO Holdings",
       "url": "https://www.prnewswire.com/news-releases/automotive-transportation-latest-news/airlines-aviation-list/",
       "source": "PR Newswire"
+    },
+    {
+      "date": "2026-12-23",
+      "symbol": "CCAQW",
+      "sector": "financials",
+      "accepted": false,
+      "conviction": 0.6,
+      "rejection": "news is not bullish for this symbol",
+      "rationale": "Receiving a notice of delisting or failure to satisfy continued listing standards signals compliance distress and potential loss of exchange liquidity. Even if a transfer of listing is involved, the absence of reassuring details in the filing creates downward pressure on the securities.\nSubject check: Collective Acquisition Corp. is the issuer receiving an SEC Form 8-K Item 3.01 listing notice.\nKey risk: The Item 3.01 filing could reflect a routine voluntary listing transfer rather than forced delisting, causing a relief bounce.\nNews: \"COLLECTIVE ACQUISITION CORP.: 8-K -- Notice of Delisting or Failure to Satisfy a Continued Listing Rule or Standard; Transfer of Listing\" \u2014 https://www.sec.gov/Archives/edgar/data/2041047/000121390026131716/0001213900-26-131716-index.htm",
+      "headline": "COLLECTIVE ACQUISITION CORP.: 8-K -- Notice of Delisting or Failure to Satisfy a Continued Listing Rule or Standard; Transfer of Listing",
+      "url": "https://www.sec.gov/Archives/edgar/data/2041047/000121390026131716/0001213900-26-131716-index.htm",
+      "source": "SEC EDGAR"
     },
     {
       "date": "2026-12-23",
@@ -959,18 +991,6 @@
     },
     {
       "date": "2026-12-23",
-      "symbol": "KIE",
-      "sector": "unclassified",
-      "accepted": false,
-      "conviction": 0.15,
-      "rejection": "news is not bullish for this symbol",
-      "rationale": "Routine Share Incentive Plan purchases by senior managers from four days earlier do not reveal meaningful new valuation information. Routine employee plan acquisitions rarely move a stock over a one to three day window.\nSubject check: Kier Group plc reported share acquisitions by its senior managers under a Share Incentive Plan.\nKey risk: Routine insider plan purchases are ignored by the market while broader UK construction sector sentiment drives the shares.\nNews: \"Kier Group plc Announces PDMR Share Dealings\" \u2014 https://www.investegate.co.uk/announcement/rns/kier-group--kie/director-pdmr-shareholding/9937455",
-      "headline": "Kier Group plc Announces PDMR Share Dealings",
-      "url": "https://www.investegate.co.uk/announcement/rns/kier-group--kie/director-pdmr-shareholding/9937455",
-      "source": "Investegate"
-    },
-    {
-      "date": "2026-12-23",
       "symbol": "SMTK",
       "sector": "technology",
       "accepted": false,
@@ -980,6 +1000,18 @@
       "headline": "SmartKem, Inc. Merger Partner Ferrox Completes Pit Optimization and Engages FEED Contractor at the Tivani Critical Minerals Project",
       "url": "https://www.globenewswire.com/news-release/2026/12/22/3425837/0/en/smartkem-inc-merger-partner-ferrox-completes-pit-optimization-and-engages-feed-contractor-at-the-tivani-critical-minerals-project.html",
       "source": "GlobeNewswire"
+    },
+    {
+      "date": "2026-12-23",
+      "symbol": "KIE",
+      "sector": "unclassified",
+      "accepted": false,
+      "conviction": 0.15,
+      "rejection": "news is not bullish for this symbol",
+      "rationale": "Routine Share Incentive Plan purchases by senior managers from four days earlier do not reveal meaningful new valuation information. Routine employee plan acquisitions rarely move a stock over a one to three day window.\nSubject check: Kier Group plc reported share acquisitions by its senior managers under a Share Incentive Plan.\nKey risk: Routine insider plan purchases are ignored by the market while broader UK construction sector sentiment drives the shares.\nNews: \"Kier Group plc Announces PDMR Share Dealings\" \u2014 https://www.investegate.co.uk/announcement/rns/kier-group--kie/director-pdmr-shareholding/9937455",
+      "headline": "Kier Group plc Announces PDMR Share Dealings",
+      "url": "https://www.investegate.co.uk/announcement/rns/kier-group--kie/director-pdmr-shareholding/9937455",
+      "source": "Investegate"
     },
     {
       "date": "2026-12-23",
@@ -1223,18 +1255,6 @@
     },
     {
       "date": "2026-12-21",
-      "symbol": "COF",
-      "sector": "financials",
-      "accepted": false,
-      "conviction": 0.25,
-      "rejection": "news is not bullish for this symbol",
-      "rationale": "Capital One agreed to buy Cars.com for $993 million in cash, a relatively small deal versus its balance sheet with no disclosed valuation multiples or earnings accretion estimates to support near-term upside.\nSubject check: Capital One is the acquirer in an all-cash agreement to buy Cars.com.\nKey risk: Investors may view a non-bank marketplace acquisition as a distraction or an inefficient use of capital rather than returning cash to shareholders.\nNews: \"Capital One to Acquire Cars.com\" \u2014 https://www.businesswire.com/newsroom/subject/merger-acquisition",
-      "headline": "Capital One to Acquire Cars.com",
-      "url": "https://www.businesswire.com/newsroom/subject/merger-acquisition",
-      "source": "Business Wire"
-    },
-    {
-      "date": "2026-12-21",
       "symbol": "FIGR",
       "sector": "financials",
       "accepted": false,
@@ -1244,6 +1264,18 @@
       "headline": "Figure Technology Solutions, Inc. Announces CFO Transition and Reaffirms Q4 2026 Guidance",
       "url": "https://www.globenewswire.com/news-release/2026/12/21/3425139/0/en/figure-technology-solutions-appoints-evangelos-perros-as-chief-financial-officer.html",
       "source": "GlobeNewswire"
+    },
+    {
+      "date": "2026-12-21",
+      "symbol": "COF",
+      "sector": "financials",
+      "accepted": false,
+      "conviction": 0.25,
+      "rejection": "news is not bullish for this symbol",
+      "rationale": "Capital One agreed to buy Cars.com for $993 million in cash, a relatively small deal versus its balance sheet with no disclosed valuation multiples or earnings accretion estimates to support near-term upside.\nSubject check: Capital One is the acquirer in an all-cash agreement to buy Cars.com.\nKey risk: Investors may view a non-bank marketplace acquisition as a distraction or an inefficient use of capital rather than returning cash to shareholders.\nNews: \"Capital One to Acquire Cars.com\" \u2014 https://www.businesswire.com/newsroom/subject/merger-acquisition",
+      "headline": "Capital One to Acquire Cars.com",
+      "url": "https://www.businesswire.com/newsroom/subject/merger-acquisition",
+      "source": "Business Wire"
     },
     {
       "date": "2026-12-21",
@@ -1271,18 +1303,6 @@
     },
     {
       "date": "2026-12-21",
-      "symbol": "BX",
-      "sector": "financials",
-      "accepted": false,
-      "conviction": 0.1,
-      "rejection": "news is not about this company",
-      "rationale": "The 5 billion dollar data center portfolio acquisition was finalized by Blackstone Digital Infrastructure Trust, an externally managed entity rather than Blackstone itself. Routine deployment by an affiliated fund does not directly alter Blackstone's near-term corporate valuation.\nSubject check: Blackstone is only the external manager affiliate of the acquiring entity, Blackstone Digital Infrastructure Trust.\nKey risk: Parent shares fail to react because fund-level asset acquisitions are ordinary course and already expected in fee-earning assets.\nNews: \"Blackstone Digital Infrastructure Trust Completes $5 Billion Acquisition of Data Center Portfolio\" \u2014 https://www.businesswire.com/newsroom/subject/merger-acquisition",
-      "headline": "Blackstone Digital Infrastructure Trust Completes $5 Billion Acquisition of Data Center Portfolio",
-      "url": "https://www.businesswire.com/newsroom/subject/merger-acquisition",
-      "source": "Business Wire"
-    },
-    {
-      "date": "2026-12-21",
       "symbol": "APO",
       "sector": "financials",
       "accepted": false,
@@ -1292,6 +1312,18 @@
       "headline": "Law Firm Investigates Apollo Global Management's Role in ADT Inc. Acquisition",
       "url": "https://www.globenewswire.com/news-release/2026/12/21/3425297/0/en/adt-update-julie-holleman-investigates-proposed-15-3-billion-sale-ahead-of-upcoming-stockholder-vote.html",
       "source": "GlobeNewswire"
+    },
+    {
+      "date": "2026-12-21",
+      "symbol": "BX",
+      "sector": "financials",
+      "accepted": false,
+      "conviction": 0.1,
+      "rejection": "news is not about this company",
+      "rationale": "The 5 billion dollar data center portfolio acquisition was finalized by Blackstone Digital Infrastructure Trust, an externally managed entity rather than Blackstone itself. Routine deployment by an affiliated fund does not directly alter Blackstone's near-term corporate valuation.\nSubject check: Blackstone is only the external manager affiliate of the acquiring entity, Blackstone Digital Infrastructure Trust.\nKey risk: Parent shares fail to react because fund-level asset acquisitions are ordinary course and already expected in fee-earning assets.\nNews: \"Blackstone Digital Infrastructure Trust Completes $5 Billion Acquisition of Data Center Portfolio\" \u2014 https://www.businesswire.com/newsroom/subject/merger-acquisition",
+      "headline": "Blackstone Digital Infrastructure Trust Completes $5 Billion Acquisition of Data Center Portfolio",
+      "url": "https://www.businesswire.com/newsroom/subject/merger-acquisition",
+      "source": "Business Wire"
     },
     {
       "date": "2026-12-21",
@@ -1415,18 +1447,6 @@
     },
     {
       "date": "2026-12-18",
-      "symbol": "PRT",
-      "sector": "energy",
-      "accepted": false,
-      "conviction": 0.1,
-      "rejection": "news is not bullish for this symbol",
-      "rationale": "The trust submitted an Item 2.02 Form 8-K covering results of operations, yet the available summary contains no numerical data or distribution details. A directional trade cannot be justified without reading the actual financial figures.\nSubject check: PermRock Royalty Trust is the filer reporting its own financial results under Item 2.02.\nKey risk: The attached financial statements may reveal weaker royalty income or a cut to distributions.\nNews: \"PermRock Royalty Trust: 8-K -- Results of Operations and Financial Condition; Financial Statements and Exhibits\" \u2014 https://www.sec.gov/Archives/edgar/data/1724009/000119312526502578/0001193125-26-502578-index.htm",
-      "headline": "PermRock Royalty Trust: 8-K -- Results of Operations and Financial Condition; Financial Statements and Exhibits",
-      "url": "https://www.sec.gov/Archives/edgar/data/1724009/000119312526502578/0001193125-26-502578-index.htm",
-      "source": "SEC EDGAR"
-    },
-    {
-      "date": "2026-12-18",
       "symbol": "CRT",
       "sector": "financials",
       "accepted": false,
@@ -1435,6 +1455,18 @@
       "rationale": "The trust filed an Item 2.02 Form 8-K regarding results of operations, but no actual financial or distribution figures are included in the text. Without seeing the underlying numbers, there is no basis to judge whether the results are positive or negative.\nSubject check: Cross Timbers Royalty Trust is the filer reporting its own financial results under Item 2.02.\nKey risk: The undisclosed exhibit could report lower oil and gas production or a reduced monthly distribution.\nNews: \"CROSS TIMBERS ROYALTY TRUST: 8-K -- Results of Operations and Financial Condition; Financial Statements and Exhibits\" \u2014 https://www.sec.gov/Archives/edgar/data/881787/000119312526502649/0001193125-26-502649-index.htm",
       "headline": "CROSS TIMBERS ROYALTY TRUST: 8-K -- Results of Operations and Financial Condition; Financial Statements and Exhibits",
       "url": "https://www.sec.gov/Archives/edgar/data/881787/000119312526502649/0001193125-26-502649-index.htm",
+      "source": "SEC EDGAR"
+    },
+    {
+      "date": "2026-12-18",
+      "symbol": "PRT",
+      "sector": "energy",
+      "accepted": false,
+      "conviction": 0.1,
+      "rejection": "news is not bullish for this symbol",
+      "rationale": "The trust submitted an Item 2.02 Form 8-K covering results of operations, yet the available summary contains no numerical data or distribution details. A directional trade cannot be justified without reading the actual financial figures.\nSubject check: PermRock Royalty Trust is the filer reporting its own financial results under Item 2.02.\nKey risk: The attached financial statements may reveal weaker royalty income or a cut to distributions.\nNews: \"PermRock Royalty Trust: 8-K -- Results of Operations and Financial Condition; Financial Statements and Exhibits\" \u2014 https://www.sec.gov/Archives/edgar/data/1724009/000119312526502578/0001193125-26-502578-index.htm",
+      "headline": "PermRock Royalty Trust: 8-K -- Results of Operations and Financial Condition; Financial Statements and Exhibits",
+      "url": "https://www.sec.gov/Archives/edgar/data/1724009/000119312526502578/0001193125-26-502578-index.htm",
       "source": "SEC EDGAR"
     },
     {
@@ -2218,8 +2250,8 @@
     }
   ],
   "costs": {
-    "today": 0,
-    "total": 0.5668,
+    "today": 0.0077,
+    "total": 0.5745,
     "byDay": [
       {
         "day": "2026-12-16",
@@ -2286,6 +2318,12 @@
         "amount": 0.025,
         "inputTokens": 5997,
         "outputTokens": 2137
+      },
+      {
+        "day": "2027-01-01",
+        "amount": 0.0077,
+        "inputTokens": 2078,
+        "outputTokens": 606
       }
     ]
   },

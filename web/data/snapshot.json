@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T18:42:57+00:00",
+  "generatedAt": "2027-01-01T01:48:38+00:00",
   "paperOnly": true,
   "account": {
     "broker": "Alpaca paper",
@@ -2218,7 +2218,7 @@
     }
   ],
   "costs": {
-    "today": 0.025,
+    "today": 0,
     "total": 0.5668,
     "byDay": [
       {
